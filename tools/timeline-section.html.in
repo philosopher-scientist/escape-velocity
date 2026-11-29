@@ -2,11 +2,11 @@
   <div class="wrap">
     <div class="section-heading"><p class="eyebrow">Research timeline · 29 November 2026</p>
     <h2>From first experiments to independence</h2>
-    <p>The atlas maps {{COUNT}} advances to the first demonstration that would change a mission decision. The windows assume sustained investment. Actual missions to another star remain undated. The worked scenarios below show how long they could take after launch.</p></div>
+    <p>The atlas maps {{COUNT}} mission gates and {{COMPONENT_COUNT}} component checks. Select Components to explore who could deliver each interface, what could fail and how to accept the handoff. Each date belongs to its mission gate. The windows assume sustained investment. Actual missions to another star remain undated. The worked scenarios below show how long they could take after launch.</p></div>
     <div class="atlas-controls" hidden>
-      <div class="slider-title"><label for="resolution">Timeline detail</label><output for="resolution" id="level-name">1 / 4 · Milestones</output></div>
-      <input type="range" id="resolution" min="1" max="4" value="1" step="1" aria-describedby="view-note">
-      <div class="slider-stops" aria-hidden="true"><span>Milestones</span><span>Workstreams</span><span>Unlocks</span><span>Evidence</span></div>
+      <div class="slider-title"><label for="resolution">Timeline detail</label><output for="resolution" id="level-name">1 / 5 · Milestones</output></div>
+      <input type="range" id="resolution" min="1" max="5" value="1" step="1" aria-describedby="view-note">
+      <div class="slider-stops" aria-hidden="true"><span>Milestones</span><span>Workstreams</span><span>Unlocks</span><span>Evidence</span><span>Components</span></div>
       <p class="view-note" id="view-note"></p>
       <div class="atlas-filters">
         <label>Workstream<select id="volume-choice"><option value="">All workstreams</option>{{OPTIONS}}</select></label>

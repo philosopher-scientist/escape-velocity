@@ -26,12 +26,13 @@
   const rows = chapters.flatMap(chapter => chapter.rows);
   const records = new Map(rows.map(row => [row.id, row.element]));
   const previousViews = new Map();
-  const labels = ['Milestones', 'Workstreams', 'Unlocks', 'Evidence'];
+  const labels = ['Milestones', 'Workstreams', 'Unlocks', 'Evidence', 'Components'];
   const notes = [
     'Show a few pivotal innovation names. Select a name to see its research card.',
     'Add examples from each workstream, grouped by the year their estimated window opens.',
     'Show every matching innovation name at its opening year.',
-    'Show the full window beside every name and the supporting evidence in each card.'
+    'Show the full window beside every name and the supporting evidence in each card.',
+    'Open a component under its mission gate for applicability, likely provider, failure and acceptance evidence.'
   ];
   let shown;
 
@@ -42,7 +43,7 @@
       (!volume.value || row.volume === volume.value) && row.searchable.includes(term)
     ).map(row => row.id));
     shown = wishbone.render(level, matches);
-    output.value = level + ' / 4 · ' + labels[level - 1];
+    output.value = level + ' / 5 · ' + labels[level - 1];
     range.setAttribute('aria-valuetext', labels[level - 1]);
     viewNote.textContent = notes[level - 1];
     let anyCards = false;
@@ -56,7 +57,7 @@
       for (const row of chapter.rows) {
         const selected = row.id === selectedId;
         row.element.hidden = !shown.has(row.id) && !selected;
-        row.research.hidden = level !== 4 && !selected;
+        row.research.hidden = level < 4 && !selected;
         const canReturn = shown.has(row.id) || previousViews.has(row.id);
         row.back.setAttribute('href', canReturn ? '#branch-' + row.id : '#wishbone');
         row.back.textContent = canReturn ? 'Back to timeline branch' : 'Back to innovation timeline';
@@ -77,6 +78,14 @@
 
   function revealHash() {
     const id = location.hash.slice(1);
+    const component = document.getElementById(id);
+    if (component?.classList.contains('audit-component')) {
+      showView(component.closest('.atlas-record').id);
+      component.closest('.audit-panel').open = true;
+      component.open = true;
+      focusTarget(component.querySelector('summary'), 'start');
+      return;
+    }
     if (records.has(id)) {
       showView(id);
       focusTarget(records.get(id), 'start');
@@ -105,7 +114,7 @@
   }
 
   root.addEventListener('click', event => {
-    const link = event.target.closest('.wishbone-link, .wishbone-return, a.ref');
+    const link = event.target.closest('.wishbone-link, .wishbone-return, a.ref, a.audit-ref');
     if (!link || event.defaultPrevented || event.button !== 0 ||
         event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
     if (link.classList.contains('wishbone-link')) {

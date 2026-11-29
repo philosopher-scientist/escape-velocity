@@ -5,6 +5,7 @@ from itertools import groupby
 from pathlib import Path
 import sys
 
+from component_audit import audit_panel, read_audit, ref
 from timeline_data import ROOT, VOLUMES, read_catalog, read_milestones
 
 HERE = Path(__file__).resolve().parent
@@ -39,10 +40,15 @@ def chronological_groups(records):
         yield decade, list(items)
 
 
-def render_branch(row):
+def render_branch(row, audit):
     key = row["key"]
     year = row["years"][0] if row["years"] else ""
     years = escape(row["Window"])
+    components = audit.by_parent[key]
+    branch_detail = ""
+    if components:
+        links = "".join(f'<li>{ref(cid, audit)}</li>' for cid in components)
+        branch_detail = f'<ul class="component-branches" aria-label="Component checks for {key}">{links}</ul>'
     priority = ' data-milestone="true"' if key in MILESTONE_BRANCHES else ""
     return (f'<li class="wishbone-branch" data-volume="{row["volume"]}" data-year="{year}"{priority}>'
             '<span class="wishbone-connector" aria-hidden="true"></span>'
@@ -51,15 +57,15 @@ def render_branch(row):
             f'<span class="wishbone-name">{escape(row["title"])}</span>'
             f'<span class="wishbone-meta"><span class="wishbone-code">{key}</span>'
             f'<span class="wishbone-start">{year or "Undated"}</span>'
-            f'<span class="wishbone-window">{years}</span></span></a></li>')
+            f'<span class="wishbone-window">{years}</span></span></a>{branch_detail}</li>')
 
 
-def render_wishbone(records):
+def render_wishbone(records, audit):
     chunks = []
     if not MILESTONE_BRANCHES <= records.keys():
         raise ValueError("Unknown milestone branch")
     for decade, rows in chronological_groups(records):
-        branches = "".join(render_branch(row) for row in rows)
+        branches = "".join(render_branch(row, audit) for row in rows)
         if decade == 9999:
             chunks.append('<section class="wishbone-era wishbone-undated"><h4>Undated research</h4>'
                           '<p>These advances need evidence before a calendar window can be assigned.</p>'
@@ -73,7 +79,7 @@ def render_wishbone(records):
     return "".join(chunks)
 
 
-def render_record(row, records):
+def render_record(row, records, audit):
     years = row["years"]
     if years:
         # All rugs use the same linear calendar axis, including the right endpoint.
@@ -93,10 +99,10 @@ def render_record(row, records):
             f'<a class="wishbone-return" href="#branch-{row["key"]}">Back to timeline</a>'
             f'<dl class="record-research"><dt>Route and timing confidence</dt>'
             f'<dd>{row["Route"]} · {row["Confidence"]}</dd><dt>Requires</dt><dd>{deps}</dd>'
-            f'{info}<dt>Baseline sources</dt><dd>{links(row["sources"])}</dd></dl></article>')
+            f'{info}<dt>Baseline sources</dt><dd>{links(row["sources"])}</dd></dl>{audit_panel(row["key"], audit)}</article>')
 
 
-def render_catalog(records):
+def render_catalog(records, audit):
     chunks = []
     for decade, rows in chronological_groups(records):
         label = ("Undated" if decade == 9999 else f"{decade}s")
@@ -112,7 +118,7 @@ def render_catalog(records):
                           f'<span>{len(summary[volume])} advances</span><p>{escape(names)}.</p></div>')
         chunks.append(f'<div class="atlas-era"><h4 class="era-heading">{label}</h4>'
                       f'<div class="era-overview">{"".join(groups)}</div><div class="era-records">'
-                      + "".join(render_record(row, records) for row in rows) + '</div></div>')
+                      + "".join(render_record(row, records, audit) for row in rows) + '</div></div>')
     return "".join(chunks)
 
 
@@ -124,12 +130,13 @@ def replace_once(page, old, new):
 
 def build():
     records = read_catalog()
+    audit = read_audit(records)
     milestones = read_milestones(records)
     page = (ROOT / "index.html").read_text()
     body = (HERE / "timeline-section.html.in").read_text()
     for key, value in {
-        "COUNT": str(len(records)), "MILESTONES": render_milestones(milestones, records),
-        "WISHBONE": render_wishbone(records), "CATALOG": render_catalog(records),
+        "COUNT": str(len(records)), "COMPONENT_COUNT": str(len(audit.components)), "MILESTONES": render_milestones(milestones, records),
+        "WISHBONE": render_wishbone(records, audit), "CATALOG": render_catalog(records, audit),
         "LEGEND": "".join(f'<li data-volume="{v}">{name}</li>' for v, name in VOLUMES.items()),
         "OPTIONS": "".join(f'<option value="{v}">{name}</option>' for v, name in VOLUMES.items())
     }.items():

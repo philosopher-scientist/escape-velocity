@@ -1,0 +1,1785 @@
+{
+  "reviews": {
+    "I01": "Split sampling validity from a decision-grade recoverable reserve. A detected deposit earns screening credit. A14 independently checks site access and operating costs.",
+    "I02": "Split digging, haulage, buffered refinery feed, and mobile equipment service. I24 owns landed freight offload and first-site startup. These use the same receiving and vehicle interfaces where qualified.",
+    "I03": "Split feed preparation, grade separation and residues. The first is shared with downstream ceramic and metal work. A passing concentrate still leaves independent tailings and rejection obligations.",
+    "I04": "Split recovering water from ice-bearing feed, making it usable for a specific customer, and preserving it in storage and transfer. H02 remains the separate habitat water balance.",
+    "I05": "Split intake/conditioning from durable conversion. Share end-use buffer and custody qualification with I06. A site may choose either source or an independently qualified substitute.",
+    "I06": "Split sustained mineral conversion, endurance/service of hot equipment, and downstream acceptance of the metallic coproduct. Low yields can retire a route without disqualifying other oxygen or metal sources.",
+    "I07": "Split impurity removal, alloy-grade chemistry and usable stock forms. Defect screening and traceable assays reuse I09. A metal product needs to meet the actual converter and fabricator interfaces.",
+    "I08": "Split load-bearing ceramics, insulating/electrical glass or fibres, and reusable ceramic process tooling. These are different buyers and specifications even with common mineral feed.",
+    "I09": "Split protected references and drift recovery, dimensional inspection, chemistry/purity assays, and internal flaw detection. These evidence interfaces can serve multiple production families and are separate from producer-controlled process settings.",
+    "I10": "Split machine-ready stock, stable production, post-process and installed acceptance. Reuse I09 flaw detection and I11 finishing when appropriate. An orbital print alone is an early demonstration.",
+    "I11": "Split machine/fixture availability, cutting tool replacement, and surface finishing. Reuse I09 independent measurement rather than requalifying the reference chain for each part.",
+    "I12": "Split seals, bearings and wear-surface lubrication. Some design families remove a consumable, so preserve explicitly qualified alternatives and negotiate service limits with equipment owners.",
+    "I13": "Split sorting and qualifying reclaimed stock. Reuse I25 warehousing/quarantine and I09 assay where applicable. Declared material losses and refractory grades remain independent demand on fresh stocks.",
+    "I14": "Split structural metal reclamation and functional-material reclamation. Reuse I07 returning metal grade criteria and I25 inventory. An independent recovery route needs a balance of irrecoverables and fresh make-up.",
+    "I15": "Split segregated industrial water, specialty reagent continuity, and industrial gas/vacuum/controlled-environment utilities. Sharing a source with I04/I06 still requires application-grade acceptance and cross-contamination protection.",
+    "I16": "Separate independent electronics input gates: purity and growth of substrate, wafer quality, electrical/ceramic/passive grades, and upstream fab consumables. Imports can buy time but have separate long-storage and qualification limits.",
+    "I17": "Separate qualified die storage, board and package production, passive/magnetic continuity, and repair/screening. Local board overhaul can operate with imported wafers or dies only for the validated stock horizon.",
+    "I18": "Split minimum functional architecture, pattern transfer, controlled process steps, process inspection and yield, and replacement toolchain. A minimal low-density device route remains optional where a different durable control approach passes the same workload and outage test.",
+    "I19": "Keep renewable collection distinct from firm supply, storage and grid distribution. Split resource/dust validation, durable deployable field and locally supported replacement path.",
+    "I20": "Retain civil firm power as an alternative branch. Separate safe serviceable conversion/generation from alternate-source isolation and replacement logistics. Fuel or generator service life stays an explicit external dependency unless separately closed.",
+    "I21": "Split fast energy bridging, long-duration reserve and restart/repair after reserve aging. A single battery or storage technology need not satisfy both temporal roles.",
+    "I22": "Split grid standards/protection and black start with staggered connected loads. Reuse the storage test without assuming a particular primary generation source.",
+    "I23": "Separate usable heat lift from available sink, leak/isolation logistics, and restoration under degraded operation. Share boundary and test data with F05/H08 when environment and duty agree.",
+    "I24": "Split first delivered inventory, offload, local carriage, preproduction worksite, joints/assembly and sustained site utility integration. The F19 delivery-and-start test earns initial checkout credit. I24 then verifies site-level quality and useful output under combined duty. A13 controls the robot fleet.",
+    "I25": "Needs independent freight/handoff, warehousing, spares, tooling and second-generation production evidence. I24 owns physical offload and first activation, P03 vendor loss, A12 software recovery and this parent closes the audited industrial response, scale and repeat-production obligation."
+  },
+  "blockers": [
+    {
+      "id": "I01.1",
+      "title": "Characterize representative local feed samples",
+      "parents": [
+        "I01",
+        "A14"
+      ],
+      "applies": "Before selecting an extraction route or sizing a resource-dependent settlement. An analogue validates method only.",
+      "failure": "Contamination, biased access or unrepresentative depth makes measured grade or volatile content unreliable.",
+      "handoff": "Field survey and sampling → geochemistry and mine planners with coordinates, strata, blanks, replicates and chain of custody. Independently gate sample quality before reserve inference.",
+      "test": "Two teams reconcile blinded samples and reference blanks within predeclared bias and sampling uncertainty across intended strata.",
+      "requires": [],
+      "sources": [
+        "https://doi.org/10.1126/science.1186986",
+        "https://ntrs.nasa.gov/api/citations/20240011783/downloads/Lunar_Regolith_Simulant_Users_Guide_Rev_A_28OCT.pdf",
+        "https://mrmr.cim.org/media/1146/cim-mrmr-bp-guidelines_2019_may2022.pdf"
+      ]
+    },
+    {
+      "id": "I01.2",
+      "title": "Bound recoverable reserves and operating cost",
+      "parents": [
+        "I01",
+        "A14"
+      ],
+      "applies": "Required for crediting a site resource. Independent verified inventory can defer mining for an initial campaign.",
+      "failure": "Detection supplies no defensible lower bound on recoverable quantity or energy demand, leaving site size and contingency unsupported.",
+      "handoff": "Survey and mining pilot → mission supply planner with recoverable inventory distribution, access assumptions, measured loss and an alternate source.",
+      "test": "Independent estimate predicts measured yield and effort for withheld cells and a pilot extraction, with a documented conservative reserve above initial draw.",
+      "requires": [
+        "I01.1"
+      ],
+      "sources": [
+        "https://mrmr.cim.org/media/1146/cim-mrmr-bp-guidelines_2019_may2022.pdf",
+        "https://doi.org/10.1126/science.1186986"
+      ]
+    },
+    {
+      "id": "I02.1",
+      "title": "Operate an excavator in representative conditions",
+      "parents": [
+        "I02"
+      ],
+      "applies": "For routes using mined solids or ice. Imported feed can support early conversion tests.",
+      "failure": "Loss of traction or excessive reaction forces prevents supporting the refinery's actual feed rate.",
+      "handoff": "Excavator supplier → mine operations with rate by hardness and terrain, energy envelope, dust protection and maintenance limits.",
+      "test": "Repeat autonomous or locally controlled digging across declared terrain and feed ranges through a wear interval. Record delivered mass, energy, stoppages and reset time.",
+      "requires": [],
+      "sources": [
+        "https://www.nasa.gov/infrastructure-pilot-excavator/",
+        "https://www.nasa.gov/image-article/nasa-kennedy-digs-latest-robot-test/",
+        "https://ntrs.nasa.gov/citations/20240015957"
+      ]
+    },
+    {
+      "id": "I02.2",
+      "title": "Haul local material to the receiving station",
+      "parents": [
+        "I02",
+        "I24"
+      ],
+      "applies": "Required when extraction and processing are separated. A colocated architecture must prove its own transfer.",
+      "failure": "Transport or route outage starves a working process plant even if the excavator is productive.",
+      "handoff": "Haulage and site civil teams → plant receiving with road/landing-zone clearance, transfer dimensions, dust and dispatch limits. Share verified mobility with landed freight where compatible.",
+      "test": "Deliver the daily refinery consignment and one recovery haul through a declared terrain and vehicle outage, inside time, power and spill allowances.",
+      "requires": [],
+      "sources": [
+        "https://www.nasa.gov/general/nextstep-r-lunar-logistics-and-mobility-studies/",
+        "https://www.nasa.gov/image-article/nasa-kennedy-digs-latest-robot-test/"
+      ]
+    },
+    {
+      "id": "I02.3",
+      "title": "Discharge bulk lots into a measured buffer",
+      "parents": [
+        "I02",
+        "I03",
+        "I24"
+      ],
+      "applies": "Mined solids routes and compatible landed dry cargo. Transfer adapters vary by container and gravity.",
+      "failure": "A bridge, jam or misrouted lot interrupts feed or mingles qualified and unknown stocks.",
+      "handoff": "Mine logistics → receiving and feed preparation with loading interface, lot ID, independent mass read, buffer capacity and rejection path.",
+      "test": "Induce a jam and mixed-lot attempt while maintaining predeclared buffer coverage. Recover and reconcile mass and identity with downstream inventory.",
+      "requires": [],
+      "sources": [
+        "https://www.nasa.gov/infrastructure-pilot-excavator/",
+        "https://www.nasa.gov/general/nextstep-r-lunar-logistics-and-mobility-studies/",
+        "https://techport.nasa.gov/projects/158644"
+      ]
+    },
+    {
+      "id": "I02.4",
+      "title": "Repair mobile excavation and hauling equipment",
+      "parents": [
+        "I02",
+        "I12",
+        "I25"
+      ],
+      "applies": "Mandatory when one fleet sustains survival-critical feed. Reserve stock or independent vehicles can extend repair time.",
+      "failure": "A failed actuator, seal or drive stops mining after commissioning.",
+      "handoff": "Fleet maintenance and storeroom → mine operations with replaceable wear kits, handling fixtures and service/diagnostic time limits.",
+      "test": "Replace a representative failed mobile subsystem in site conditions before the feed buffer expires, then demonstrate rated output and record consumed spares.",
+      "requires": [],
+      "sources": [
+        "https://www.nasa.gov/image-article/nasa-kennedy-digs-latest-robot-test/",
+        "https://ntrs.nasa.gov/citations/20230015308",
+        "https://ntrs.nasa.gov/api/citations/20250004020/downloads/ISM%20Portfolio%20Plan%20Baseline%20for%20Public%20Release%20R1c.pdf"
+      ]
+    },
+    {
+      "id": "I03.1",
+      "title": "Condition heterogeneous mineral feed",
+      "parents": [
+        "I03",
+        "I06",
+        "I08"
+      ],
+      "applies": "Separations, rock furnaces and ceramic construction. Direct-use processes can qualify their own grain acceptance instead.",
+      "failure": "Variable particle size or loose fines damage equipment or invalidate downstream grade and power figures.",
+      "handoff": "Receiving → preparation → separator or furnace with grain-size, moisture, dust and throughput contracts. Part sorting downstream remains independent.",
+      "test": "Blinded lots with fines and oversize fractions yield qualified sizes at stated recovery and power, with contained fugitive mass and measured tool consumption.",
+      "requires": [],
+      "sources": [
+        "https://www.nasa.gov/stmd-flight-opportunities/flight-summaries/testing-30-technologies-on-parabolic-flights-in-2024/",
+        "https://techport.nasa.gov/projects/158644",
+        "https://ntrs.nasa.gov/api/citations/20240011783/downloads/Lunar_Regolith_Simulant_Users_Guide_Rev_A_28OCT.pdf"
+      ]
+    },
+    {
+      "id": "I03.2",
+      "title": "Separate feed to a verified usable grade",
+      "parents": [
+        "I03",
+        "I06",
+        "I07"
+      ],
+      "applies": "Only when the chosen converter requires enrichment. Include direct conversion if its demonstrated net yield closes.",
+      "failure": "A sorter which works on clean feed misclassifies mixed ore and consumes plant capacity in barren material.",
+      "handoff": "Separation plant → metal/ceramic converters with grade, recovery, heterogeneity, contaminant bounds and batch inventory.",
+      "test": "Reconcile grade, rejected fraction and usable output on withheld heterogeneous lots and a site-relevant environment at qualified throughput.",
+      "requires": [
+        "I03.1"
+      ],
+      "sources": [
+        "https://techport.nasa.gov/projects/158644",
+        "https://www.nasa.gov/reference/jsc-in-situ-resource-utilization/"
+      ]
+    },
+    {
+      "id": "I03.3",
+      "title": "Manage tailings and reject streams",
+      "parents": [
+        "I03",
+        "I06",
+        "H22"
+      ],
+      "applies": "For any route generating mineral residue, especially near habitation or sensitive sites.",
+      "failure": "Unmanaged residue closes access, contaminates compatible streams or exhausts waste space.",
+      "handoff": "Ore and thermal processing → site environmental control with segregated mass ledger, containment/handling limits and qualified reuse rules.",
+      "test": "Show a closed input/product/residue mass balance and safe waste containment while one normal handling path is unavailable.",
+      "requires": [],
+      "sources": [
+        "https://techport.nasa.gov/projects/158644",
+        "https://www.nasa.gov/reference/jsc-in-situ-resource-utilization/",
+        "https://www.nasa.gov/reference/jsc-dust/"
+      ]
+    },
+    {
+      "id": "I04.1",
+      "title": "Access ice-bearing solids and preserve volatiles",
+      "parents": [
+        "I04",
+        "I24"
+      ],
+      "applies": "For local frozen water. Alternate source or shipped inventory can defer onsite ice extraction.",
+      "failure": "Feed losses during access and transit make a geological inventory unusable.",
+      "handoff": "Cold-region mine and carrier → volatile extractor with measured incoming water fraction, contamination, handling and transfer losses.",
+      "test": "Move representative frozen lots into the receiver through an interrupted delivery and measure incoming usable volatile mass inside the reserve estimate.",
+      "requires": [
+        "I01.1"
+      ],
+      "sources": [
+        "https://doi.org/10.1126/science.1186986",
+        "https://ntrs.nasa.gov/citations/20240015957"
+      ]
+    },
+    {
+      "id": "I04.2",
+      "title": "Release and capture a useful water stream",
+      "parents": [
+        "I04",
+        "I06"
+      ],
+      "applies": "For an ice route taking credit for recovery. Gas/frost containment needs its own materials and energy accounting.",
+      "failure": "Water leaves the feed uncollected or overloads traps, and apparent extraction exceeds usable output.",
+      "handoff": "Volatile extractor → water treatment with flow, impurity, batch loss and freeze/reset limits.",
+      "test": "Close a measured water mass balance and collect target output across declared dirty-ice mixtures and cold restarts with energy and consumables in budget.",
+      "requires": [
+        "I04.1"
+      ],
+      "sources": [
+        "https://ntrs.nasa.gov/citations/20240015957",
+        "https://www.nasa.gov/reference/jsc-in-situ-resource-utilization/",
+        "https://doi.org/10.1126/science.1186986"
+      ]
+    },
+    {
+      "id": "I04.3",
+      "title": "Qualify separate water grades at custody transfer",
+      "parents": [
+        "I04",
+        "I15",
+        "H02"
+      ],
+      "applies": "For potable, agriculture, coolant or tool-grade buyers as appropriate. First-site inventories may be imported and independently tested.",
+      "failure": "Water labeled usable exceeds a sensitive customer's contaminant limits and contaminates hardware or people.",
+      "handoff": "Treatment and sample lab → utility, process or habitat owner with separately validated specs, lot release, quarantine and reverse-flow controls.",
+      "test": "Blind impurity challenges and two independent assays produce correct pass/reject decisions and no cross-stream release at design flow.",
+      "requires": [],
+      "sources": [
+        "https://www.nasa.gov/missions/station/iss-research/nasa-achieves-water-recovery-milestone-on-international-space-station/",
+        "https://www.nist.gov/metrology/metrological-traceability",
+        "https://www.nasa.gov/reference/jsc-in-situ-resource-utilization/"
+      ]
+    },
+    {
+      "id": "I04.4",
+      "title": "Store and meter a usable water reserve",
+      "parents": [
+        "I04",
+        "I15",
+        "I24"
+      ],
+      "applies": "For any first-site water reserve, including separately verified deliveries.",
+      "failure": "Freeze, leak, pickup failure or unmetered use consumes the reserve before it reaches equipment.",
+      "handoff": "Water supplier → tank/depot operator → end users with volume, inventory age, interface and transfer-loss limits. Use packed or tanked storage according to route.",
+      "test": "Hold and transfer the contracted usable amount after a storage cycle and simulated power/fitting loss. Reconcile mass and remaining reserve.",
+      "requires": [],
+      "sources": [
+        "https://www.nasa.gov/isam/robotic-refueling-mission-3/",
+        "https://www.nasa.gov/missions/station/iss-research/nasa-achieves-water-recovery-milestone-on-international-space-station/",
+        "https://www.nasa.gov/general/nextstep-r-lunar-logistics-and-mobility-studies/"
+      ]
+    },
+    {
+      "id": "I05.1",
+      "title": "Deliver stable conditioned atmospheric feed",
+      "parents": [
+        "I05"
+      ],
+      "applies": "Only for an atmosphere-based oxygen architecture. Absent or unsuitable atmospheres use another route.",
+      "failure": "Variable inlet pressure, dust or contaminants stop production even with a higher-nameplate conversion unit.",
+      "handoff": "Intake, pump and filtration supplier → converter with pressure/composition limits and replacement intervals.",
+      "test": "Maintain inlet spec while cycling dust load, pressure, temperature and restart conditions. Account for inlet power and filter use.",
+      "requires": [],
+      "sources": [
+        "https://www.jpl.nasa.gov/news/nasas-oxygen-generating-experiment-moxie-completes-mars-mission/",
+        "https://www.nasa.gov/reference/jsc-in-situ-resource-utilization/"
+      ]
+    },
+    {
+      "id": "I05.2",
+      "title": "Qualify duty-life atmospheric oxygen conversion",
+      "parents": [
+        "I05"
+      ],
+      "applies": "Applies where conditions and chemistry support the selected gas-conversion architecture.",
+      "failure": "Nominal start-up production overstates seasonal yield or converter life, leaving a missing reserve.",
+      "handoff": "Gas conversion team → oxygen buffer with net mass flow, power, measured byproducts and degraded-operation limits.",
+      "test": "Repeat full operating/restart cycles at the qualified duty schedule, showing usable oxygen flow and contaminants inside contractual bounds after wear.",
+      "requires": [
+        "I05.1"
+      ],
+      "sources": [
+        "https://www.jpl.nasa.gov/news/nasas-oxygen-generating-experiment-moxie-completes-mars-mission/"
+      ]
+    },
+    {
+      "id": "I05.3",
+      "title": "Accept, store and deliver end-use oxygen",
+      "parents": [
+        "I05",
+        "I06",
+        "I21",
+        "H01"
+      ],
+      "applies": "For credited oxygen supply regardless of local production method or protected imports. Qualification differs by end use.",
+      "failure": "A working producer cannot cover demand through leak, isolated train, impurity excursion or depleted gas inventory.",
+      "handoff": "Gas producer → storage operator → life support or industrial buyer with purity, pressure, verified reserve and certified connections. Keep product qualification independent of production route.",
+      "test": "Reject a planted contaminated lot, meter representative demand through one isolated path, and independently reconcile delivered mass and remaining usable reserve within declared uncertainty.",
+      "requires": [],
+      "sources": [
+        "https://www.jpl.nasa.gov/news/nasas-oxygen-generating-experiment-moxie-completes-mars-mission/",
+        "https://www.nasa.gov/isam/robotic-refueling-mission-3/",
+        "https://www.nasa.gov/centers-and-facilities/nasa-successfully-extracts-oxygen-from-lunar-soil-simulant/"
+      ]
+    },
+    {
+      "id": "I06.1",
+      "title": "Convert mineral feed at useful continuous output",
+      "parents": [
+        "I06"
+      ],
+      "applies": "For credited rock-to-oxygen or metal-intermediate path. Demonstrations using simulant do not prove a destination deposit.",
+      "failure": "Evolved gas or solids from an isolated batch do not establish availability or net output at plant duty.",
+      "handoff": "Feed preparation and energy utility → mineral converter → gas and metals custody points with qualified feed range, duty and useful output per unit energy.",
+      "test": "Across representative lots and restarts, reconcile feed, gas and residue and demonstrate delivered net product inside the full energy and consumables budget.",
+      "requires": [
+        "I03.1"
+      ],
+      "sources": [
+        "https://www.nasa.gov/centers-and-facilities/nasa-successfully-extracts-oxygen-from-lunar-soil-simulant/",
+        "https://ntrs.nasa.gov/api/citations/20250004983/downloads/LSIC_MRE_Core_2x3.pdf",
+        "https://opus.lib.uts.edu.au/handle/10453/140630"
+      ]
+    },
+    {
+      "id": "I06.2",
+      "title": "Replace worn hot-process assemblies",
+      "parents": [
+        "I06",
+        "I08",
+        "I25"
+      ],
+      "applies": "For a continuous thermal or electrochemical plant dependent on the selected reactor serviceables.",
+      "failure": "A refractory, electrode, control or vessel failure permanently halts industrial oxygen or metal recovery.",
+      "handoff": "Converter owner → maintenance and supplier with wear curves, safe service window and timed spares paths. I08 may qualify local ceramics where used.",
+      "test": "Replace a selected worn assembly inside reserve time and independently confirm restored yield and product grade.",
+      "requires": [],
+      "sources": [
+        "https://ntrs.nasa.gov/api/citations/20250004983/downloads/LSIC_MRE_Core_2x3.pdf",
+        "https://ntrs.nasa.gov/api/citations/20250004020/downloads/ISM%20Portfolio%20Plan%20Baseline%20for%20Public%20Release%20R1c.pdf"
+      ]
+    },
+    {
+      "id": "I06.3",
+      "title": "Deliver traceable metal intermediates to refining",
+      "parents": [
+        "I06",
+        "I07"
+      ],
+      "applies": "When alloy coproducts are claimed. A plant may instead recover metal through a separately qualified route.",
+      "failure": "Composition, phase or contamination makes material produced alongside oxygen unsuitable for further refinement.",
+      "handoff": "Mineral converter → refiner with mass, speciation, lot IDs and storage requirements. Keep metallurgical value separate from oxygen achievement.",
+      "test": "Refiner independently accepts or rejects representative coproduct lots and recovers the required usable element fraction on accepted lots.",
+      "requires": [
+        "I06.1"
+      ],
+      "sources": [
+        "https://ntrs.nasa.gov/api/citations/20250004983/downloads/LSIC_MRE_Core_2x3.pdf",
+        "https://opus.lib.uts.edu.au/handle/10453/140630",
+        "https://www.nist.gov/programs-projects/metrology-purity-and-contaminants-solid-materials"
+      ]
+    },
+    {
+      "id": "I07.1",
+      "title": "Remove impurities to an agreed refining grade",
+      "parents": [
+        "I07",
+        "I16"
+      ],
+      "applies": "Needed for locally made metal inputs, with electronics and semiconductor stages using much stricter limits.",
+      "failure": "High bulk recovery hides trace impurities which lower ductility, conductivity or lifetime.",
+      "handoff": "Metallurgy and independent assay lab → alloy/fabrication or electronics-grade refining with contamination limits and yield ledger.",
+      "test": "Blind lots spanning intermediate composition pass independent impurity assays and contracted usable yield. Off-grade material is segregated and reconciled.",
+      "requires": [],
+      "sources": [
+        "https://opus.lib.uts.edu.au/handle/10453/140630",
+        "https://www.nist.gov/programs-projects/metrology-purity-and-contaminants-solid-materials",
+        "https://www.nist.gov/metrology/metrological-traceability"
+      ]
+    },
+    {
+      "id": "I07.2",
+      "title": "Control alloy grades and replacement additives",
+      "parents": [
+        "I07",
+        "I14"
+      ],
+      "applies": "Applies to declared structural or functional grades. Alternatives may use a different approved grade and design.",
+      "failure": "Scarce alloying additions or variable chemistry create rejected material and hidden imports.",
+      "handoff": "Alloy and stock team → manufacturing and reclamation with approved chemistry, effect of recycled additions, qualified substitute and demand by lot.",
+      "test": "Release at least three declared lots using independent assays and retained witnesses, with certified properties and all fresh additions and losses measured.",
+      "requires": [
+        "I07.1"
+      ],
+      "sources": [
+        "https://opus.lib.uts.edu.au/handle/10453/140630",
+        "https://www.nist.gov/programs-projects/metrology-purity-and-contaminants-solid-materials",
+        "https://www.nasa.gov/centers-and-facilities/nesc/nasa-additive-manufacturing-standards-support-human-spaceflight/"
+      ]
+    },
+    {
+      "id": "I07.3",
+      "title": "Form refinery output into machine-ready stock",
+      "parents": [
+        "I07",
+        "I10",
+        "I11"
+      ],
+      "applies": "For additive, machining or bulk fabrication as specified. Wire, powder and blanks may qualify separately.",
+      "failure": "A qualified composition cannot enter equipment in the required geometry and material condition.",
+      "handoff": "Refiner and forming shop → fabrication with accepted stock form, surface/defect limits, shipment tags and returned scrap envelope.",
+      "test": "Manufacture and qualify representative stock through receipt in the assigned machine, with documented formed mass, waste, acceptance and stable duty.",
+      "requires": [
+        "I07.2"
+      ],
+      "sources": [
+        "https://www.nist.gov/programs-projects/qualification-am-feedstocks-machines-and-processes",
+        "https://www.nasa.gov/centers-and-facilities/nesc/nasa-additive-manufacturing-standards-support-human-spaceflight/"
+      ]
+    },
+    {
+      "id": "I08.1",
+      "title": "Qualify ceramic shelter and wear materials",
+      "parents": [
+        "I08",
+        "I24"
+      ],
+      "applies": "Any selected load-, shielding- or wear-critical local ceramic. Rock, imported structures or alternate composites require equivalent evidence.",
+      "failure": "Laboratory coupons conceal brittle failure, variable pore structure or weathering in service.",
+      "handoff": "Ceramic processing → site construction and mechanical buyers with class-specific strength, wear, inspection and allowable variability.",
+      "test": "Independent blind lots meet service load, exposure and wear envelope across declared environmental cycling or are rejected before installation.",
+      "requires": [],
+      "sources": [
+        "https://www.nature.com/articles/s41598-024-79504-x",
+        "https://ntrs.nasa.gov/api/citations/20240011783/downloads/Lunar_Regolith_Simulant_Users_Guide_Rev_A_28OCT.pdf",
+        "https://standards.nasa.gov/node/249"
+      ]
+    },
+    {
+      "id": "I08.2",
+      "title": "Qualify functional glass, insulation, or fibres",
+      "parents": [
+        "I08",
+        "I16"
+      ],
+      "applies": "Only for interfaces requiring the selected dielectric, insulating or reinforcement functions.",
+      "failure": "Functional failure occurs despite acceptable structural material, such as leakage or loss of electrical isolation.",
+      "handoff": "Glass/fibre producer → equipment or enclosure integrator with separate dielectric, thermal, fibre, defect, handling and aging limits as used.",
+      "test": "Measured application performance remains inside limits through intended environment and stresses, with a documented field rejection method.",
+      "requires": [],
+      "sources": [
+        "https://www.sciencedirect.com/science/article/pii/S0273117725005319",
+        "https://www.nist.gov/programs-projects/metrology-purity-and-contaminants-solid-materials"
+      ]
+    },
+    {
+      "id": "I08.3",
+      "title": "Replace refractory and ceramic process fixtures",
+      "parents": [
+        "I08",
+        "I06",
+        "I25"
+      ],
+      "applies": "When a furnace, mould, support or insulation item limits industrial uptime. Qualified spare stock can cover early batches.",
+      "failure": "A production line remains unable to make its own material because a foreign crucible or fixture expires first.",
+      "handoff": "Ceramic/tooling team → thermal plant owner with approved wear life, contamination limits and storage or local replenishment path.",
+      "test": "Install an independently qualified replacement in a loaded duty cycle, confirm product contamination and performance, and account for repeated replacement demand.",
+      "requires": [],
+      "sources": [
+        "https://ntrs.nasa.gov/api/citations/20250004983/downloads/LSIC_MRE_Core_2x3.pdf",
+        "https://www.nature.com/articles/s41598-024-79504-x",
+        "https://ntrs.nasa.gov/api/citations/20250004020/downloads/ISM%20Portfolio%20Plan%20Baseline%20for%20Public%20Release%20R1c.pdf"
+      ]
+    },
+    {
+      "id": "I09.1",
+      "title": "Preserve independent calibration references",
+      "parents": [
+        "I09",
+        "I16",
+        "I25",
+        "H12"
+      ],
+      "applies": "Any qualification credited under delayed or absent Earth support.",
+      "failure": "Reference drift or common failure makes apparently accepted products untrustworthy across the whole site.",
+      "handoff": "Metrology lab → independent inspectors and production with a documented uncertainty chain, dissimilar references, records and protected replacement assets.",
+      "test": "Two reference paths agree within declared uncertainties after one is removed or aged, and replacement reference status can be independently reconstructed.",
+      "requires": [],
+      "sources": [
+        "https://www.nist.gov/metrology/metrological-traceability",
+        "https://nvlpubs.nist.gov/nistpubs/ams/NIST.AMS.400-1.pdf"
+      ]
+    },
+    {
+      "id": "I09.2",
+      "title": "Measure critical geometry independently of production",
+      "parents": [
+        "I09",
+        "I10",
+        "I11",
+        "I24"
+      ],
+      "applies": "Machined parts, assembled joints and mixed-feed manufacture where fit or location affects service.",
+      "failure": "Machine offsets or temperature create parts that pass onboard readings and fail after installation.",
+      "handoff": "Dimensional measurement team → fabricators/assembly and independent acceptance with datum, gauge method, limits and a cross-check against reference artefacts.",
+      "test": "In blind inspection after a declared tool or measurement change, detect out-of-tolerance witness parts and demonstrate correct fit for accepted parts.",
+      "requires": [
+        "I09.1"
+      ],
+      "sources": [
+        "https://www.nist.gov/publications/machine-tool-calibration-measurement-modeling-and-compensation-machine-tool-errors",
+        "https://nvlpubs.nist.gov/nistpubs/ams/NIST.AMS.400-1.pdf",
+        "https://www.nist.gov/metrology/metrological-traceability"
+      ]
+    },
+    {
+      "id": "I09.3",
+      "title": "Assay trace contaminants and certify material lots",
+      "parents": [
+        "I09",
+        "I07",
+        "I15",
+        "I16"
+      ],
+      "applies": "Feed, liquids, gases and chip materials each state appropriate detection and uncertainty limits.",
+      "failure": "Unknown impurities propagate through cleaning, refining or semiconductor production with no defensible lot pedigree.",
+      "handoff": "Analytical lab → material/utility buyers with certified references, blinded samples, detection limits and release records. Chemistry differs by application.",
+      "test": "Two valid methods or an independent qualified cross-check correctly classify known and unknown lots around the actual specification limit after one instrument swap.",
+      "requires": [
+        "I09.1"
+      ],
+      "sources": [
+        "https://www.nist.gov/programs-projects/metrology-purity-and-contaminants-solid-materials",
+        "https://www.nist.gov/metrology/metrological-traceability"
+      ]
+    },
+    {
+      "id": "I09.4",
+      "title": "Detect internal flaws before critical installation",
+      "parents": [
+        "I09",
+        "I08",
+        "I10",
+        "I24"
+      ],
+      "applies": "For items whose relevant flaws cannot be detected by surface inspection. Separate witness tests can support low-consequence uses where justified.",
+      "failure": "Hidden cracks or voids pass geometric acceptance and fail under cyclic or peak load.",
+      "handoff": "Independent nondestructive inspection → manufacturing and fracture-control owners with detectable flaw class, calibration artifacts and acceptance limits.",
+      "test": "A blinded defect set establishes the required probability of detection at the specified flaw size. Qualified methods reject failures despite environmental and operator variation.",
+      "requires": [
+        "I09.1"
+      ],
+      "sources": [
+        "https://standards.nasa.gov/node/249",
+        "https://www.nasa.gov/centers-and-facilities/nesc/nasa-additive-manufacturing-standards-support-human-spaceflight/"
+      ]
+    },
+    {
+      "id": "I10.1",
+      "title": "Prepare repeatable additive feedstock lots",
+      "parents": [
+        "I10",
+        "I07",
+        "I14"
+      ],
+      "applies": "For the committed metal-print process, whether wire, powder or another qualified form.",
+      "failure": "Fluctuating feedstock jams equipment, changes part properties or creates adverse handling risks.",
+      "handoff": "Stock preparation → additive cell with required geometry, cleanliness, storage and traceability. I07 supplies chemistry. I14 may provide reclaimed stock.",
+      "test": "Three representative feedstock lots enter a qualified build with verified accepted input quantities, handling constraints and lot quality.",
+      "requires": [
+        "I07.3"
+      ],
+      "sources": [
+        "https://www.nist.gov/programs-projects/qualification-am-feedstocks-machines-and-processes",
+        "https://www.nist.gov/publications/effects-powder-recycling-stainless-steel-powder-and-built-material-properties-metal",
+        "https://www.esa.int/media-advisories/news-media/media/media-advisories/n-49-2024-esa-3d-prints-first-metal-part-on-the-international-space-station"
+      ]
+    },
+    {
+      "id": "I10.2",
+      "title": "Sustain additive throughput under site constraints",
+      "parents": [
+        "I10",
+        "I25"
+      ],
+      "applies": "If metal additive manufacture is used at production scale. Machining or forming can qualify a different route.",
+      "failure": "A single demonstration coupon does not meet product volume, net energy, maintenance or rejection limits.",
+      "handoff": "Additive-cell operator → independent inspectors and inventory planner with lot genealogy, net output, failed builds, utility loads and stoppage data.",
+      "test": "A scheduled run produces net accepted near-net stock at rate through representative restarts. All failures, losses and repair times are counted.",
+      "requires": [
+        "I10.1"
+      ],
+      "sources": [
+        "https://www.esa.int/media-advisories/news-media/media/media-advisories/n-49-2024-esa-3d-prints-first-metal-part-on-the-international-space-station",
+        "https://www.nist.gov/programs-projects/qualification-am-feedstocks-machines-and-processes",
+        "https://www.nasa.gov/centers-and-facilities/nesc/nasa-additive-manufacturing-standards-support-human-spaceflight/"
+      ]
+    },
+    {
+      "id": "I10.3",
+      "title": "Post-process, inspect and install additive spares",
+      "parents": [
+        "I10",
+        "I11",
+        "I24"
+      ],
+      "applies": "For final-use additive parts where qualification matters. Finishing route depends on design and environment.",
+      "failure": "A printed shape reaches inventory without qualified strength, tolerances or demonstrated service life.",
+      "handoff": "Additive team → finishing shop → independent release → installing customer with process history, defect bounds, functional acceptance and duty data.",
+      "test": "Witness tests, independent inspection and installed service of repeated local lots meet declared allowables and reject seeded nonconforming stock.",
+      "requires": [
+        "I10.2",
+        "I09.4"
+      ],
+      "sources": [
+        "https://www.nasa.gov/centers-and-facilities/nesc/nasa-additive-manufacturing-standards-support-human-spaceflight/",
+        "https://standards.nasa.gov/node/249",
+        "https://nvlpubs.nist.gov/nistpubs/ams/NIST.AMS.400-1.pdf"
+      ]
+    },
+    {
+      "id": "I11.1",
+      "title": "Keep machine geometry and fixtures available",
+      "parents": [
+        "I11",
+        "I25"
+      ],
+      "applies": "Workshops relying on precision removal or jigging. Manual or dissimilar equipment may qualify for selected parts.",
+      "failure": "Drift, failed workholding or a controller loss consumes time and makes available blanks useless.",
+      "handoff": "Workshop and controls team → fabricators with maintained machine and datum checks, replaceable workholding and a qualified alternate platform for critical parts.",
+      "test": "After a fixture or control path fails, restore repeatable geometry and make interchangeable witness parts before the declared stock window expires.",
+      "requires": [
+        "I09.2"
+      ],
+      "sources": [
+        "https://www.nist.gov/publications/machine-tool-calibration-measurement-modeling-and-compensation-machine-tool-errors",
+        "https://nvlpubs.nist.gov/nistpubs/ams/NIST.AMS.400-1.pdf",
+        "https://ntrs.nasa.gov/api/citations/20250004020/downloads/ISM%20Portfolio%20Plan%20Baseline%20for%20Public%20Release%20R1c.pdf"
+      ]
+    },
+    {
+      "id": "I11.2",
+      "title": "Replenish cutters and wear-limited fixtures",
+      "parents": [
+        "I11",
+        "I10",
+        "I25"
+      ],
+      "applies": "When cutters, abrasive media, dies, fixtures or inspection hardware wear faster than the logistical supply interval.",
+      "failure": "Fabrication ceases even with working machines and sufficient feedstock.",
+      "handoff": "Tool crib and toolmaker → machining or finishing with life curves, substitute limits, preparation and inspection rules and inventory demand.",
+      "test": "Run a representative production workload through wear and tool replacement. Replacements meet duty life, service time and supply budget on measured output.",
+      "requires": [],
+      "sources": [
+        "https://www.nist.gov/publications/machine-tool-calibration-measurement-modeling-and-compensation-machine-tool-errors",
+        "https://nvlpubs.nist.gov/nistpubs/ams/NIST.AMS.400-1.pdf",
+        "https://ntrs.nasa.gov/api/citations/20250004020/downloads/ISM%20Portfolio%20Plan%20Baseline%20for%20Public%20Release%20R1c.pdf"
+      ]
+    },
+    {
+      "id": "I11.3",
+      "title": "Finish surfaces and fits at assembled tolerances",
+      "parents": [
+        "I11",
+        "I10",
+        "I12"
+      ],
+      "applies": "Part-specific to shafts, bearing/valve interfaces, sealing surfaces or alignment. Omittable for demonstrated noncritical uses.",
+      "failure": "A dimensionally correct but rough, stressed or mismatched surface leaks, binds or wears prematurely.",
+      "handoff": "Fabricator and finishing team → independent dimensional inspection → service team with surface state, datums, fit and maintenance evidence.",
+      "test": "Blind-fit parts from independent lots, verify surface and dimensional requirements and meet declared wear/leakage duty without selective fitting.",
+      "requires": [
+        "I09.2"
+      ],
+      "sources": [
+        "https://nvlpubs.nist.gov/nistpubs/ams/NIST.AMS.400-1.pdf",
+        "https://www.nist.gov/publications/machine-tool-calibration-measurement-modeling-and-compensation-machine-tool-errors",
+        "https://ntrs.nasa.gov/citations/20230015308"
+      ]
+    },
+    {
+      "id": "I12.1",
+      "title": "Replace and reseal pressure and fluid joints",
+      "parents": [
+        "I12",
+        "H07",
+        "I24"
+      ],
+      "applies": "Pressurized, water or gas equipment. Alternate sealing arrangements require equivalent service evidence.",
+      "failure": "Seal deterioration breaks compartment isolation or empties a working fluid reserve.",
+      "handoff": "Soft-goods and seal shop → docking, shelter and fluid maintenance with tolerated contamination, seal life, install tooling and reinspection criteria.",
+      "test": "In dust and temperature cycles, install approved replacement seals and demonstrate the service leakage envelope before and after seeded misinstallation recovery.",
+      "requires": [
+        "I11.3"
+      ],
+      "sources": [
+        "https://ntrs.nasa.gov/citations/20230015308",
+        "https://www.nasa.gov/reference/jsc-dust/"
+      ]
+    },
+    {
+      "id": "I12.2",
+      "title": "Replace bearings and drive interfaces under load",
+      "parents": [
+        "I12",
+        "I25"
+      ],
+      "applies": "For jointed machines, handling gear and production equipment with life-limited drives.",
+      "failure": "A mechanically simple device is immobilized by a single unavailable wear element.",
+      "handoff": "Mechanisms and tooling teams → equipment maintenance with working clearances, fatigue or friction data, stocked or producible elements and recovery fixtures.",
+      "test": "Restore a loaded contaminated or aged assembly with independently measured fit, torque and duty endurance on the planned repair clock.",
+      "requires": [
+        "I11.3"
+      ],
+      "sources": [
+        "https://www.nasa.gov/smallsat-institute/sst-soa/structures-materials-and-mechanisms/",
+        "https://www.nist.gov/publications/machine-tool-calibration-measurement-modeling-and-compensation-machine-tool-errors",
+        "https://www.nasa.gov/reference/jsc-dust/"
+      ]
+    },
+    {
+      "id": "I12.3",
+      "title": "Secure compatible lubricants, coatings or dry interfaces",
+      "parents": [
+        "I12",
+        "I15",
+        "I25"
+      ],
+      "applies": "For wear interfaces requiring specialized material. A dry-running alternative can qualify at the same performance boundary.",
+      "failure": "Hidden lubricant/coating needs deplete or degrade before the mechanical part itself fails.",
+      "handoff": "Process chemistry and tribology → equipment owner with compatibility, shelf/outgassing constraints, replacement quantity and qualification of a lower-dependence alternative.",
+      "test": "Exercise repeat maintenance with the planned supply or alternative under duty exposure. Measure retained lubrication, leakage, wear and inventory.",
+      "requires": [],
+      "sources": [
+        "https://www.nasa.gov/smallsat-institute/sst-soa/structures-materials-and-mechanisms/",
+        "https://www.nasa.gov/reference/jsc-dust/",
+        "https://ntrs.nasa.gov/api/citations/20250004020/downloads/ISM%20Portfolio%20Plan%20Baseline%20for%20Public%20Release%20R1c.pdf"
+      ]
+    },
+    {
+      "id": "I13.1",
+      "title": "Identify, segregate and quarantine polymer returns",
+      "parents": [
+        "I13",
+        "H03",
+        "I25"
+      ],
+      "applies": "Required if practical recycled stock counts toward closure. One controlled source may avoid mixed-sorting scale.",
+      "failure": "Unknown grades or contamination cause repeated line blockage or unreliable products.",
+      "handoff": "Waste collection and returns warehouse → polymer reprocessor with material identification, incompatible streams, grade ownership and rejected-stock disposition.",
+      "test": "Correctly sort blinded batches including contaminated material, block a misrouted batch and trace all mass to a permitted output or hold.",
+      "requires": [],
+      "sources": [
+        "https://ntrs.nasa.gov/api/citations/20250004020/downloads/ISM%20Portfolio%20Plan%20Baseline%20for%20Public%20Release%20R1c.pdf",
+        "https://www.nist.gov/programs-projects/qualification-am-feedstocks-machines-and-processes"
+      ]
+    },
+    {
+      "id": "I13.2",
+      "title": "Reclaim repeatable polymer grades and qualify parts",
+      "parents": [
+        "I13",
+        "I25"
+      ],
+      "applies": "Conditioned polymer loops or closed import allowance. Expansion to medical or structural use requires separate evidence.",
+      "failure": "Reprocessed plastic loses properties or clogs equipment, exhausting fresh-feed reserves.",
+      "handoff": "Reprocessor → feedstock acceptance → manufacturing with lifespan by application, feed loss and make-up demand.",
+      "test": "Run consecutive recovery-to-part cycles with jam recovery and verify usable stock, installed duty, additive depletion and rejected mass.",
+      "requires": [
+        "I13.1"
+      ],
+      "sources": [
+        "https://ntrs.nasa.gov/api/citations/20250004020/downloads/ISM%20Portfolio%20Plan%20Baseline%20for%20Public%20Release%20R1c.pdf",
+        "https://www.nist.gov/programs-projects/qualification-am-feedstocks-machines-and-processes"
+      ]
+    },
+    {
+      "id": "I14.1",
+      "title": "Return structural metal scrap to accepted grades",
+      "parents": [
+        "I14",
+        "I07",
+        "I25"
+      ],
+      "applies": "For metal recycling credited in production. Segregate scrap sources or qualify correction from blends.",
+      "failure": "Repeated use accumulates contaminants or additive loss which silently lowers material quality.",
+      "handoff": "Fabrication returns → reclamation → refinery/fabrication with traceable alloy stream, reject limits, measured losses and fresh make-up.",
+      "test": "Reconcile repeated closed loops and independently certify material and witness-part properties at a predeclared fresh input allowance.",
+      "requires": [
+        "I07.2"
+      ],
+      "sources": [
+        "https://www.nist.gov/publications/effects-powder-recycling-stainless-steel-powder-and-built-material-properties-metal",
+        "https://www.nist.gov/programs-projects/qualification-am-feedstocks-machines-and-processes",
+        "https://www.nist.gov/programs-projects/metrology-purity-and-contaminants-solid-materials"
+      ]
+    },
+    {
+      "id": "I14.2",
+      "title": "Reclaim a specified functional material",
+      "parents": [
+        "I14",
+        "I21",
+        "I25"
+      ],
+      "applies": "For a selected storage, electronics or specialty component whose recovered material has a qualified customer. Substitution may close supply differently.",
+      "failure": "A nominally recovered material fails service performance or consumes more scarce inputs than the qualified supply can replace.",
+      "handoff": "End-of-life asset sorting → specialist recovery → component buyer with recovered quality, residual handling and material balance.",
+      "test": "Repeated recovered lots pass the buyer's functional aging test and close fresh reagent, energy and spent-material inventory at the declared duty scale.",
+      "requires": [],
+      "sources": [
+        "https://www.anl.gov/argonne-scientific-publications/pub/193813",
+        "https://www.nist.gov/programs-projects/metrology-purity-and-contaminants-solid-materials"
+      ]
+    },
+    {
+      "id": "I15.1",
+      "title": "Keep process water grade and drinking water separate",
+      "parents": [
+        "I15",
+        "I04",
+        "H02"
+      ],
+      "applies": "For any utility serving both habitation and industry. Separate standalone utilities may provide equivalent isolation.",
+      "failure": "A process upset or dirty return contaminates potable reserves or shuts both utilities down together.",
+      "handoff": "Utility operators → industrial and habitat buyers with independently monitored quality, routing/connection rules, sampling and isolation triggers.",
+      "test": "Seed a safe surrogate contaminant and loss of one treatment train. Independent samples confirm segregation and sufficient critical service at the intended flow.",
+      "requires": [
+        "I04.3"
+      ],
+      "sources": [
+        "https://www.nasa.gov/missions/station/iss-research/nasa-achieves-water-recovery-milestone-on-international-space-station/",
+        "https://www.nasa.gov/reference/jsc-life-support-subsystems/",
+        "https://www.nist.gov/metrology/metrological-traceability"
+      ]
+    },
+    {
+      "id": "I15.2",
+      "title": "Replace filters, reagents and cleaning consumables",
+      "parents": [
+        "I15",
+        "I12",
+        "I16",
+        "I25"
+      ],
+      "applies": "For processes depending on cleaning, analytical, treatment or finishing inputs. Alternate certified processes can reduce demand.",
+      "failure": "Survival-critical output ends when a filter or small-volume reagent runs out despite abundant primary feedstock.",
+      "handoff": "Process chemistry and supply planning → utilities, machining and semiconductor lines with validated stock age, net rate, recovery, means of resupply or qualified substitutes.",
+      "test": "Run representative loss/supply interruption cycles. Demonstrate output purity using verified replacements and reconcile net rates, shelf life and usable reserve.",
+      "requires": [],
+      "sources": [
+        "https://www.nasa.gov/missions/station/iss-research/nasa-achieves-water-recovery-milestone-on-international-space-station/",
+        "https://www.nasa.gov/reference/jsc-life-support-subsystems/",
+        "https://ntrs.nasa.gov/api/citations/20250004020/downloads/ISM%20Portfolio%20Plan%20Baseline%20for%20Public%20Release%20R1c.pdf",
+        "https://nanolab.berkeley.edu/public/capabilities/capabilities.shtml"
+      ]
+    },
+    {
+      "id": "I15.3",
+      "title": "Sustain clean gases, vacuum and environmental process utilities",
+      "parents": [
+        "I15",
+        "I16",
+        "I18"
+      ],
+      "applies": "For lines needing controlled gas, vacuum or clean environments. Baseline site power and a sheltered workspace alone supply none of these specifications.",
+      "failure": "Pressure, particulate or purity excursions ruin batches and contaminate otherwise qualified production cells.",
+      "handoff": "Gas, vacuum and clean-environment utility operators → sensitive processes with grade, flow, availability, monitored contamination and hardware service boundaries.",
+      "test": "Maintain required quality and availability at simultaneous duty loads and after a declared filter, pump or sensor replacement. Reject affected witness lots when limits are exceeded.",
+      "requires": [],
+      "sources": [
+        "https://www.nasa.gov/reference/jsc-life-support-subsystems/",
+        "https://nanolab.berkeley.edu/public/capabilities/capabilities.shtml",
+        "https://standards.nasa.gov/sites/default/files/standards/NASA/Baseline/0/nasa-std-873910.pdf"
+      ]
+    },
+    {
+      "id": "I16.1",
+      "title": "Certify device-grade precursor purity",
+      "parents": [
+        "I16",
+        "I07",
+        "I18"
+      ],
+      "applies": "Only where substrate or focused device production is credited. Certified imports can support initial production but require replenishment.",
+      "failure": "Trace contaminants in feed survive production or lower yield below needed dependable output.",
+      "handoff": "Purification and analytical lab → crystal/substrate and device teams with target grade, trace impurities and lot pedigree.",
+      "test": "Independent assays on diverse lots meet device-specific uncertainty and detection requirements. Classify blinded near-limit and off-grade lots correctly.",
+      "requires": [
+        "I09.3"
+      ],
+      "sources": [
+        "https://www.nist.gov/programs-projects/metrology-purity-and-contaminants-solid-materials",
+        "https://www.nist.gov/metrology/metrological-traceability",
+        "https://nanolab.berkeley.edu/public/capabilities/capabilities.shtml"
+      ]
+    },
+    {
+      "id": "I16.2",
+      "title": "Produce or replenish defect-controlled substrates",
+      "parents": [
+        "I16",
+        "I18"
+      ],
+      "applies": "For a route claiming locally maintained semiconductor or dielectric substrates. Qualified stored wafers are an interim route.",
+      "failure": "Nominal electronic purity does not prevent crystal defects, nonuniform surfaces or mismatch to the line.",
+      "handoff": "Substrate supplier → device line with form, flatness, thermal and defect characteristics, lot traceability and a documented source/replaceability limit.",
+      "test": "Verify repeated substrate lots against device-line acceptance and a representative device yield floor, including a deliberately out-of-tolerance witness lot.",
+      "requires": [
+        "I16.1",
+        "I09.2"
+      ],
+      "sources": [
+        "https://www.nist.gov/programs-projects/metrology-purity-and-contaminants-solid-materials",
+        "https://www.nist.gov/programs-projects/nanometer-scale-planar-reference-materials",
+        "https://nanolab.berkeley.edu/public/capabilities/capabilities.shtml"
+      ]
+    },
+    {
+      "id": "I16.3",
+      "title": "Replenish electronic conductors, insulators and carriers",
+      "parents": [
+        "I16",
+        "I08",
+        "I17"
+      ],
+      "applies": "For the actual board/package stack. Imported specialist inputs need a qualified interim inventory and substitute path.",
+      "failure": "A locally sourced substrate alone cannot replace failed electronic or power assemblies if routing, insulating or packaging material is missing.",
+      "handoff": "Electrical and ceramics material producers → board/package operations with conductivity, dielectric, thermal, mechanical and contamination grades as applicable.",
+      "test": "Multiple material lots meet independent electrical and physical tests and support accepted end-use assemblies under the intended environment.",
+      "requires": [],
+      "sources": [
+        "https://www.nist.gov/programs-projects/metrology-purity-and-contaminants-solid-materials",
+        "https://www.nist.gov/chips/research-development-programs/national-advanced-packaging-manufacturing-program",
+        "https://sma.nasa.gov/sma-disciplines/eee-parts"
+      ]
+    },
+    {
+      "id": "I16.4",
+      "title": "Hold or reproduce line-critical fab consumables",
+      "parents": [
+        "I16",
+        "I18",
+        "I25"
+      ],
+      "applies": "For selected devices and process line. Trace and qualify replacements for masks, filters, process consumables and calibration stock. Substitutes depend on architecture.",
+      "failure": "Tiny stockouts or expired process material idle a functioning device line for years.",
+      "handoff": "Supply and chemical utility managers → device line with qualified inputs, protected transport, shelf life, discard limit and redesign options.",
+      "test": "Induce loss of a specified source or expired lot, restart from approved alternate inventory or local replenishment, and match the prior accepted device yield.",
+      "requires": [],
+      "sources": [
+        "https://nanolab.berkeley.edu/public/capabilities/capabilities.shtml",
+        "https://www.semi.org/en/products-services/standards/standardsfaq",
+        "https://www.nist.gov/programs-projects/nanometer-scale-planar-reference-materials",
+        "https://www.nist.gov/programs-projects/metrology-purity-and-contaminants-solid-materials"
+      ]
+    },
+    {
+      "id": "I17.1",
+      "title": "Store and screen bare dies and packaged electronic spares",
+      "parents": [
+        "I17",
+        "I16",
+        "I25"
+      ],
+      "applies": "Relevant to imported and local lots. Substitute packaged modules may simplify dies and packaging but still require stock and acceptance.",
+      "failure": "Parts age, latent damage or mixed records increase hidden defects and leave no qualified controllers for replacement.",
+      "handoff": "Components supplier and storeroom → parts assurance and electronics bench with lot genealogy, environmental history, electrical screen and reject rules.",
+      "test": "Recover known-good units from a deliberately mixed and aged inventory under applicable clean handling and electrostatic constraints, and account for useful units and reserve horizon.",
+      "requires": [],
+      "sources": [
+        "https://sma.nasa.gov/sma-disciplines/eee-parts",
+        "https://standards.nasa.gov/sites/default/files/standards/NASA/Baseline/0/nasa-std-873910.pdf",
+        "https://www.nist.gov/chips/research-development-programs/national-advanced-packaging-manufacturing-program"
+      ]
+    },
+    {
+      "id": "I17.2",
+      "title": "Make or repair defensible circuit-board and interconnect stock",
+      "parents": [
+        "I17",
+        "I16"
+      ],
+      "applies": "For boards, connectors, flex assemblies or equivalent modular electronics with approved connection method.",
+      "failure": "Bare devices exist but the site cannot reproduce reliable conductors, insulation, contacts or mechanically supported assemblies.",
+      "handoff": "Board shop → assembly with qualification of substrates, joints, connector fit, inspection and documented field replacement limits.",
+      "test": "Repeat functional and material tests on boards and connections from local or recovered lots after credible environmental service and replacement.",
+      "requires": [
+        "I16.3"
+      ],
+      "sources": [
+        "https://www.nasa.gov/technology/goddard-tech/wallops-engineers-test-printed-electronics-in-space/",
+        "https://www.nist.gov/chips/research-development-programs/national-advanced-packaging-manufacturing-program",
+        "https://sma.nasa.gov/sma-disciplines/eee-parts"
+      ]
+    },
+    {
+      "id": "I17.3",
+      "title": "Package and test devices under mission conditions",
+      "parents": [
+        "I17",
+        "I18"
+      ],
+      "applies": "Required if relying on bare die or locally produced chips. Prequalified replacement modules can bypass local packaging at first.",
+      "failure": "A functional die fails retention, attachment, conduction or thermal loads in the installed system.",
+      "handoff": "Known-good die and package materials → assembly and acceptance with package geometry, thermal interfaces, electrical screening and environmental life limits.",
+      "test": "Known-good devices installed in repeated packages pass independent joint, electrical and environmental duty testing with documented reject causes.",
+      "requires": [
+        "I17.1",
+        "I16.3"
+      ],
+      "sources": [
+        "https://www.nist.gov/chips/research-development-programs/national-advanced-packaging-manufacturing-program",
+        "https://sma.nasa.gov/sma-disciplines/eee-parts",
+        "https://science.nasa.gov/science-research/science-enabling-technology/technology-highlights/integrated-circuits-to-enable-exploration-of-the-harshest-environments-in-the-solar-system/"
+      ]
+    },
+    {
+      "id": "I17.4",
+      "title": "Replenish indispensable passives and power components",
+      "parents": [
+        "I17",
+        "I22",
+        "I25"
+      ],
+      "applies": "Applies to critical boards and converters using capacitors, coils, magnetics and comparable components. Approved redesign can substitute one family.",
+      "failure": "Imported controllers or packaged dies cannot substitute for missing switches, capacitor banks or power magnetics.",
+      "handoff": "Power and electronics suppliers → repair bench or converter operator with real demand, voltage/current service, aging effects and approved substitutes.",
+      "test": "Under a declared part-stock loss, rebuild representative sensor and power stages from the planned supply and pass electrical and degraded-duty tests.",
+      "requires": [],
+      "sources": [
+        "https://sma.nasa.gov/sma-disciplines/eee-parts",
+        "https://www.nist.gov/chips/research-development-programs/national-advanced-packaging-manufacturing-program",
+        "https://standards.nasa.gov/sites/default/files/standards/NASA/Baseline/0/nasa-std-873910.pdf"
+      ]
+    },
+    {
+      "id": "I17.5",
+      "title": "Restore a critical board with verified firmware and diagnostics",
+      "parents": [
+        "I17",
+        "A06",
+        "I25"
+      ],
+      "applies": "For critical electronic subsystems under source and communication loss. A qualified modular swap still needs operational checks.",
+      "failure": "A physically repaired board carries a latent defect, mismatched configuration, or firmware only the vanished supplier can restore.",
+      "handoff": "Parts assurance and repair bench → equipment and software assurance owners with diagnosis, worked configuration, electrical screen and versioned validation record.",
+      "test": "Blind faults and loss of one supplier trigger local module swap or rework. Independent hardware and software tests confirm the recovered duty before the reserve period expires.",
+      "requires": [],
+      "sources": [
+        "https://standards.nasa.gov/sites/default/files/standards/NASA/Baseline/0/nasa-std-873910.pdf",
+        "https://www.nasa.gov/technology/goddard-tech/wallops-engineers-test-printed-electronics-in-space/",
+        "https://ntrs.nasa.gov/api/citations/20250004020/downloads/ISM%20Portfolio%20Plan%20Baseline%20for%20Public%20Release%20R1c.pdf"
+      ]
+    },
+    {
+      "id": "I18.1",
+      "title": "Select and qualify a minimal recoverable control workload",
+      "parents": [
+        "I18",
+        "I17",
+        "A06"
+      ],
+      "applies": "Optional device-line route. Protected inherited hardware or a separately qualified simpler architecture can satisfy the same essential control functions.",
+      "failure": "A chosen local process cannot meet the expedition's real sensing, timing or control functions and is unknowingly compared by feature count.",
+      "handoff": "Systems architecture and operators → device, board and software teams with minimum function and environmental envelope, recoverable designs and an alternative implementation.",
+      "test": "Normal and degraded representative workloads pass timing, sensing and safety checks on the chosen minimal stack and one independently maintained alternative.",
+      "requires": [],
+      "sources": [
+        "https://science.nasa.gov/science-research/science-enabling-technology/technology-highlights/integrated-circuits-to-enable-exploration-of-the-harshest-environments-in-the-solar-system/",
+        "https://nanolab.berkeley.edu/public/capabilities/capabilities.shtml",
+        "https://sma.nasa.gov/sma-disciplines/eee-parts"
+      ]
+    },
+    {
+      "id": "I18.2",
+      "title": "Repeat acceptable pattern transfer and alignment",
+      "parents": [
+        "I18",
+        "I16"
+      ],
+      "applies": "Only for the chosen locally produced device line and appropriate feature scale.",
+      "failure": "Patterns that appear correct individually become electrically unusable when combined across process stages.",
+      "handoff": "Design, mask and patterning functions → device process owner with versioned layouts, overlay, defect and critical dimension limits.",
+      "test": "Independent reference features and product structures pass repeatability and overlay checks after restoring or replacing a key tool. Reject a planted misalignment.",
+      "requires": [
+        "I18.1",
+        "I16.2"
+      ],
+      "sources": [
+        "https://www.nist.gov/publications/critical-dimension-and-overlay-metrology",
+        "https://www.nist.gov/programs-projects/nanometer-scale-planar-reference-materials",
+        "https://nanolab.berkeley.edu/public/capabilities/capabilities.shtml"
+      ]
+    },
+    {
+      "id": "I18.3",
+      "title": "Sustain the chosen controlled device process stages",
+      "parents": [
+        "I18",
+        "I15"
+      ],
+      "applies": "For the qualified process line. Evaluate environmental and clean-utility dependence at the declared device scale.",
+      "failure": "A deposition, transfer or controlled processing step drifts and produces unrecoverable lots even when pattern alignment passes.",
+      "handoff": "Clean utility and process tool operators → process integration with film and interface specifications, maintenance and waste/contamination limits.",
+      "test": "Multiple scheduled staged lots meet independent witness measurements, including operation after one supported interruption with measured losses and turnaround.",
+      "requires": [
+        "I15.3"
+      ],
+      "sources": [
+        "https://nanolab.berkeley.edu/public/capabilities/capabilities.shtml",
+        "https://www.nist.gov/publications/critical-dimension-and-overlay-metrology",
+        "https://www.nist.gov/programs-projects/metrology-purity-and-contaminants-solid-materials"
+      ]
+    },
+    {
+      "id": "I18.4",
+      "title": "Measure functional device yield before system use",
+      "parents": [
+        "I18",
+        "I09",
+        "I17"
+      ],
+      "applies": "For a line credited as a source of essential electronics. Early test structures do not establish operational device yield.",
+      "failure": "A functioning test wafer conceals bad lots or insufficient qualified units after packaging and screen.",
+      "handoff": "Process integration and wafer probe → package and equipment teams with electrical results, yield per wafer, acceptance limits and reject pedigree.",
+      "test": "Repeated independent lots satisfy the accepted-unit floor and package tests for required device functions, with diagnosed reject categories and traceable sampled witnesses.",
+      "requires": [
+        "I18.2",
+        "I18.3",
+        "I17.3"
+      ],
+      "sources": [
+        "https://nanolab.berkeley.edu/public/capabilities/capabilities.shtml",
+        "https://www.nist.gov/chips/research-development-programs/national-advanced-packaging-manufacturing-program",
+        "https://www.nist.gov/programs-projects/nanometer-scale-planar-reference-materials",
+        "https://sma.nasa.gov/sma-disciplines/eee-parts"
+      ]
+    },
+    {
+      "id": "I18.5",
+      "title": "Restore fab tooling and renew its critical upstream inputs",
+      "parents": [
+        "I18",
+        "I25"
+      ],
+      "applies": "For a local device line credited toward continued independence. A protected imported stock supports only its qualified horizon. An alternative control architecture may cover the workload with a different, independently verified supply path.",
+      "failure": "A line can pass one tool replacement while its process gases, masks, calibration references, facilities or proprietary pump spares still depend on a common provider. Loss of that provider ends device production when the first remaining stock fails.",
+      "handoff": "Tooling, process supplies, facilities, inventories and metrology → fab maintenance and independent release. Trace each survival-critical input or service to a qualified renewal or substitute, and give the receiver its usable shelf life, replacement interval, qualified tooling and source dependencies.",
+      "test": "Remove an identified shared supplier or service affecting multiple critical fab inputs. Restore the affected tool or calibration path and make accepted device lots using independently verified substitute or replenished process inputs. Match declared yield and product acceptance before reserve expiry. Validate a renewal path for every critical item beyond its stocked or installed lifetime, and keep any uncovered item open.",
+      "requires": [
+        "I18.4",
+        "I16.4"
+      ],
+      "sources": [
+        "https://nanolab.berkeley.edu/public/capabilities/capabilities.shtml",
+        "https://www.nist.gov/programs-projects/nanometer-scale-planar-reference-materials",
+        "https://ntrs.nasa.gov/api/citations/20250004020/downloads/ISM%20Portfolio%20Plan%20Baseline%20for%20Public%20Release%20R1c.pdf",
+        "https://www.nist.gov/metrology/metrological-traceability"
+      ]
+    },
+    {
+      "id": "I19.1",
+      "title": "Measure the site solar and contamination envelope",
+      "parents": [
+        "I19",
+        "A14"
+      ],
+      "applies": "For a generation plan taking credit for solar at the operating site. A firm source can displace the required solar contribution.",
+      "failure": "Averages overstate power available to actual loads during occlusion, dust, shading and seasonal geometry.",
+      "handoff": "Site survey and array modeling → power architect with calibrated irradiance, obstruction/dust distributions and uncertainty by interval.",
+      "test": "Measured conditions across representative cycles validate a conservative lower power bound and time below minimum load before crediting the field.",
+      "requires": [],
+      "sources": [
+        "https://earth.gsfc.nasa.gov/climate/projects/solar-irradiance/science",
+        "https://www.nasa.gov/directorates/stmd/impact-story-roll-out-solar-arrays/",
+        "https://www.nasa.gov/reference/jsc-dust/",
+        "https://www.nasa.gov/image-article/nasas-dust-shield-successfully-repels-lunar-regolith-on-moon/"
+      ]
+    },
+    {
+      "id": "I19.2",
+      "title": "Deploy, isolate and service a modular collection field",
+      "parents": [
+        "I19",
+        "I22",
+        "I24"
+      ],
+      "applies": "For installed solar arrays or analogous deployable source equipment. Avoid assuming that ground module heritage proves offloading, installation or connections.",
+      "failure": "A stuck deployment mechanism or one isolated branch removes the whole planned power field.",
+      "handoff": "Cargo/civil installation and array owner → distribution operator with deployment clearances, connector requirements, output controls and replacement access.",
+      "test": "Deploy a representative array increment in site-like constraints. Isolate a stuck or degraded module, sustain promised output and replace it using field tools.",
+      "requires": [],
+      "sources": [
+        "https://www.nasa.gov/directorates/stmd/impact-story-roll-out-solar-arrays/",
+        "https://ntrs.nasa.gov/api/citations/20250010948/downloads/ACR25%20-%20WP%20-%20Lunar%20Power%20Strategy.pdf",
+        "https://www.nasa.gov/general/nextstep-r-lunar-logistics-and-mobility-studies/"
+      ]
+    },
+    {
+      "id": "I19.3",
+      "title": "Qualify replacements for array drives and power electronics",
+      "parents": [
+        "I19",
+        "I17",
+        "I25"
+      ],
+      "applies": "Where drives, collectors, wiring or power conversion gate long-lived generation. Stocked replacements and different array formats are interim alternatives.",
+      "failure": "Working collectors cease producing usable electric power when an unavailable control or drive component wears out.",
+      "handoff": "Electronics and mechanical supply → generation owner with qualification, stored service life, replacement tools and alternative compatibility.",
+      "test": "After losing a standard drive or converter, install an approved substitute and restore verified output and isolation limits through a representative duty cycle.",
+      "requires": [],
+      "sources": [
+        "https://www.nasa.gov/directorates/stmd/impact-story-roll-out-solar-arrays/",
+        "https://sma.nasa.gov/sma-disciplines/eee-parts",
+        "https://ntrs.nasa.gov/api/citations/20250010948/downloads/ACR25%20-%20WP%20-%20Lunar%20Power%20Strategy.pdf"
+      ]
+    },
+    {
+      "id": "I20.1",
+      "title": "Deliver firm power at load through a darkness interval",
+      "parents": [
+        "I20",
+        "P08"
+      ],
+      "applies": "Applicable to chosen continuous source and cargo scale. Nuclear proof and civil operating authorization are specific to that route.",
+      "failure": "A nameplate source cannot meet critical site demand at output, environment or duty after installation.",
+      "handoff": "Generation team → site grid and heat service with net output, conversion heat, operating limits and availability at declared degradation and operating interval.",
+      "test": "Independently measure output and heat under full and degraded duty across the qualified interval with source service and reserve accounting.",
+      "requires": [],
+      "sources": [
+        "https://www.nasa.gov/news-release/demonstration-proves-nuclear-fission-system-can-provide-space-exploration-power/",
+        "https://www.nasa.gov/technology/nasa-seeks-partners-to-design-first-nuclear-reactor-for-the-moon/",
+        "https://ntrs.nasa.gov/api/citations/20250010948/downloads/ACR25%20-%20WP%20-%20Lunar%20Power%20Strategy.pdf"
+      ]
+    },
+    {
+      "id": "I20.2",
+      "title": "Keep independent survival service during generator isolation",
+      "parents": [
+        "I20",
+        "I22",
+        "I23"
+      ],
+      "applies": "Applies when interruption of firm source would exceed the tolerable outage. Storage, independent generation or reduced load can bridge within approved limits.",
+      "failure": "A generator isolation or maintenance event simultaneously removes both power and its heat-control systems.",
+      "handoff": "Generation operator and reserve owner → utility operations with safe isolation, shared failure mapping and tested fallback power and thermal boundary.",
+      "test": "Take the primary source out of service in a controlled test, measure survival loads and temperatures within approved margins, then restore the source safely.",
+      "requires": [],
+      "sources": [
+        "https://www.nasa.gov/news-release/demonstration-proves-nuclear-fission-system-can-provide-space-exploration-power/",
+        "https://www.nasa.gov/technology/nasa-seeks-partners-to-design-first-nuclear-reactor-for-the-moon/",
+        "https://www.nrel.gov/docs/fy19osti/72586.pdf"
+      ]
+    },
+    {
+      "id": "I20.3",
+      "title": "Establish a durable replacement plan for firm generation",
+      "parents": [
+        "I20",
+        "I25",
+        "P03"
+      ],
+      "applies": "For long-term power architectures, after initial delivered service life. Source and use depend on route. This is a civil supply and operating-life test.",
+      "failure": "An otherwise functional site loses firm power when an imported generator, reagent or service package expires before replacement.",
+      "handoff": "Energy operator, vendor or local equipment maker → logistics, storage and utility authorities with delivery timing, validated life and accepted substitute interfaces.",
+      "test": "Under a simulated lost shipment or service unit, prove the replacement or architecture change comes online before certified spare energy cover expires.",
+      "requires": [],
+      "sources": [
+        "https://www.nasa.gov/technology/nasa-seeks-partners-to-design-first-nuclear-reactor-for-the-moon/",
+        "https://ntrs.nasa.gov/api/citations/20250010948/downloads/ACR25%20-%20WP%20-%20Lunar%20Power%20Strategy.pdf",
+        "https://science.nasa.gov/wp-content/uploads/2023/04/nasa_systems_engineering_handbook_0.pdf"
+      ]
+    },
+    {
+      "id": "I21.1",
+      "title": "Bridge immediate interruption and start critical loads",
+      "parents": [
+        "I21",
+        "I22"
+      ],
+      "applies": "For any independent habitat using stored reserve or an expressly qualified substitute fast with equivalent power quality.",
+      "failure": "A momentary utility loss shuts down vital controllers before long-duration supplies can enter service.",
+      "handoff": "Short-duration reserve → grid and critical loads with peak power, response time, duty limits and reserve telemetry.",
+      "test": "Transfer design critical loads and one motor or converter transient under a representative outage without crossing ride-through, voltage or restart limits.",
+      "requires": [],
+      "sources": [
+        "https://ntrs.nasa.gov/citations/20200000004",
+        "https://www.nrel.gov/docs/fy19osti/72586.pdf"
+      ]
+    },
+    {
+      "id": "I21.2",
+      "title": "Bank energy for the longest qualified deficit",
+      "parents": [
+        "I21",
+        "I20"
+      ],
+      "applies": "For solar, maintenance outages or analogous slow-return energy sources. Compare storage and supply by actual usable energy and loss.",
+      "failure": "Rated capacity overstates usable depleted or aged reserve during a long outage.",
+      "handoff": "Long-duration storage team → operator with net recoverable kWh, storage losses and validated efficiency at cold, hot and aged states.",
+      "test": "Provide declared critical power through the qualified continuous deficit with measured residual margin after representative aging and environmental loss.",
+      "requires": [],
+      "sources": [
+        "https://www.nasa.gov/general/nasa-regenerative-fuel-cell-testing/",
+        "https://ntrs.nasa.gov/citations/20200000004",
+        "https://ntrs.nasa.gov/api/citations/20250010948/downloads/ACR25%20-%20WP%20-%20Lunar%20Power%20Strategy.pdf"
+      ]
+    },
+    {
+      "id": "I21.3",
+      "title": "Repair storage and restore its reserve inventory",
+      "parents": [
+        "I21",
+        "I25"
+      ],
+      "applies": "For storage credited beyond its initial service interval. Dissimilar protected banks can buy time to replace a failed module.",
+      "failure": "An unrecoverable storage train prevents subsequent black starts or consumes all independent backup in a shared event.",
+      "handoff": "Storage maintainer and spares owner → grid and safety leads with isolation, qualified handling, material replacement, measured recovery time and restored reserve state.",
+      "test": "Take one storage train offline, repair or replace declared modules locally, and independently confirm the recharged, retested inventory before reserve cover is exhausted.",
+      "requires": [],
+      "sources": [
+        "https://ntrs.nasa.gov/citations/20200000004",
+        "https://www.nasa.gov/general/nasa-regenerative-fuel-cell-testing/",
+        "https://ntrs.nasa.gov/api/citations/20250010948/downloads/ACR25%20-%20WP%20-%20Lunar%20Power%20Strategy.pdf"
+      ]
+    },
+    {
+      "id": "I22.1",
+      "title": "Distribute and partition site power safely",
+      "parents": [
+        "I22",
+        "I24"
+      ],
+      "applies": "Site-wide loads with heterogeneous generation or phased modules. A simpler topology may qualify for an early isolated outpost.",
+      "failure": "Connector mismatch, control loss or a feeder fault propagates from a production unit to critical life-support loads.",
+      "handoff": "Source and distribution owners → habitat, robotics and factory loads with standard interfaces, capacity, fault protection and priority/isolation definitions.",
+      "test": "Connect representative dissimilar loads. Inject a safe line or controller fault. Verify timely section isolation, power quality and independent survival load continuity.",
+      "requires": [],
+      "sources": [
+        "https://technology.nasa.gov/patent/LEW-TOPS-181",
+        "https://www.nrel.gov/docs/fy19osti/72586.pdf",
+        "https://ntrs.nasa.gov/api/citations/20250010948/downloads/ACR25%20-%20WP%20-%20Lunar%20Power%20Strategy.pdf"
+      ]
+    },
+    {
+      "id": "I22.2",
+      "title": "Black-start a dead grid with staged loads",
+      "parents": [
+        "I22",
+        "I24"
+      ],
+      "applies": "For site independence regardless of chosen primary source. Separate reserve must provide demonstrated initial power.",
+      "failure": "The site owns stored energy but cannot energize or reconnect control, pumps or generation in a usable order.",
+      "handoff": "Reserve and grid operators → site utility acceptance with independently powered startup controls, load sequence, recovery conditions and no Earth command dependency.",
+      "test": "From a deliberately unpowered island, restart priority loads and restore one isolated circuit within approved limits. Record energy and observed startup bottlenecks.",
+      "requires": [
+        "I21.1",
+        "I22.1"
+      ],
+      "sources": [
+        "https://technology.nasa.gov/patent/LEW-TOPS-181",
+        "https://www.nrel.gov/docs/fy19osti/72586.pdf",
+        "https://www.nrel.gov/docs/fy20osti/75479.pdf"
+      ]
+    },
+    {
+      "id": "I23.1",
+      "title": "Qualify real heat-sink capacity at critical duty",
+      "parents": [
+        "I23",
+        "F05",
+        "H08"
+      ],
+      "applies": "For liquid, gas or electrical processes requiring heat rejection. Vehicle, habitat and site tests share physics but use their own environmental bounds.",
+      "failure": "Nameplate radiator or heat-pump performance misses dust, orientation, environmental temperature and actual duty, forcing survival or process curtailment.",
+      "handoff": "Process, power and habitat load owners → thermal engineering with synchronized loads, site sink, usable heat lift, contamination and operating margins.",
+      "test": "Measure peak/steady delivered heat rejection with representative exposure and geometry. Independently reconcile the heat balance and compare limits during degraded loading.",
+      "requires": [],
+      "sources": [
+        "https://ntrs.nasa.gov/api/citations/20230013900/downloads/NASA%20Thermal%20Control%20Engineering%20Guidebook%20v4.pdf",
+        "https://www.nasa.gov/smallsat-institute/sst-soa/thermal-control/",
+        "https://ntrs.nasa.gov/citations/20240009989"
+      ]
+    },
+    {
+      "id": "I23.2",
+      "title": "Maintain serviceable thermal distribution interfaces",
+      "parents": [
+        "I23",
+        "I12",
+        "I24"
+      ],
+      "applies": "For heat networks with shared coolant service. Independent direct rejection can qualify through equivalent boundaries.",
+      "failure": "A degrading connector, valve or pump empties a loop or strands heat transport even with available sink capacity.",
+      "handoff": "Thermal piping and maintenance teams → utilities and pressure/fluids acceptance with verified connection, isolation, compatible materials and replenishment.",
+      "test": "With a locally replaceable leak or restriction, isolate affected equipment and verify flow, temperature, loss and compatibility after a documented replacement.",
+      "requires": [],
+      "sources": [
+        "https://ntrs.nasa.gov/api/citations/20230013900/downloads/NASA%20Thermal%20Control%20Engineering%20Guidebook%20v4.pdf",
+        "https://www.nasa.gov/smallsat-institute/sst-soa/thermal-control/",
+        "https://www.nasa.gov/isam/"
+      ]
+    },
+    {
+      "id": "I23.3",
+      "title": "Restore heat service with a train offline",
+      "parents": [
+        "I23",
+        "H08",
+        "I25"
+      ],
+      "applies": "For critical loads lacking an acceptable alternate path. Compatible refuge or curtailment may extend repair margin.",
+      "failure": "Thermal redundancy fails because alternate paths share coolant, controls or maintenance access.",
+      "handoff": "Site thermal operations and spares → life support and factory owners with valid reserve time, parts and degraded duty state.",
+      "test": "Disable the largest qualified train, preserve critical temperatures, perform prescribed local repair and repeat measured peak rejection before thermal reserve expires.",
+      "requires": [
+        "I23.1",
+        "I23.2"
+      ],
+      "sources": [
+        "https://ntrs.nasa.gov/api/citations/20230013900/downloads/NASA%20Thermal%20Control%20Engineering%20Guidebook%20v4.pdf",
+        "https://www.nasa.gov/smallsat-institute/sst-soa/thermal-control/",
+        "https://www.nasa.gov/isam/"
+      ]
+    },
+    {
+      "id": "I24.1",
+      "title": "Accept delivered freight against a first-site critical path",
+      "parents": [
+        "I24",
+        "I25",
+        "F21"
+      ],
+      "applies": "Any staged landing or orbital seed, before crew support depends on it. Spare cargo and a different load order can cover specific failures.",
+      "failure": "Crucial gas, tools, deployment equipment or power packages arrive inaccessible, damaged or out of assembly sequence.",
+      "handoff": "Carrier and capture teams → destination receiving with load order, configuration, identity, condition evidence and visible critical-item shortfalls.",
+      "test": "After a mock delayed or lost delivery, independently reconcile minimum deployable inventory and show that a viable alternate sequence or stop condition is enforced.",
+      "requires": [],
+      "sources": [
+        "https://www.nasa.gov/missions/moon-base/nasa-provides-updates-on-moon-base-cargo-landers-tech-demonstrations/",
+        "https://www.nasa.gov/wp-content/uploads/2025/02/2025-ia-workshop-wp-lunar-logistics-and-mobility.pdf",
+        "https://www.nasa.gov/general/nextstep-r-lunar-logistics-and-mobility-studies/",
+        "https://standards.nasa.gov/standard/GSFC/GSFC-STD-7000"
+      ]
+    },
+    {
+      "id": "I24.2",
+      "title": "Offload and secure cargo without external support",
+      "parents": [
+        "I24",
+        "F21",
+        "A13"
+      ],
+      "applies": "For landers, orbital depots or arrival craft according to the intended geometry. Low-mass handoff demonstrations transfer only within their qualified bounds.",
+      "failure": "Useful cargo reaches the destination but cannot be safely removed, restrained or staged.",
+      "handoff": "Lander/vehicle owner → destination handling crew or robots with actual reach, attachment interfaces, center of mass, clearance, staging and recovery limits.",
+      "test": "Offload and restrain representative mass and dimension combinations, recover from an instrumented blocked position or failed actuator, and account for damage and remaining energy.",
+      "requires": [],
+      "sources": [
+        "https://www.nasa.gov/general/nextstep-r-lunar-logistics-and-mobility-studies/",
+        "https://www.nasa.gov/missions/moon-base/nasa-provides-updates-on-moon-base-cargo-landers-tech-demonstrations/",
+        "https://www.nasa.gov/wp-content/uploads/2025/02/2025-ia-workshop-wp-lunar-logistics-and-mobility.pdf"
+      ]
+    },
+    {
+      "id": "I24.3",
+      "title": "Move bulky modules from arrival point to worksite",
+      "parents": [
+        "I24",
+        "I02",
+        "A13"
+      ],
+      "applies": "For non-colocated landing and buildout, or orbital cargo moving between distinct nodes. Colocation qualifies its own short transport and clearance case.",
+      "failure": "A working offloader cannot supply the assembly team because routes, carriers or handling fixtures fail at delivered dimensions.",
+      "handoff": "Arrival handler → haulage/transfer team → assembly with signed custody, compatible envelopes, travel energy, clearance, payload protection and recovery plans.",
+      "test": "Carry or transfer a representative bulky module along a usable route during one handling failure, with accepted delivery condition, location and recharge or propellant margins.",
+      "requires": [],
+      "sources": [
+        "https://www.nasa.gov/general/nextstep-r-lunar-logistics-and-mobility-studies/",
+        "https://www.nasa.gov/wp-content/uploads/2025/02/2025-ia-workshop-wp-lunar-logistics-and-mobility.pdf",
+        "https://www.nasa.gov/missions/moon-base/nasa-provides-updates-on-moon-base-cargo-landers-tech-demonstrations/"
+      ]
+    },
+    {
+      "id": "I24.4",
+      "title": "Prepare a usable landing and production worksite",
+      "parents": [
+        "I24",
+        "A14",
+        "H22"
+      ],
+      "applies": "For surface development. Orbital worksites substitute docking clearances, structural restraint and platform services.",
+      "failure": "Unprepared terrain, contamination or repeated landing/exhaust effects degrade handling, utilities or safe construction access.",
+      "handoff": "Survey and civil teams → landing, handling and construction teams with approved route, foundation/work envelope, protected equipment and dust/control boundaries.",
+      "test": "Verify as-built worksite and one alternate access route against relevant loads and environmental limits after a representative heavy movement or landing-disturbance experiment.",
+      "requires": [],
+      "sources": [
+        "https://ntrs.nasa.gov/citations/20205007535",
+        "https://www.nasa.gov/general/nextstep-r-lunar-logistics-and-mobility-studies/",
+        "https://www.nasa.gov/wp-content/uploads/2025/02/2025-ia-workshop-wp-lunar-logistics-and-mobility.pdf",
+        "https://www.nasa.gov/reference/jsc-dust/"
+      ]
+    },
+    {
+      "id": "I24.5",
+      "title": "Assemble, inspect and replace a useful structure or service bay",
+      "parents": [
+        "I24",
+        "I08",
+        "I09",
+        "A13"
+      ],
+      "applies": "For chosen first-site structural architecture, with pressure barriers assessed separately as applicable.",
+      "failure": "Demonstrated materials cannot be joined, inspected or replaced at the installed scale and interface.",
+      "handoff": "Material, joint and robotic assembly owners → construction acceptance and utility installers with tolerance, load, inspection, repair limits and local input records.",
+      "test": "Assemble a load-representative bay, measure installed geometry and joint strength, replace a seeded defective section and requalify accessible service interfaces.",
+      "requires": [
+        "I09.2"
+      ],
+      "sources": [
+        "https://www.darpa.mil/news/2026/nom4d-program-demonstrates-automated-in-space-assembly",
+        "https://ntrs.nasa.gov/citations/20205007535",
+        "https://standards.nasa.gov/node/249"
+      ]
+    },
+    {
+      "id": "I24.6",
+      "title": "Integrate site utilities before first sustained production",
+      "parents": [
+        "I24",
+        "I22",
+        "I23",
+        "F21"
+      ],
+      "applies": "After arrival systems prove accessible working cargo, test the first operational plant at recurring duty. Dedicated temporary utilities can support the early stage with their own qualification.",
+      "failure": "Individually commissioned freight cannot produce sustained service because permanent power, cooling, process utilities or demand sequencing fail when operated together.",
+      "handoff": "Transport and initial function checkout → site systems integration → production owner with a staged loading sequence, accepted utility capacities and independent readiness release. Reuse F19 cargo checkout evidence where boundaries agree.",
+      "test": "Start the staged site's declared process under concurrent utility loads and hold accepted net output over its operating interval. Disable a preliminary service and independently verify reserve cover, prioritized loads, safe restart and renewed output.",
+      "requires": [
+        "I24.1"
+      ],
+      "sources": [
+        "https://www.nasa.gov/missions/moon-base/nasa-provides-updates-on-moon-base-cargo-landers-tech-demonstrations/",
+        "https://www.nasa.gov/wp-content/uploads/2025/02/2025-ia-workshop-wp-lunar-logistics-and-mobility.pdf",
+        "https://www.nasa.gov/isam/",
+        "https://ntrs.nasa.gov/api/citations/20250010948/downloads/ACR25%20-%20WP%20-%20Lunar%20Power%20Strategy.pdf"
+      ]
+    },
+    {
+      "id": "I25.1",
+      "title": "Package, dispatch and trace critical supplies through shipping",
+      "parents": [
+        "I25",
+        "P03",
+        "F21"
+      ],
+      "applies": "For imported or cross-site industrial inputs. Locally sourced materials need traceability over their own route.",
+      "failure": "Nominally purchased stock is damaged, misrouted, untraceable or late without triggering an alternate source.",
+      "handoff": "Supplier, packer and carrier → receiving with manifest, orientation and environmental limits, condition/lot IDs and exception handling through transport and handoff.",
+      "test": "An instrumented representative shipment reaches receiving with declared condition and traceability. Routing, damage or loss is detected with tested alternate dispatch or cancellation.",
+      "requires": [],
+      "sources": [
+        "https://standards.nasa.gov/standard/GSFC/GSFC-STD-7000",
+        "https://www.nasa.gov/general/nextstep-r-lunar-logistics-and-mobility-studies/",
+        "https://www.nasa.gov/wp-content/uploads/2025/02/2025-ia-workshop-wp-lunar-logistics-and-mobility.pdf",
+        "https://science.nasa.gov/wp-content/uploads/2023/04/nasa_systems_engineering_handbook_0.pdf"
+      ]
+    },
+    {
+      "id": "I25.2",
+      "title": "Locate, quarantine and issue warehouse inventory locally",
+      "parents": [
+        "I25",
+        "I17",
+        "I24"
+      ],
+      "applies": "First-site inventory, emergency stores and long-term factory operation. Manual fallback is required where radio tags or computers are the only index.",
+      "failure": "Physical spares cannot be found or damaged and rejected lots are issued as serviceable.",
+      "handoff": "Receiving and inspection → warehouse → maintenance with inventory location, quarantine state, independent identification and verified timed issue.",
+      "test": "Trace random items physically including a planted wrong or quarantined lot. Recover from tracking or power loss and issue the correct critical spare before its service deadline.",
+      "requires": [],
+      "sources": [
+        "https://www.nasa.gov/logistics-tracking-2/",
+        "https://ntrs.nasa.gov/citations/20240000652",
+        "https://sma.nasa.gov/sma-disciplines/eee-parts",
+        "https://www.nasa.gov/wp-content/uploads/2025/02/2025-ia-workshop-wp-lunar-logistics-and-mobility.pdf"
+      ]
+    },
+    {
+      "id": "I25.3",
+      "title": "Preserve stock usability through long storage and transit",
+      "parents": [
+        "I25",
+        "I16",
+        "I17"
+      ],
+      "applies": "For stock subject to temperature, pressure, contamination or shelf aging. This is not proof of century-scale life based on a short test.",
+      "failure": "Aggregate inventory hides expired seals, contaminated wafers or damaged electronics until a repair is needed.",
+      "handoff": "Warehouse environmental monitoring and stock assurance → repair and fabrication with exposure history, expiry evidence, validated package and site quarantine boundaries.",
+      "test": "Sample representative aged or transport-stressed lots independently, expose a planted excursion and restore compliant inventory without quietly counting rejected stock.",
+      "requires": [],
+      "sources": [
+        "https://sma.nasa.gov/sma-disciplines/eee-parts",
+        "https://standards.nasa.gov/standard/GSFC/GSFC-STD-7000",
+        "https://www.nasa.gov/logistics-tracking-2/",
+        "https://ntrs.nasa.gov/api/citations/20250004020/downloads/ISM%20Portfolio%20Plan%20Baseline%20for%20Public%20Release%20R1c.pdf"
+      ]
+    },
+    {
+      "id": "I25.4",
+      "title": "Cover real wear rates and long procurement gaps with spares",
+      "parents": [
+        "I25",
+        "I15",
+        "P03"
+      ],
+      "applies": "For any committed architecture through the longest credible supply gap, prioritized by service consequence and demand uncertainty.",
+      "failure": "Nominal replenishment assumes an unavailable source or usage rate and a critical stock depletes early.",
+      "handoff": "Maintenance, buyers and demand modelers → site inventory planner with measured consumption, interchangeability, reserve, storage life and reordering or local make decisions.",
+      "test": "Show that qualified on-hand plus credible local replenishment covers verified demand and uncertainty through a declared supplier/transport outage. Independently demonstrate that the critical reserve trigger initiates recovery.",
+      "requires": [],
+      "sources": [
+        "https://ntrs.nasa.gov/api/citations/20250004020/downloads/ISM%20Portfolio%20Plan%20Baseline%20for%20Public%20Release%20R1c.pdf",
+        "https://www.nasa.gov/wp-content/uploads/2025/02/2025-ia-workshop-wp-lunar-logistics-and-mobility.pdf",
+        "https://sma.nasa.gov/sma-disciplines/eee-parts",
+        "https://science.nasa.gov/wp-content/uploads/2023/04/nasa_systems_engineering_handbook_0.pdf"
+      ]
+    },
+    {
+      "id": "I25.5",
+      "title": "Scale a repeatable line without hiding queue and reject costs",
+      "parents": [
+        "I25",
+        "I10",
+        "I11"
+      ],
+      "applies": "Required when many sites or survival-critical workloads depend on qualified production rate. Replicate smaller cells if that passes total constraints better.",
+      "failure": "Acceptable first articles never become adequate output under loading, maintenance, defect and labor variation.",
+      "handoff": "Factory engineering and utility/inventory owners → operators and customer acceptance with measurable takt, utilization, tool life, quality, spares, energy and competing demands.",
+      "test": "Run enough representative shifts or duty cycles to demonstrate net accepted units per period, reserve and recovery after a fault, with actual queue, staffing, scrap and lost hours reported.",
+      "requires": [
+        "I25.4"
+      ],
+      "sources": [
+        "https://ntrs.nasa.gov/api/citations/20250004020/downloads/ISM%20Portfolio%20Plan%20Baseline%20for%20Public%20Release%20R1c.pdf",
+        "https://www.nist.gov/programs-projects/qualification-am-feedstocks-machines-and-processes",
+        "https://science.nasa.gov/wp-content/uploads/2023/04/nasa_systems_engineering_handbook_0.pdf"
+      ]
+    },
+    {
+      "id": "I25.6",
+      "title": "Maintain the tooling and references that release replacements",
+      "parents": [
+        "I25",
+        "I09",
+        "I11",
+        "A12"
+      ],
+      "applies": "Required to credit production under an Earth-support interruption rather than one stocked tool set.",
+      "failure": "The tools that make or inspect replacements lose calibration or fail as a shared dependency across the factory.",
+      "handoff": "Machine maintenance, metrology and software archive teams → production release owners with independent references, rebuild instructions, repair or substitute tooling and validated configuration.",
+      "test": "Remove one bottleneck tool and its original inspection or control path. Restore qualified function using locally owned alternatives and independently accept a replacement part.",
+      "requires": [
+        "I09.1",
+        "I11.1"
+      ],
+      "sources": [
+        "https://www.nist.gov/publications/machine-tool-calibration-measurement-modeling-and-compensation-machine-tool-errors",
+        "https://ntrs.nasa.gov/api/citations/20250004020/downloads/ISM%20Portfolio%20Plan%20Baseline%20for%20Public%20Release%20R1c.pdf",
+        "https://science.nasa.gov/wp-content/uploads/2023/04/nasa_systems_engineering_handbook_0.pdf"
+      ]
+    },
+    {
+      "id": "I25.7",
+      "title": "Build and qualify a successor production cell",
+      "parents": [
+        "I25",
+        "I24",
+        "P12"
+      ],
+      "applies": "Only for the claimed critical industrial family. Use specific audited protected imports and environmental controls. A cell never proves an entire economy.",
+      "failure": "One successfully repaired founder cell cannot produce a successor with enough uptime and repeatable quality before its installed tooling wears out.",
+      "handoff": "Founding production cell, utility, parts assurance and knowledge owners → successor operators with qualified parts, tooling, interface specs, designs, instruction and independent release criteria.",
+      "test": "The successor team assembles and commissions a second cell using declared local or protected sources. Qualified output meets the benchmark through one simulated original-cell outage, with a ledger for replacing its limiting imports.",
+      "requires": [
+        "I25.5",
+        "I25.6"
+      ],
+      "sources": [
+        "https://ntrs.nasa.gov/api/citations/20250004020/downloads/ISM%20Portfolio%20Plan%20Baseline%20for%20Public%20Release%20R1c.pdf",
+        "https://www.nasa.gov/isam/",
+        "https://science.nasa.gov/wp-content/uploads/2023/04/nasa_systems_engineering_handbook_0.pdf"
+      ]
+    }
+  ],
+  "source_titles": {
+    "https://doi.org/10.1126/science.1186986": "LCROSS water in ejecta",
+    "https://mrmr.cim.org/media/1146/cim-mrmr-bp-guidelines_2019_may2022.pdf": "CIM mineral resource and reserve estimation guidance",
+    "https://ntrs.nasa.gov/api/citations/20240011783/downloads/Lunar_Regolith_Simulant_Users_Guide_Rev_A_28OCT.pdf": "NASA lunar regolith simulant users guide",
+    "https://www.nasa.gov/infrastructure-pilot-excavator/": "NASA Infrastructure Pilot Excavator",
+    "https://www.nasa.gov/image-article/nasa-kennedy-digs-latest-robot-test/": "NASA RASSOR site-preparation test",
+    "https://ntrs.nasa.gov/citations/20240015957": "NASA Break the Ice lunar challenge results",
+    "https://techport.nasa.gov/projects/158644": "NASA lunar regolith beneficiation flight tests",
+    "https://www.nasa.gov/stmd-flight-opportunities/flight-summaries/testing-30-technologies-on-parabolic-flights-in-2024/": "NASA parabolic-flight technology demonstration summary",
+    "https://www.nasa.gov/general/nextstep-r-lunar-logistics-and-mobility-studies/": "NASA lunar logistics, mobility and cargo handling studies",
+    "https://www.nasa.gov/reference/jsc-in-situ-resource-utilization/": "NASA ISRU approaches and test facilities",
+    "https://www.jpl.nasa.gov/news/nasas-oxygen-generating-experiment-moxie-completes-mars-mission/": "JPL MOXIE Mars results",
+    "https://www.nasa.gov/missions/station/iss-research/nasa-achieves-water-recovery-milestone-on-international-space-station/": "NASA ISS water recovery demonstration",
+    "https://www.nasa.gov/isam/robotic-refueling-mission-3/": "NASA robotic fluid-transfer experiment",
+    "https://www.nasa.gov/centers-and-facilities/nasa-successfully-extracts-oxygen-from-lunar-soil-simulant/": "NASA CaRD ground-vacuum test",
+    "https://ntrs.nasa.gov/api/citations/20250004983/downloads/LSIC_MRE_Core_2x3.pdf": "NASA molten regolith electrolysis testing",
+    "https://opus.lib.uts.edu.au/handle/10453/140630": "Lomax et al. oxygen and metal coproduct experiment",
+    "https://www.nist.gov/programs-projects/metrology-purity-and-contaminants-solid-materials": "NIST purity and contaminant metrology",
+    "https://www.nist.gov/metrology/metrological-traceability": "NIST measurement traceability policy and guidance",
+    "https://www.nist.gov/publications/machine-tool-calibration-measurement-modeling-and-compensation-machine-tool-errors": "NIST machine-tool calibration",
+    "https://nvlpubs.nist.gov/nistpubs/ams/NIST.AMS.400-1.pdf": "NIST on-machine measurement use cases",
+    "https://standards.nasa.gov/node/249": "NASA fracture-critical hardware nondestructive evaluation requirements",
+    "https://www.nist.gov/programs-projects/qualification-am-feedstocks-machines-and-processes": "NIST additive feedstock, machine and process qualification",
+    "https://www.nasa.gov/centers-and-facilities/nesc/nasa-additive-manufacturing-standards-support-human-spaceflight/": "NASA additive manufacturing qualification standards",
+    "https://www.esa.int/media-advisories/news-media/media/media-advisories/n-49-2024-esa-3d-prints-first-metal-part-on-the-international-space-station": "ESA orbital metal printing result",
+    "https://www.sciencedirect.com/science/article/pii/S0273117725005319": "Lunar regolith simulant fibre manufacturing study",
+    "https://www.nature.com/articles/s41598-024-79504-x": "Vacuum microwave heating of basaltic regolith simulant",
+    "https://ntrs.nasa.gov/api/citations/20250004020/downloads/ISM%20Portfolio%20Plan%20Baseline%20for%20Public%20Release%20R1c.pdf": "NASA in-space manufacturing portfolio plan",
+    "https://www.nasa.gov/reference/jsc-dust/": "NASA lunar dust effects and testing",
+    "https://ntrs.nasa.gov/citations/20230015308": "NASA dust-tolerant lunar docking and hatch seal testing",
+    "https://www.nist.gov/publications/effects-powder-recycling-stainless-steel-powder-and-built-material-properties-metal": "NIST recycled metal powder study",
+    "https://www.anl.gov/argonne-scientific-publications/pub/193813": "Argonne cathode-upcycling research",
+    "https://www.nasa.gov/smallsat-institute/sst-soa/structures-materials-and-mechanisms/": "NASA spacecraft structures, materials, and mechanisms survey",
+    "https://www.nasa.gov/reference/jsc-life-support-subsystems/": "NASA life support subsystems and monitoring",
+    "https://www.nist.gov/programs-projects/nanometer-scale-planar-reference-materials": "NIST nanometre reference materials",
+    "https://www.nist.gov/publications/critical-dimension-and-overlay-metrology": "NIST critical dimension and overlay metrology",
+    "https://nanolab.berkeley.edu/public/capabilities/capabilities.shtml": "Berkeley Marvell NanoLab fabrication capabilities",
+    "https://science.nasa.gov/science-research/science-enabling-technology/technology-highlights/integrated-circuits-to-enable-exploration-of-the-harshest-environments-in-the-solar-system/": "NASA silicon carbide electronics endurance demonstration",
+    "https://www.semi.org/en/products-services/standards/standardsfaq": "SEMI semiconductor manufacturing standards orientation",
+    "https://www.nasa.gov/technology/goddard-tech/wallops-engineers-test-printed-electronics-in-space/": "NASA printed electronics flight experiment",
+    "https://www.nist.gov/chips/research-development-programs/national-advanced-packaging-manufacturing-program": "NIST advanced packaging program",
+    "https://sma.nasa.gov/sma-disciplines/eee-parts": "NASA electrical and electronic parts assurance",
+    "https://standards.nasa.gov/sites/default/files/standards/NASA/Baseline/0/nasa-std-873910.pdf": "NASA electrical and electronic parts assurance standard",
+    "https://www.nasa.gov/directorates/stmd/impact-story-roll-out-solar-arrays/": "NASA roll-out solar arrays flight heritage",
+    "https://earth.gsfc.nasa.gov/climate/projects/solar-irradiance/science": "NASA measured solar irradiance",
+    "https://ntrs.nasa.gov/citations/20240009989": "NASA rover thermal impacts of lunar dust",
+    "https://www.nasa.gov/image-article/nasas-dust-shield-successfully-repels-lunar-regolith-on-moon/": "NASA Blue Ghost lunar dust shield result",
+    "https://www.nasa.gov/news-release/demonstration-proves-nuclear-fission-system-can-provide-space-exploration-power/": "NASA Kilopower ground test",
+    "https://www.nasa.gov/technology/nasa-seeks-partners-to-design-first-nuclear-reactor-for-the-moon/": "NASA Lunar Reactor-1 solicitation",
+    "https://ntrs.nasa.gov/api/citations/20250010948/downloads/ACR25%20-%20WP%20-%20Lunar%20Power%20Strategy.pdf": "NASA integrated lunar power strategy",
+    "https://www.nasa.gov/general/nasa-regenerative-fuel-cell-testing/": "NASA regenerative fuel-cell test",
+    "https://ntrs.nasa.gov/citations/20200000004": "NASA ISS lithium-ion battery system and service status",
+    "https://technology.nasa.gov/patent/LEW-TOPS-181": "NASA universal lunar power converter",
+    "https://www.nrel.gov/docs/fy19osti/72586.pdf": "NREL microgrids for energy resilience",
+    "https://www.nrel.gov/docs/fy20osti/75479.pdf": "NREL validation of advanced distributed energy and microgrid controls",
+    "https://ntrs.nasa.gov/api/citations/20230013900/downloads/NASA%20Thermal%20Control%20Engineering%20Guidebook%20v4.pdf": "NASA passive thermal-control engineering guide",
+    "https://www.nasa.gov/smallsat-institute/sst-soa/thermal-control/": "NASA spacecraft thermal-control state of the art",
+    "https://www.nasa.gov/missions/moon-base/nasa-provides-updates-on-moon-base-cargo-landers-tech-demonstrations/": "NASA first-site cargo lander plans and demonstrations",
+    "https://www.nasa.gov/wp-content/uploads/2025/02/2025-ia-workshop-wp-lunar-logistics-and-mobility.pdf": "NASA lunar logistics and mobility architecture paper",
+    "https://ntrs.nasa.gov/citations/20205007535": "NASA MMPACT lunar surface construction development",
+    "https://www.darpa.mil/news/2026/nom4d-program-demonstrates-automated-in-space-assembly": "DARPA orbital automated truss assembly",
+    "https://www.nasa.gov/logistics-tracking-2/": "NASA in-space logistics tracking",
+    "https://ntrs.nasa.gov/citations/20240000652": "NASA short-window RFID localization experiment",
+    "https://standards.nasa.gov/standard/GSFC/GSFC-STD-7000": "NASA general environmental verification standard",
+    "https://www.nasa.gov/isam/": "NASA in-space servicing, assembly, and manufacturing",
+    "https://science.nasa.gov/wp-content/uploads/2023/04/nasa_systems_engineering_handbook_0.pdf": "NASA systems engineering handbook"
+  }
+}

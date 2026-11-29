@@ -5,6 +5,7 @@ import json
 from pathlib import Path
 import sys
 
+from component_audit import audit_panel, read_audit
 from timeline_data import CATALOG, ROOT, VOLUMES, read_catalog, require
 
 HERE = Path(__file__).resolve().parent
@@ -29,7 +30,7 @@ def read_relations(records):
     return relations
 
 
-def simple_index(records, relations):
+def simple_index(records, relations, audit):
     """Include navigable connections in browsers with scripting disabled."""
     children = defaultdict(list)
     for row in records.values():
@@ -57,14 +58,17 @@ def simple_index(records, relations):
                       f'<p>{escape(VOLUMES[row["volume"]])} · {escape(row["Sector"])}</p>'
                       f'<p>{escape(row["Advance"])}</p><p>Depends on · {linked(row["prerequisites"])}</p>'
                       f'<p>Unlocks · {linked(children[key])}</p>'
-                      + (f'<p>Research hypotheses</p><ul>{"".join(related)}</ul>' if related else '') + '</article>')
+                      + (f'<p>Research hypotheses</p><ul>{"".join(related)}</ul>' if related else '') + audit_panel(key, audit) + '</article>')
     return "".join(blocks)
 
 
 def build():
     records = read_catalog()
     relations = read_relations(records)
-    payload = {"volumes": VOLUMES, "records": list(records.values()), "relations": relations}
+    audit = read_audit(records)
+    payload = {"volumes": VOLUMES, "records": list(records.values()), "relations": relations,
+               "blockers": list(audit.components.values()), "reviews": audit.reviews,
+               "sourceLabels": audit.citations}
     raw = json.dumps(payload, ensure_ascii=False, separators=(",", ":")).replace("<", r"\u003c")
     page = (HERE / "relationship.html.in").read_text()
     replacements = {
@@ -75,7 +79,8 @@ def build():
         "COUNT": str(len(records)),
         "PREREQUISITES": str(sum(len(row["prerequisites"]) for row in records.values())),
         "HYPOTHESES": str(len(relations)),
-        "STATIC_INDEX": simple_index(records, relations),
+        "STATIC_INDEX": simple_index(records, relations, audit),
+        "BLOCKERS": str(len(audit.components)),
     }
     for token, value in replacements.items():
         marker = "{{" + token + "}}"

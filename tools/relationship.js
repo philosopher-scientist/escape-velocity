@@ -1,10 +1,25 @@
 (() => {
-  const {records, relations, volumes} = JSON.parse(document.getElementById('dataset').textContent);
+  const {records, relations, volumes, blockers, reviews, sourceLabels} = JSON.parse(document.getElementById('dataset').textContent);
   const el = id => document.getElementById(id);
   const byId = new Map(records.map(r => [r.key, r]));
-  const sourceNames = new Map(records.flatMap(r => r.sources.map(([label, url]) => [url, label])));
-  const children = new Map(records.map(r => [r.key, []]));
-  for (const r of records) for (const pred of r.prerequisites) children.get(pred).push(r.key);
+  const scopes = [];
+  const components = blockers.map(item => {
+    const parent = byId.get(item.parents[0]);
+    for (const key of item.parents) scopes.push({from:item.id,to:key,type:'scope'});
+    const record = {
+      key:item.id, title:item.title, volume:parent.volume, Sector:parent.Sector,
+      prerequisites:item.requires, Advance:item.failure, audit:item,
+      sources:item.sources.map(url => [sourceLabels[url] || new URL(url).hostname, url])
+    };
+    byId.set(item.id, record);
+    return record;
+  });
+  const allRecords = [...records, ...components];
+  const children = new Map(allRecords.map(r => [r.key, []]));
+  for (const r of allRecords) for (const pred of r.prerequisites) children.get(pred).push(r.key);
+
+  function withComponents() { return el('components').checked; }
+  function visibleRecords() { return withComponents() ? allRecords : records; }
   let selected = null;
 
   function node(tag, content, className) {
@@ -26,9 +41,10 @@
 
   function showIndex() {
     const term = el('search').value.trim().toLowerCase();
-    const visible = records.filter(r => (!el('sector').value || r.volume === el('sector').value) &&
-      [r.key, r.title, r.Sector, volumes[r.volume]].join(' ').toLowerCase().includes(term));
-    el('dir-count').textContent = visible.length + ' of ' + records.length + ' innovations';
+    const available = visibleRecords();
+    const visible = available.filter(r => (!el('sector').value || r.volume === el('sector').value) &&
+      [r.key, r.title, r.Sector, volumes[r.volume], r.audit?.handoff || ''].join(' ').toLowerCase().includes(term));
+    el('dir-count').textContent = visible.length + ' of ' + available.length + ' records';
     el('innovation-list').replaceChildren(...visible.map(r => entryLink(r,true)));
     if (!visible.length) el('innovation-list').append(node('p','No matches. Try another name or workstream.','empty'));
   }
@@ -52,11 +68,29 @@
       item.append(entryLink(r),node('span',edge.label + ' · ' + volumes[r.volume] + ' · ' + r.Sector,'edge-meta'));
       if (edge.relation && !compact) {
         item.append(node('p',edge.relation.note,'explanation'),
-          sources(edge.relation.evidence.map(url => [sourceNames.get(url),url])));
+          sources(edge.relation.evidence.map(url => [sourceLabels[url],url])));
       }
       list.append(item);
     }
     return list;
+  }
+
+  function showAudit(r) {
+    const box = el('audit-links');
+    box.replaceChildren();
+    if (r.audit) {
+      el('audit-review').textContent = r.audit.applies;
+      const dl = node('dl', '', 'audit-fields');
+      for (const [label, value] of [['Likely provider and handoff',r.audit.handoff],['Acceptance test',r.audit.test]]) {
+        dl.append(node('dt', label),node('dd', value));
+      }
+      box.append(dl, sources(r.sources), node('h4', 'Mission gates using this check'),
+        edgeList(r.audit.parents.map(key => ({key, label:'Applicable gate'})), ''));
+    } else {
+      el('audit-review').textContent = reviews[r.key];
+      const links = scopes.filter(e => e.to === r.key).map(e => ({key:e.from, label:'Component check'}));
+      box.append(edgeList(links, 'The audit retains the joint gate at this level.'));
+    }
   }
 
   function showEvidence(r) {
@@ -64,17 +98,18 @@
     const dl = node('dl');
     for (const [name,field] of [['Baseline','Baseline'],['Proposed advance','Advance'],['Experiment steps','Steps'],
       ['Pass condition','Pass'],['Window rationale','Timing'],['Timing confidence','Confidence'],['Mission route','Route']]) {
-      dl.append(node('dt',name),node('dd',r[field]));
+      if (r[field]) dl.append(node('dt',name),node('dd',r[field]));
     }
     const timeline = node('a','View this evidence card on the v2 timeline ↗');
     timeline.href = 'https://philosopher-scientist.github.io/escape-velocity/unlock-timeline-v2.html#' + r.key;
-    box.replaceChildren(dl, sources(r.sources), timeline);
+    if (r.audit) box.replaceChildren(timeline);
+    else box.replaceChildren(dl, sources(r.sources), timeline);
   }
 
   function showInspection(r, kind) {
     const hard = kind === 'all' || kind === 'prerequisite';
     const up = hard ? r.prerequisites.map(key => ({key,label:'Required by ' + r.key})) : [];
-    const down = hard ? children.get(r.key).map(key => ({key,label:'Requires ' + r.key})) : [];
+    const down = hard ? children.get(r.key).filter(key => withComponents() || !byId.get(key).audit).map(key => ({key,label:'Requires ' + r.key})) : [];
     const other = [];
     for (const edge of relations) {
       if ((edge.from !== r.key && edge.to !== r.key) || (kind !== 'all' && edge.type !== kind)) continue;
@@ -90,11 +125,19 @@
     const cross = el('cross-sector');
     cross.replaceChildren();
     const edges = [...up,...down,...other].filter(e => byId.get(e.key).volume !== r.volume);
+    if (withComponents() && (kind === 'all' || kind === 'scope')) {
+      for (const edge of scopes) {
+        if (edge.from !== r.key && edge.to !== r.key) continue;
+        const key = edge.from === r.key ? edge.to : edge.from;
+        if (byId.get(key).volume !== r.volume) edges.push({key,label:'Component scope'});
+      }
+    }
     for (const [v,name] of Object.entries(volumes)) {
       const group = edges.filter(e => byId.get(e.key).volume === v);
       if (group.length) cross.append(node('h4',name),edgeList(group,'',true));
     }
     if (!edges.length) cross.append(node('p','No direct link to another workstream in this view.','empty'));
+    showAudit(r);
     showEvidence(r);
   }
 
@@ -117,14 +160,14 @@
     const r = byId.get(selected);
     const kind = el('kind').value;
     el('identity').hidden = !r;
-    el('identity').textContent = r ? r.key + ' · ' + volumes[r.volume] + ' · ' + r.Sector : '';
+    el('identity').textContent = r ? r.key + ' · ' + volumes[r.volume] + (r.audit ? ' · Component check' : ' · ' + r.Sector) : '';
     el('identity').style.setProperty('--sector-color',r ? 'var(--'+r.volume+')' : 'var(--mint)');
     el('selected-title').textContent = r ? r.title : 'Workstream connections';
     el('description').hidden = !r;
-    el('description').textContent = r ? r.Advance : '';
+    el('description').textContent = r?.audit ? 'If this check fails · ' + r.audit.failure : (r?.Advance || '');
     el('inspection').hidden = !r;
     if (r) showInspection(r,kind);
-    window.drawRelationshipMap({host:el('map'),records,relations,volumes,selected,kind,onSelect:openRecord,onSector:focusIndex});
+    window.drawRelationshipMap({host:el('map'),records:visibleRecords(),relations:withComponents() ? [...relations,...scopes] : relations,volumes,selected,kind,onSelect:openRecord,onSector:focusIndex});
   }
 
   function selectFromHash(moveFocus) {
@@ -132,6 +175,10 @@
     const key = byId.has(hash) ? hash : null;
     if (key !== selected) el('research').open = false;
     selected = key;
+    if (byId.get(key)?.audit && !withComponents()) {
+      el('components').checked = true;
+      showIndex();
+    }
     // Keep the index scroll position while updating which entry is current.
     for (const a of el('innovation-list').querySelectorAll('[data-key]')) {
       if (a.dataset.key === key) a.setAttribute('aria-current','true');
@@ -149,7 +196,18 @@
   for (const [value,name] of Object.entries(volumes)) el('sector').add(new Option(name,value));
   el('search').addEventListener('input',showIndex);
   el('sector').addEventListener('change',showIndex);
-  el('kind').addEventListener('change',showPanel);
+  el('kind').addEventListener('change',() => {
+    if (el('kind').value === 'scope') el('components').checked = true;
+    showIndex();
+    showPanel();
+  });
+  el('components').addEventListener('change',() => {
+    if (!withComponents() && el('kind').value === 'scope') el('kind').value = 'all';
+    showIndex();
+    const item = byId.get(selected)?.audit;
+    if (!withComponents() && item) openRecord(item.parents[0]);
+    else showPanel();
+  });
   el('overview').addEventListener('click',()=>openRecord('overview'));
   el('browse').addEventListener('click',()=>focusIndex());
   document.addEventListener('click',event => {

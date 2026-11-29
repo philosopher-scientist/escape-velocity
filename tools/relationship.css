@@ -497,3 +497,22 @@ footer.frame {
     margin-right: .8rem;
   }
 }
+
+.directory .audit-toggle {
+  display: flex;
+  align-items: center;
+  gap: .45rem;
+  grid-column: 1 / -1;
+}
+.audit-toggle input {
+  width: auto;
+  accent-color: var(--mint);
+  margin: 0;
+}
+#audit-review { color: var(--muted); margin: .45rem 0; }
+.audit-component, .audit-panel { padding: .6rem 0; }
+.audit-component dl { margin: .7rem; }
+.audit-component dt { margin-top: .6rem; font-weight: 650; }
+.audit-fields { padding: .65rem .8rem; background: var(--panel); }
+.audit-fields dt { font-weight: 650; }
+.audit-fields dd { margin: .2rem 0 .7rem; color: var(--muted); }

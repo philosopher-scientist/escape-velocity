@@ -3,6 +3,7 @@
 
   const svgNamespace = "http://www.w3.org/2000/svg";
   const types = {
+    scope: {label: "Component scope", color: "#eed995", dash: "2 3", directed: false},
     prerequisite: {label: "Prerequisite", color: "#82d9ba", dash: "", directed: true},
     influence: {label: "Influence", color: "#a5bdf6", dash: "6 4", directed: true},
     alternative: {label: "Alternative", color: "#d6b9f3", dash: "2 4", directed: false},
@@ -162,7 +163,7 @@
       const recordCount = totals.get(sector);
       card.append(
         element("span", "rm-sector-title", volumes[sector]),
-        element("span", "rm-sector-count", `${recordCount} ${recordCount === 1 ? "innovation" : "innovations"}`),
+        element("span", "rm-sector-count", `${recordCount} ${recordCount === 1 ? "record" : "records"}`),
         element("span", "rm-sector-within", `${within.get(sector)} ${within.get(sector) === 1 ? "link" : "links"} within`)
       );
       card.addEventListener("click", () => onSector(sector));
@@ -291,13 +292,15 @@
     const groups = [
       {name: "Points to this innovation", direction: "incoming", edges: []},
       {name: "Points from this innovation", direction: "outgoing", edges: []},
-      {name: "Alternatives and tradeoffs", direction: "undirected", edges: []}
+      {name: "Alternatives and tradeoffs", direction: "undirected", edges: []},
+      {name: "Component scope", direction: "scope", edges: []}
     ];
     const kinds = new Set();
     for (const relation of relations) {
       const {from, to, type} = relation;
       if (from !== row.key && to !== row.key) continue;
-      const direction = !types[type].directed ? 2 : to === row.key ? 0 : 1;
+      let direction = to === row.key ? 0 : 1;
+      if (!types[type].directed) direction = type === "scope" ? 3 : 2;
       groups[direction].edges.push({type, row: byId.get(from === row.key ? to : from)});
       kinds.add(type);
     }

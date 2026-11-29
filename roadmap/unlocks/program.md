@@ -164,7 +164,7 @@ Route: Crew
 Requires: F20, F21, H16, H19, H20, H21, H23, I25, P04, P05, P06, P07, P09, P10  
 Baseline: Flight and habitat demonstrations establish separate components. A crew needs an operable destination, safe voyage and long-term local institutions at once.  
 Advance: Receive trustworthy seed-site evidence before crew departure, match life-support and health limits to actual transit, and qualify local independence after arrival.  
-Steps: Audit predeployed refuge and resource production, clear human risks, support the voyage, then exercise succession and recovery with local utilities, inventories and authority.  
+Steps: Before crew departure, audit the actual predeployed refuge and resource supply. A surface-dependent route needs target-local access and yield evidence from stopped reconnaissance. An orbital route needs equivalent evidence from its qualified supply chain. Clear human risks, support the voyage, then exercise succession and recovery with local utilities, inventories and authority.  
 Pass: A community passes an independently reviewed Earth-support interruption and fault exercise, and verifies local replenishment or qualified replacement for every critical item beyond the trial’s stock and maintenance cycles. Residents retain enforceable rights and viable recovery paths.  
 Timing: The reference 0.05c sequence gives Earth a first trial report around 2334 under specified launch and hold assumptions. A finite trial cannot establish multigenerational continuity by itself.  
 Confidence: Unbounded  

@@ -1,0 +1,608 @@
+{
+  "reviews": {
+    "P01": "Separate a reproducible cost and schedule basis from delayed funding and specific loss decisions. The parent still needs a joint envelope reviewed across alternatives.",
+    "P02": "Prove sponsor replacement can transfer operating authority, legally accessible assets and durable funding. Separate technical link migration and long-term archival meaning from institutional control.",
+    "P03": "Lower-tier provenance, usable procurement rights, qualification of substitutes and defect handling need independent evidence. I25 owns manufacturing process recovery itself.",
+    "P04": "Keep risk-bearing arrangements distinct from ordinary program cost. Separate terms and responsibility from demonstrable resources or cancellation under a correlated loss.",
+    "P05": "Separate applicable jurisdiction, emergency environmental decision capacity and authority succession across institutions. H20 owns residents' local remedies.",
+    "P06": "Distinguish physical conservation, service allocation and meaningful review under scarcity. Ordinary exchange is conditional on the settlement's chosen institutions.",
+    "P07": "Distinguish institution custody, hands-on knowledge transfer and culturally sensitive access. A11 and A12 own technical archive semantics and software migration.",
+    "P08": "Separate reserve and end-of-life availability from power distribution recovery. F05 owns radiator qualification. Site electrical restart and distribution remain at I22.",
+    "P09": "Separate initial isolation, independently verified reoccupation and replenishment of consumed safety reserves. Reuse H01 measurement and H07 boundary qualification.",
+    "P10": "Keep the end-to-end heavy-payload capture result integral. Separate comparable full-route margin and extrapolation evidence from the additional crew-specific load case. Alternative propulsion and braking routes do not become universal prerequisites.",
+    "P11": "Separate acceptance of actual returned data, licensed continuity of the observing window and reproduction of a useful scientific inference. Reuse A09, A10 and A11 for link, encounter selection and durable interpretation design.",
+    "P12": "Separate seed-readiness evidence, passenger commitment and authority transfer. F21 owns engineering commissioning. Use shared H11.1 and H23.1 acceptance to inform assessment on the actual extrasolar site with new operating evidence."
+  },
+  "blockers": [
+    {
+      "id": "P01.1",
+      "title": "Reconcile the estimate to technical scope and supplier work",
+      "parents": [
+        "P01"
+      ],
+      "applies": "Every candidate investment stage. Treat the estimate as a conditional program model.",
+      "failure": "A baseline built from unlinked technology estimates can omit test assets, interfaces or long operating commitments.",
+      "handoff": "Likely workstream estimators and systems engineering → independent cost reviewers, with dated quantity, scope, source, contingency and responsibility for each cost element.",
+      "test": "Reconstruct the estimate independently from its work and interface breakdown. Reconcile totals, operating costs and separately itemized uncertainty or scope gaps.",
+      "requires": [
+        "F01.1"
+      ],
+      "sources": [
+        "https://www.nasa.gov/wp-content/uploads/2020/11/ceh_appj.pdf",
+        "https://www.gao.gov/assets/gao-20-195g.pdf"
+      ]
+    },
+    {
+      "id": "P01.2",
+      "title": "Expose delayed commitments and correlated downside",
+      "parents": [
+        "P01",
+        "P04"
+      ],
+      "applies": "Assets, workforce and ground support that incur cost before useful evidence arrives.",
+      "failure": "A mission may lose receivers or otherwise strand usable hardware even if every stage stayed within its stand-alone estimate.",
+      "handoff": "Likely schedule integrator and business operations → investment authority, with workload, critical interfaces, annual cash exposure and correlated delay assumptions.",
+      "test": "Compare timely, delayed and canceled cases on the same technical baseline. Independent reviewers recover break exposure, committed cost and which next decision can still be funded.",
+      "requires": [
+        "P01.1"
+      ],
+      "sources": [
+        "https://www.nasa.gov/wp-content/uploads/2020/11/ceh_appj.pdf",
+        "https://www.gao.gov/assets/gao-20-195g.pdf"
+      ]
+    },
+    {
+      "id": "P02.1",
+      "title": "Transfer custody of committed assets and operating access",
+      "parents": [
+        "P02",
+        "P11"
+      ],
+      "applies": "Sponsor, receiver operator or community successor can change before or during a mission.",
+      "failure": "Solvent successor funding cannot recover a receiver window or spares stock if the premises, asset control or licensed access never transfer.",
+      "handoff": "Likely sponsoring institutions, asset custodians and service providers → independently identified successor, with accepted control of assets, permissions and operating contacts.",
+      "test": "Run a sponsor-exit exercise. The successor proves it can access one essential physical and one remote service asset with prior operating rights unavailable.",
+      "requires": [],
+      "sources": [
+        "https://oig.nasa.gov/wp-content/uploads/2024/09/ig-24-020.pdf",
+        "https://science.nasa.gov/wp-content/uploads/2023/04/nasa_systems_engineering_handbook_0.pdf"
+      ]
+    },
+    {
+      "id": "P02.2",
+      "title": "Fund minimum services across a sponsor interruption",
+      "parents": [
+        "P02"
+      ],
+      "applies": "Committed observation, operations, supply, payroll and archive retention periods.",
+      "failure": "An unpaid long-running obligation can strand capabilities before departure, receipt or recovery despite available funding at other institutions.",
+      "handoff": "Likely program finance and sponsors → successor operations, with agreed draw authority, reserve assumptions and a disclosed fallback service level.",
+      "test": "Remove a named sponsor from a joint stress scenario. Independently verify legally drawable coverage for minimum services and quantify duration and unrecoverable liabilities.",
+      "requires": [],
+      "sources": [
+        "https://oig.nasa.gov/wp-content/uploads/2024/09/ig-24-020.pdf",
+        "https://www.gao.gov/assets/gao-20-195g.pdf"
+      ]
+    },
+    {
+      "id": "P02.3",
+      "title": "Transfer accountable operating duty after a sponsor exits",
+      "parents": [
+        "P02",
+        "P07"
+      ],
+      "applies": "Critical operating roles whose institution may disappear or cease participation.",
+      "failure": "Assets and cash can transfer while no successor team holds, understands or rehearses the duty.",
+      "handoff": "Likely outgoing organization and commissioning authority → staffed successor operator, with responsibility, on-call coverage and an accepted changeover record.",
+      "test": "With prior managers unreachable in an exercise, sustain the whole minimum duty cycle, identify owners of missed service and independently verify authority to cancel or redirect work.",
+      "requires": [],
+      "sources": [
+        "https://oig.nasa.gov/wp-content/uploads/2024/09/ig-24-020.pdf",
+        "https://www.nasa.gov/reference/3-7-project-phase-d-system-assembly-integration-and-test-launch/"
+      ]
+    },
+    {
+      "id": "P03.1",
+      "title": "Trace concentrated lower-tier supply and test-equipment sources",
+      "parents": [
+        "P03"
+      ],
+      "applies": "Survival-critical and qualification-critical purchased parts.",
+      "failure": "Two qualified sellers can depend on the same material, fixture or manufacturer, defeating redundancy when the lower tier fails.",
+      "handoff": "Likely procurement and quality engineering → systems owners, with item-level provenance, dependence and supply cover without publishing sensitive vendor data.",
+      "test": "Trace a representative high-risk bill of material to the critical lower tiers and show the chosen alternate route has independent availability or explicitly quantify the shared exposure.",
+      "requires": [],
+      "sources": [
+        "https://oig.nasa.gov/wp-content/uploads/2024/09/ig-24-020.pdf",
+        "https://science.nasa.gov/wp-content/uploads/2023/04/nasa_systems_engineering_handbook_0.pdf"
+      ]
+    },
+    {
+      "id": "P03.2",
+      "title": "Secure usable technical data and repair rights",
+      "parents": [
+        "P03",
+        "P07"
+      ],
+      "applies": "Depends on the parties and contracts governing each essential design, fixture and software-related dependency.",
+      "failure": "Drawings or service data can be technically recoverable yet unusable by the successor or unqualified for the actual configuration.",
+      "handoff": "Likely procurement and authorized data licensors → local maintenance and successor entities, with an approved data package, actual access and documented permitted uses.",
+      "test": "During simulated supplier loss, the authorized successor retrieves and validates completeness of a representative package and exercises its agreed repair or manufacture right under independent review.",
+      "requires": [
+        "P03.1"
+      ],
+      "sources": [
+        "https://www.acquisition.gov/far/52.227-14",
+        "https://science.nasa.gov/wp-content/uploads/2023/04/nasa_systems_engineering_handbook_0.pdf"
+      ]
+    },
+    {
+      "id": "P03.3",
+      "title": "Requalify a replacement after loss of the original provider",
+      "parents": [
+        "P03"
+      ],
+      "applies": "Substitute supplies affecting function, reliability or acceptance at the vehicle or habitat interface.",
+      "failure": "A substitute can pass one acceptance case yet share the original sub-tier producer, input, fixture, tooling or controlled software that caused loss of supply.",
+      "handoff": "Likely alternate producer, procurement and quality authority → installation owner, with accepted interface evidence and independent critical sources or a defensible finite cover limit.",
+      "test": "Use P03.1's lower-tier record to challenge shared production, fixtures, inputs, tooling and software. Install and requalify a genuinely independent substitute before stock cover expires, or state bounded service until demonstrated replenishment and mark the remaining independence gap.",
+      "requires": [
+        "P03.1"
+      ],
+      "sources": [
+        "https://www.nist.gov/programs-projects/qualification-additive-manufacturing-materials-processes-and-parts",
+        "https://science.nasa.gov/wp-content/uploads/2023/04/nasa_systems_engineering_handbook_0.pdf"
+      ]
+    },
+    {
+      "id": "P03.4",
+      "title": "Trace a latent defect through installed stock and redesign",
+      "parents": [
+        "P03",
+        "P09"
+      ],
+      "applies": "Essential parts and supplies whose failures might be discovered after commissioning.",
+      "failure": "An initially satisfactory lot can fail across systems. Without traceability an operator cannot isolate affected stock or safely authorize replacement.",
+      "handoff": "Likely quality and inventory teams → operators and substitute providers, with installed-lot locations, affected configurations and an accepted reinstatement record.",
+      "test": "Insert a late simulated failure notice for a tracked lot. Show affected items can be found, isolated and replaced without losing declared minimum service.",
+      "requires": [],
+      "sources": [
+        "https://www.nist.gov/programs-projects/qualification-additive-manufacturing-materials-processes-and-parts",
+        "https://science.nasa.gov/wp-content/uploads/2023/04/nasa_systems_engineering_handbook_0.pdf"
+      ]
+    },
+    {
+      "id": "P04.1",
+      "title": "Allocate residual loss when underwriting has limits",
+      "parents": [
+        "P04"
+      ],
+      "applies": "Scenario risk-sharing among mission institutions. Commercial insurance is conditional.",
+      "failure": "A principal mission risk may have no accountable bearer when loss or evidence arrives after external coverage ends.",
+      "handoff": "Likely sponsors, operators and appropriate public or contract bodies → mission review, with an enforceable ownership matrix for losses and exclusions.",
+      "test": "Apply a hypothetical claim beyond the stated term and a disputed shared loss. Identify which body can lawfully authorize continuing, reducing or stopping each service.",
+      "requires": [],
+      "sources": [
+        "https://www.bis.org/publications/recovery-financial-market-infrastructures-final-report",
+        "https://www.nasa.gov/wp-content/uploads/2020/11/ceh_appj.pdf"
+      ]
+    },
+    {
+      "id": "P04.2",
+      "title": "Exercise recovery payments or an orderly service reduction",
+      "parents": [
+        "P04"
+      ],
+      "applies": "Correlated loss beyond ordinary operating reserves. Risk-transfer design alone counts as a scenario assumption.",
+      "failure": "An assigned loss owner can lack liquid or authorized recovery resources when multiple services need them simultaneously.",
+      "handoff": "Likely designated risk bearers and fund custodians → minimum-service operators, with draw rules and an agreed transparent shutdown path.",
+      "test": "Simulate a correlated multi-service claim. Verify funding can be accessed on the required clock or demonstrate the reviewed safe reduction and cancellation sequence.",
+      "requires": [
+        "P04.1"
+      ],
+      "sources": [
+        "https://www.bis.org/publications/recovery-financial-market-infrastructures-final-report",
+        "https://www.bis.org/committees/cpmi/pfmi/overview"
+      ]
+    },
+    {
+      "id": "P05.1",
+      "title": "Preassign jurisdiction and disagreement procedures",
+      "parents": [
+        "P05"
+      ],
+      "applies": "International or multi-institution missions and sites. Existing agreements supply precedents, with scope judged case by case.",
+      "failure": "Several parties can believe they control the same action or none can issue a binding decision while Earth is unreachable.",
+      "handoff": "Likely sponsoring states and civil program institutions → local and Earth-side authorities, with a role map covering registration, custody and disputed decisions.",
+      "test": "Use cases covering loss of contact and change in asset ownership. Independent reviewers reproduce who may authorize each action and identify unresolved jurisdiction before committing to it.",
+      "requires": [],
+      "sources": [
+        "https://legal.un.org/avl/ha/tos/tos.html",
+        "https://treaties.un.org/doc/Publication/UNTS/Volume%201023/volume-1023-I-15020-English.pdf",
+        "https://www.jaxa.jp/library/space_law/chapter_4/4-2-2-16/index_e.html"
+      ]
+    },
+    {
+      "id": "P05.2",
+      "title": "Empower environmental decisions without timely consent",
+      "parents": [
+        "P05",
+        "H22"
+      ],
+      "applies": "Where contact creates a potential contamination or protected-site conflict, including sites with ambiguous evidence.",
+      "failure": "Operations can disturb a candidate site before the relevant authorities receive a question or the decision record.",
+      "handoff": "Likely planetary protection and responsible program authorities → local environmental operator and audit body, with actionable access holds and resumption authority.",
+      "test": "Simulate ambiguous target evidence and conflicting schedules during communications loss. Exercise a documented local hold, evidence retention and independent review before deferred work resumes.",
+      "requires": [
+        "P05.1"
+      ],
+      "sources": [
+        "https://legal.un.org/avl/ha/tos/tos.html",
+        "https://cosparhq.cnes.fr/cospar-policy-on-planetary-protection/"
+      ]
+    },
+    {
+      "id": "P06.1",
+      "title": "Reconcile physical supply, labor and reserve commitments",
+      "parents": [
+        "P06"
+      ],
+      "applies": "Local essential services and reallocation under scarcity, regardless of exchange system.",
+      "failure": "An apparent surplus can be double-counted, inaccessible or committed to another emergency function.",
+      "handoff": "Likely supply, clinical and service operators → accountable local coordination body, with observed usable stock, due dates and staffed service capacity.",
+      "test": "In a harvest and supply shock scenario, reconcile actual transfers and work separately from promises, and expose at least the declined or delayed requests and their consequences.",
+      "requires": [],
+      "sources": [
+        "https://www.nist.gov/community-resilience/planning-guide",
+        "https://www.bis.org/committees/cpmi/pfmi/overview"
+      ]
+    },
+    {
+      "id": "P06.2",
+      "title": "Preserve oversight of essential allocation during scarcity",
+      "parents": [
+        "P06"
+      ],
+      "applies": "Public accountability for scarce power, labor, food and supplies. H20 governs the general local remedy.",
+      "failure": "A mathematically feasible allocation can deny a protected service, overwork essential staff or become unrecoverable after a disputed instruction.",
+      "handoff": "Likely settlement services and oversight bodies → local allocation operator and residents, with service minimums, review procedures and recorded reasons for exceptions.",
+      "test": "Exercise a scarcity decision and appeal with ordinary leaders unavailable. Verify that upheld revisions can actually deliver the service and keep shared inventories balanced.",
+      "requires": [
+        "P06.1"
+      ],
+      "sources": [
+        "https://www.nist.gov/community-resilience/planning-guide",
+        "https://www.jaxa.jp/library/space_law/chapter_4/4-2-2-16/index_e.html"
+      ]
+    },
+    {
+      "id": "P06.3",
+      "title": "Complete essential local exchanges while disconnected",
+      "parents": [
+        "P06"
+      ],
+      "applies": "Conditional if the adopted community system relies on digital or credit-based exchange. Direct allocation and offline local accounting may be sufficient.",
+      "failure": "Essential service commitments can stall or be duplicated when Earth reconciliation or a single credential provider is unavailable.",
+      "handoff": "Likely local exchange operators and affected service providers → local settlement and audit operators, with offline continuity and a settlement process.",
+      "test": "Process and reconcile bounded essential exchanges through a service outage and later restoration. Independently detect missing, contested and duplicate entries while protecting private data.",
+      "requires": [],
+      "sources": [
+        "https://www.bis.org/committees/cpmi/pfmi/overview",
+        "https://www.nist.gov/community-resilience/planning-guide"
+      ]
+    },
+    {
+      "id": "P07.1",
+      "title": "Assign independent custody, retention and access duties",
+      "parents": [
+        "P07"
+      ],
+      "applies": "Critical operating and research knowledge, distinct from data format and storage implementation.",
+      "failure": "A technically readable archive can disappear from operations when access depends on one defunct institution or custodian.",
+      "handoff": "Likely current data stewards and program institutions → independent custodians, with accountable retention, approved user roles and accessible copies.",
+      "test": "Simulate institutional loss. Verify a named successor can authorize independent access, establish provenance and meet preservation duty without the original custodian.",
+      "requires": [],
+      "sources": [
+        "https://pds.nasa.gov/datastandards/documents/",
+        "https://www.unesco.org/en/legal-affairs/charter-preservation-digital-heritage"
+      ]
+    },
+    {
+      "id": "P07.2",
+      "title": "Reproduce practical work after the original institution closes",
+      "parents": [
+        "P07"
+      ],
+      "applies": "Technical process, reference evidence and tools required for essential operations; coordinate local credentials with H18.",
+      "failure": "A successor can read the text yet fail to rebuild the fixture or recognize a false measurement.",
+      "handoff": "Likely original craft and laboratory operators → independent successor institution, with artifacts, process rationale and necessary tools or validated substitutes.",
+      "test": "An unfamiliar team reproduces a named result from transferred materials, then teaches a second team to restore one essential workflow within available time and stock.",
+      "requires": [],
+      "sources": [
+        "https://www.unesco.org/en/legal-affairs/recommendation-concerning-technical-and-vocational-education-and-training-tvet?hub=249867",
+        "https://pds.nasa.gov/datastandards/documents/",
+        "https://www.nasa.gov/reference/3-7-project-phase-d-system-assembly-integration-and-test-launch/"
+      ]
+    },
+    {
+      "id": "P07.3",
+      "title": "Transfer cultural records with enforceable consent boundaries",
+      "parents": [
+        "P07",
+        "H20"
+      ],
+      "applies": "Cultural, language and civic records where preservation and access rights are distinct.",
+      "failure": "Preservation can erase important context or transfer sensitive records to institutions without authorization.",
+      "handoff": "Likely communities and heritage stewards → successor civic and educational bodies, with provenance, consent, access terms and routes for correction.",
+      "test": "Have successor users reproduce meaningful interpretation and lawful public access for open materials while independently verifying restricted access and corrections for a synthetic sensitive subset.",
+      "requires": [],
+      "sources": [
+        "https://www.unesco.org/en/legal-affairs/charter-preservation-digital-heritage",
+        "https://www.jaxa.jp/library/space_law/chapter_4/4-2-2-16/index_e.html"
+      ]
+    },
+    {
+      "id": "P08.1",
+      "title": "Demonstrate end-of-life power under essential loads",
+      "parents": [
+        "P08"
+      ],
+      "applies": "Deep cruise after useful solar illumination is unavailable or insufficient for the chosen design.",
+      "failure": "A vehicle launch power rating can hide generator degradation that eventually leaves shelter and control loads underpowered.",
+      "handoff": "Likely vehicle power provider and reliability team → vehicle operations, with an aged delivered-power envelope, heat interfaces and assumptions that constrain allowable load.",
+      "test": "Deliver the worst essential load from a representative aged or independently justified end-of-life configuration. Publish measured conversion margin, duty limits and the life extrapolation uncertainty.",
+      "requires": [],
+      "sources": [
+        "https://www.jpl.nasa.gov/news/nasa-turns-off-two-voyager-science-instruments-to-extend-mission/",
+        "https://science.nasa.gov/planetary-science/programs/radioisotope-power-systems/faq/"
+      ]
+    },
+    {
+      "id": "P08.2",
+      "title": "Recover navigation and habitat loads after a dark restart",
+      "parents": [
+        "P08"
+      ],
+      "applies": "Independent transport power trains and stored restart capability. Use representative safe ground hardware.",
+      "failure": "Installed generation may be available but impossible to bring back into safe operation without working controls, distribution or reserve power.",
+      "handoff": "Likely vehicle electrical integrator → ship operations and critical subsystem owners, with tested priority sequence and recoverable interfaces.",
+      "test": "With a conversion or electrical branch removed, restart from the independent reserve without Earth assistance and demonstrate stable operation plus declared margin for essential navigation and inhabited loads.",
+      "requires": [],
+      "sources": [
+        "https://www.jpl.nasa.gov/news/nasa-turns-off-two-voyager-science-instruments-to-extend-mission/",
+        "https://science.nasa.gov/planetary-science/programs/radioisotope-power-systems/faq/",
+        "https://science.nasa.gov/wp-content/uploads/2023/04/nasa_systems_engineering_handbook_0.pdf"
+      ]
+    },
+    {
+      "id": "P09.1",
+      "title": "Isolate an occupied-area incident while maintaining refuge",
+      "parents": [
+        "P09"
+      ],
+      "applies": "Local loss of occupied volume by fire, leakage or hazardous exposure. Use controlled ground cases and safe surrogates.",
+      "failure": "A delayed or ineffective response can let one compartment incident disable a nearby refuge.",
+      "handoff": "Likely habitat safety systems and clinical operations → incident controller, with accepted detection, isolation and safe-haven dependencies.",
+      "test": "Detect a representative incident in a loaded safe analog. Verify containment and independent refuge service while logging response time and depleted reserves.",
+      "requires": [],
+      "sources": [
+        "https://ntrs.nasa.gov/citations/20240002981",
+        "https://standards.nasa.gov/standard/NASA/NASA-STD-3001_VOL_2"
+      ]
+    },
+    {
+      "id": "P09.2",
+      "title": "Independently authorize reoccupation after an incident",
+      "parents": [
+        "P09"
+      ],
+      "applies": "Previously affected human-living or care volume undergoing civil safety verification.",
+      "failure": "Premature reentry can expose residents despite apparent structural recovery.",
+      "handoff": "Likely incident and analytical leads → operator with reoccupation authority, with measurements, verification record and unresolved exclusions.",
+      "test": "Using a safe challenge surrogate, show independent reviewers can reject partially recovered conditions, verify rerun evidence and authorize only the covered occupancy and service.",
+      "requires": [
+        "P09.1",
+        "H01.1"
+      ],
+      "sources": [
+        "https://www.nasa.gov/directorates/esdmd/hhp/toxicology-analysis-of-spacecraft/",
+        "https://standards.nasa.gov/standard/NASA/NASA-STD-3001_VOL_2"
+      ]
+    },
+    {
+      "id": "P09.3",
+      "title": "Restore reserves spent during recovery",
+      "parents": [
+        "P09",
+        "H23"
+      ],
+      "applies": "Repeatability of emergency recovery where stock cannot be replaced from Earth in time.",
+      "failure": "A successful initial recovery can consume the single qualified instrument, shelter stock or accepted replacement needed for the next fault.",
+      "handoff": "Likely emergency logistics and plant maintenance → sustained habitat operations, with consumed-stock ledger and accepted renewal paths.",
+      "test": "After a representative recovery, audit actual reserve draw and local service restoration, then exercise a second bounded case using demonstrated replenishment or expressly classify the limits.",
+      "requires": [],
+      "sources": [
+        "https://ntrs.nasa.gov/citations/20240002981",
+        "https://standards.nasa.gov/standard/NASA/NASA-STD-3001_VOL_2"
+      ]
+    },
+    {
+      "id": "P10.1",
+      "title": "Close a full heavy-payload route with explicit terminal mass",
+      "parents": [
+        "P10"
+      ],
+      "applies": "Each candidate crew or industrial capture architecture. Evaluate whichever stopping path is selected.",
+      "failure": "A viable early departure or high cruise speed can conceal inadequate power, protection or margins for useful stopped cargo.",
+      "handoff": "Likely transport integrator and destination receiver → independent mission reviewers, with comparable delivered-mass, arrival and recovery budgets.",
+      "test": "Reproduce full-route estimates from consistent payload data. Sweep admitted uncertainty and demonstrate at least one credible case with positive stopped-payload, lifetime and contingency margins.",
+      "requires": [
+        "F01.2"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/1805.01306",
+        "https://arxiv.org/abs/1701.08803"
+      ]
+    },
+    {
+      "id": "P10.2",
+      "title": "Validate heavy-transport scaling with independent precursor measurements",
+      "parents": [
+        "P10"
+      ],
+      "applies": "The selected civil heavy-transport architecture. A measured solar-system analog validates only the tested regime.",
+      "failure": "A feasible calculation can rely on an extrapolation that fails when multiple systems operate together at the required duty.",
+      "handoff": "Likely independent precursor test directors → transport readiness authority, with measured intervals and the scaling uncertainties that remain.",
+      "test": "Before qualification, compare blinded predictions to integrated precursor measures of the declared interfaces and duty. Show what scaling survives review and defer cases outside that evidence.",
+      "requires": [
+        "P10.1"
+      ],
+      "sources": [
+        "https://science.nasa.gov/wp-content/uploads/2023/04/nasa_systems_engineering_handbook_0.pdf",
+        "https://arxiv.org/abs/1701.08803"
+      ]
+    },
+    {
+      "id": "P10.3",
+      "title": "Requalify installed transport margins at crew burden",
+      "parents": [
+        "P10",
+        "P12"
+      ],
+      "applies": "Crew only. Industrial cargo evidence remains usable for its declared scope.",
+      "failure": "A stopped industrial payload does not establish safety when additional protection, life support and refuge compete for mass, power and thermal capacity.",
+      "handoff": "Likely vehicle, human-systems and clinical integration teams → independent crew readiness board, with measured adult operating limits and reserve margins for the installed profile.",
+      "test": "Use the crew precursor evidence and actual mission loads to independently reproduce a viable stopped arrival and survival envelope, including selected degraded cases.",
+      "requires": [
+        "P10.2"
+      ],
+      "sources": [
+        "https://standards.nasa.gov/standard/NASA/NASA-STD-3001_VOL_2",
+        "https://www.nasa.gov/reference/3-7-project-phase-d-system-assembly-integration-and-test-launch/"
+      ]
+    },
+    {
+      "id": "P11.1",
+      "title": "Accept and validate actual stellar encounter science",
+      "parents": [
+        "P11"
+      ],
+      "applies": "Data received after the actual neighboring-star encounter, with calibration and custody records.",
+      "failure": "A received signal may contain too little valid, traceable data to support a usable observation.",
+      "handoff": "Likely receiver, navigation and calibration teams → science operations, with verified observations, coverage and missing or invalid data markings.",
+      "test": "Accept raw delivered encounter records against the declared science product and measurement error. Exercise corruption or missing data and verify it cannot be interpreted as a genuine signal.",
+      "requires": [],
+      "sources": [
+        "https://www.jpl.nasa.gov/missions/deep-space-optical-communications-dsoc/",
+        "https://arxiv.org/abs/2001.09987",
+        "https://pds.nasa.gov/datastandards/documents/"
+      ]
+    },
+    {
+      "id": "P11.2",
+      "title": "Cover critical receiver windows after losing an observing facility",
+      "parents": [
+        "P11",
+        "P02"
+      ],
+      "applies": "Conditional on choosing alternate receiving facilities to protect a critical window. Qualified onboard retention and postponement may provide a different coverage path.",
+      "failure": "A working spacecraft can send at the agreed time and still lose an irreplaceable window when ground access lapses.",
+      "handoff": "Likely receiver consortia and spacecraft operations → alternate receiving partner, with approved access and accepted A11.2 custody, compatible decoding and independent product acceptance.",
+      "test": "Suppress the primary observing opportunity. The alternate facility actually receives and decodes approved test observations, verifies the custody trail and independently releases the minimum declared product within the admissible window.",
+      "requires": [
+        "A11.2"
+      ],
+      "sources": [
+        "https://www.jpl.nasa.gov/missions/deep-space-optical-communications-dsoc/",
+        "https://www.nasa.gov/communicating-with-missions/delay-disruption-tolerant-networking/",
+        "https://arxiv.org/abs/2001.09987"
+      ]
+    },
+    {
+      "id": "P11.3",
+      "title": "Reproduce a scientific inference and update seed decisions",
+      "parents": [
+        "P11"
+      ],
+      "applies": "Returned data provide decision evidence together with independent observations. Some destinations or decisions may remain ambiguous.",
+      "failure": "A usable but weak data product may never resolve the hazard, resource or route question that justified the precursor.",
+      "handoff": "Likely independent science analysts → site-selection and investment authorities, with adjudicable confidence, decision thresholds and limits.",
+      "test": "At least two teams independently reconstruct the stated observation, apply it to a predefined seed-setting decision and explicitly retain uncertainties inconsistent with commitment.",
+      "requires": [
+        "P11.1"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/1805.01306",
+        "https://arxiv.org/abs/2001.09987",
+        "https://pds.nasa.gov/datastandards/documents/"
+      ]
+    },
+    {
+      "id": "P12.1",
+      "title": "Admit only independently checkable seed-site readiness evidence",
+      "parents": [
+        "P12"
+      ],
+      "applies": "Before crew release for the first extrasolar site. Use A14.2 when relying on actual-site resources or refuge and I24.6 when relying on staged sustained production. An architecture that credits neither must close its independent survival case.",
+      "failure": "Unverifiable, stale or incomplete telemetry can make a failing site look available across the time between review and arrival.",
+      "handoff": "Likely seed-site operators and independent receivers → passenger release authority, with certified F21.3 receipt, time and confidence limits for the readiness evidence available through arrival.",
+      "test": "Withhold or corrupt selected inputs and age other records by the real link and transit forecast. Verify reviewers defer authorization when required assurance cannot be reproduced.",
+      "requires": [
+        "F21.3"
+      ],
+      "sources": [
+        "https://science.nasa.gov/wp-content/uploads/2023/04/nasa_systems_engineering_handbook_0.pdf",
+        "https://www.nasa.gov/reference/3-7-project-phase-d-system-assembly-integration-and-test-launch/",
+        "https://www.nasa.gov/architecture-definition/"
+      ]
+    },
+    {
+      "id": "P12.2",
+      "title": "Keep passenger release independent of launch readiness",
+      "parents": [
+        "P12"
+      ],
+      "applies": "Crewed extrasolar mission gate. Assess actual health, shelter, support and refuge assumptions together.",
+      "failure": "An available vehicle and funded launch can create pressure to proceed after a separate essential passenger condition has failed.",
+      "handoff": "Likely launch and destination readiness teams → an independent human mission authority, with current gate evidence and authority to issue a justified hold.",
+      "test": "Run a release rehearsal where a delivered site or crew limit changes near departure. Verify independent reviewers can reject the release and preserve safe alternatives without recategorizing the missing evidence.",
+      "requires": [
+        "P12.1",
+        "P10.3"
+      ],
+      "sources": [
+        "https://www.nasa.gov/reference/3-7-project-phase-d-system-assembly-integration-and-test-launch/",
+        "https://standards.nasa.gov/standard/NASA/NASA-STD-3001_VOL_2"
+      ]
+    },
+    {
+      "id": "P12.3",
+      "title": "Transfer operating and civic responsibility at occupancy",
+      "parents": [
+        "P12",
+        "P05"
+      ],
+      "applies": "From remote commissioning to a live human settlement under enforceable rights.",
+      "failure": "A functional plant can lack resident-controlled utility, repairs and complaint handling after the remote team or founding organization steps away.",
+      "handoff": "Likely commissioning bodies and resident institutions → qualified local operators and civil authority, with equipment custody, permitted duties and accessible obligations.",
+      "test": "During an Earth-contact-loss exercise on the actual site, have local teams take control of utilities and personal service responsibilities. Independently verify role transfer and the route for residents to challenge a decision.",
+      "requires": [],
+      "sources": [
+        "https://www.nasa.gov/reference/3-7-project-phase-d-system-assembly-integration-and-test-launch/",
+        "https://www.jaxa.jp/library/space_law/chapter_4/4-2-2-16/index_e.html",
+        "https://legal.un.org/avl/ha/tos/tos.html"
+      ]
+    }
+  ],
+  "source_titles": {
+    "https://www.gao.gov/assets/gao-20-195g.pdf": "GAO Cost Estimating and Assessment Guide",
+    "https://www.nasa.gov/reference/3-7-project-phase-d-system-assembly-integration-and-test-launch/": "NASA system integration and operations readiness",
+    "https://www.nasa.gov/architecture-definition/": "NASA Moon to Mars architecture definition",
+    "https://www.nist.gov/programs-projects/qualification-additive-manufacturing-materials-processes-and-parts": "NIST materials and parts qualification",
+    "https://www.acquisition.gov/far/52.227-14": "U.S. federal acquisition example for technical-data rights",
+    "https://www.unesco.org/en/legal-affairs/charter-preservation-digital-heritage": "UNESCO Charter on Digital Heritage",
+    "https://www.jpl.nasa.gov/missions/deep-space-optical-communications-dsoc/": "JPL deep-space optical communications demonstration",
+    "https://www.nasa.gov/communicating-with-missions/delay-disruption-tolerant-networking/": "NASA delay-tolerant networking",
+    "https://treaties.un.org/doc/Publication/UNTS/Volume%201023/volume-1023-I-15020-English.pdf": "United Nations Registration Convention"
+  }
+}

@@ -1,0 +1,967 @@
+{
+  "reviews": {
+    "H01": "Separate sensing, distribution, contaminant removal and makeup oxygen because each can independently fail acceptance. Keep adult exposure limits and whole-loop closure at the parent.",
+    "H02": "A high recovery fraction, recovery-train maintainability, a trustworthy potable release decision, and reliable delivery from an independent reserve are different results. Keep the 12-month whole-habitat ledger intact.",
+    "H03": "Waste collection for a working habitat and release or storage of recovered residuals have different equipment, owners and consequences. The parent reconciles the complete material balance.",
+    "H04": "Treat limiting nutrient stocks and viable next-season planting stock as distinct inputs. Keeping this cycle internally balanced still requires the coupled seasonal test.",
+    "H05": "Split diet and menu suitability, lot release and storage recovery because delivery of edible mass can mask independent failures. Keep full-year production in the parent.",
+    "H06": "Laundry throughput and hygienic water return are tested together because they are coupled. Replacement textile acceptance remains separate because effective laundering never proves an independent replacement supplier.",
+    "H07": "Split the pressure barrier evidence from accessible component-level egress. Flight escape and full route refuge operations remain H21 and contaminated reentry belongs to P09.",
+    "H08": "Site-level heat rejection is covered by I23. Keep occupied-side distribution and housing condensation behavior where they change the acceptability of a habitat despite sufficient aggregate heat capacity.",
+    "H09": "Separate trustworthy exposure measurements from a viable protection and occupancy strategy. Neither measurements nor adult protection establishes a lifetime health envelope.",
+    "H10": "Retain sustained adult evidence as an integrated review. Pull out route-specific hardware and occupant-tolerance evidence only for architectures using rotation.",
+    "H11": "Keep the multi-year demonstration intact. Pull out the independent verification of input and reserve measurements and coupled faults so a calendar milestone cannot hide either.",
+    "H12": "Split emergency and longitudinal services, diagnostics, device maintenance, special-population clinical simulations, sanitation operations and private records. Keep joint performance during loss of immediate assistance at the parent.",
+    "H13": "Retain the blinded dental simulator workflow. The independent gap is the ability to equip and sustain the oral-health service after a resource or staffing loss. Share inventories with H14.",
+    "H14": "Product quality on use day, supply coverage with agreed substitutes, and reusable clinical-device turnaround have distinct owners and failure effects. The parent checks them as one clinical inventory.",
+    "H15": "Care workforce coverage, safe access and child safeguarding are different from clinician competence. Keep the ordinary plus emergency assisted-living demonstration as the integration test.",
+    "H16": "Life-stage evidence gaps can fail independently. Preserve separate pregnancy, childhood development and later-life judgments without deriving approval from adult performance or scheduling new human exposure.",
+    "H17": "Keep conflict and coordinated work in the integration trial. Split voluntary confidential support and sleep/work-rest provisions because crew performance can look acceptable while either service is unavailable.",
+    "H18": "The practical credential and basic education services need separate acceptance. Reuse P07 for institutional preservation and handover of the archival package.",
+    "H19": "Retain the coupled population, skills and care model as one test. Independently rerun correlated aging, migration and staffing perturbations and preserve sensitivity limits. Reuse the H20 protected-data test.",
+    "H20": "Distinguish enforceable remedies, temporary emergency authority and identity or records continuity. P05 owns jurisdiction between independent institutions rather than local adjudication.",
+    "H21": "Separate protected route and access timing from independent refuge endurance and from response coordination. Keep the full-occupancy rescue gate and reuse operating component evidence.",
+    "H22": "Separate site baselines and segregation evidence from release detection and response. Reuse A15 for interpretation of scientific observations and P05 for authority decisions.",
+    "H23": "Retain the decade-scale operating threshold. Pull out survival-critical depletion beyond the trial and demonstrable independent verification so a large stockpile cannot imply closure.",
+    "H24": "Reuse A16.2 for the physical outage rehearsal. Check actual installed and civic independence separately and retain observed succession within the outcome. Test export without weakening the origin only for a local seed launch."
+  },
+  "blockers": [
+    {
+      "id": "H01.1",
+      "title": "Calibrate and cross-check inhabited-air measurements",
+      "parents": [
+        "H01",
+        "P09"
+      ],
+      "applies": "Occupied vehicle, habitat and refuge. Use measurements appropriate to the actual atmosphere.",
+      "failure": "A failed or drifting monitor can declare hazardous air safe and hide a shared failure.",
+      "handoff": "Likely metrology and life-support teams → habitat operator, with calibrated measurements, error bounds and a local check procedure. Independent of airflow capacity.",
+      "test": "Blindly compare local and reference readings over the required range, inject one plausible monitor drift and show valid release evidence remains available.",
+      "requires": [],
+      "sources": [
+        "https://ntrs.nasa.gov/api/citations/20260003280/downloads/ISS%20ECLSS%20Testbed%202026_final_A.pdf",
+        "https://standards.nasa.gov/standard/NASA/NASA-STD-3001_VOL_2"
+      ]
+    },
+    {
+      "id": "H01.2",
+      "title": "Maintain breathing air after a distribution break",
+      "parents": [
+        "H01"
+      ],
+      "applies": "Multiple occupied pressure zones with separate fallback supply.",
+      "failure": "An available treatment plant cannot protect a sealed occupied zone if fans, ducts or valve paths fail.",
+      "handoff": "Likely habitat ventilation provider → operations and refuge crew, with pressure-zone interfaces, alternate distribution and documented makeup demand.",
+      "test": "Isolate one loaded segment and demonstrate that every still-occupied zone holds its separately declared air limits and remaining reserve duration.",
+      "requires": [],
+      "sources": [
+        "https://ntrs.nasa.gov/api/citations/20260003280/downloads/ISS%20ECLSS%20Testbed%202026_final_A.pdf",
+        "https://standards.nasa.gov/standard/NASA/NASA-STD-3001_VOL_2"
+      ]
+    },
+    {
+      "id": "H01.3",
+      "title": "Maintain qualified carbon dioxide and trace-contaminant removal",
+      "parents": [
+        "H01"
+      ],
+      "applies": "Occupied volume using chemical, physical or other accepted air treatment. Research dependence is on the selected removal train.",
+      "failure": "Safe readings at low load or a redundant fan do not demonstrate enough removal through peak occupancy or loss of a treatment unit.",
+      "handoff": "Likely life-support treatment supplier → occupancy operator, with loaded removal capacity, acceptable replacement parts and independently witnessed readiness.",
+      "test": "Exercise the declared peak occupied load using safe chamber testing. Isolate one treatment path and install a qualified service item. Verify removal capacity, air quality and operating margin are restored.",
+      "requires": [],
+      "sources": [
+        "https://ntrs.nasa.gov/api/citations/20260003280/downloads/ISS%20ECLSS%20Testbed%202026_final_A.pdf"
+      ]
+    },
+    {
+      "id": "H01.4",
+      "title": "Restore oxygen supply and maintain independently accessible makeup",
+      "parents": [
+        "H01"
+      ],
+      "applies": "Occupied volume and refuge. A selected qualified source can be vehicle generation or, for a surface site, local oxygen from a compatible resource plus buffer.",
+      "failure": "Removal and ventilation can pass while accidental leakage, loss of generation inputs or depleted reserves leave the habitat without safe oxygen makeup.",
+      "handoff": "Likely accepted gas producer and delivery operator → local atmosphere operator, with qualified end-use oxygen handoff from I05.3 and a measured occupied-loop restart and reserve-replenishment plan.",
+      "test": "Remove the primary source and verify measured makeup covers the qualified outage at required pressure and quality. Return the selected source to service and demonstrate verified buffer refill.",
+      "requires": [
+        "I05.3"
+      ],
+      "sources": [
+        "https://ntrs.nasa.gov/api/citations/20260003280/downloads/ISS%20ECLSS%20Testbed%202026_final_A.pdf",
+        "https://www.jpl.nasa.gov/news/nasas-oxygen-generating-experiment-moxie-completes-mars-mission/"
+      ]
+    },
+    {
+      "id": "H02.1",
+      "title": "Detect and withhold off-spec water at occupied service points",
+      "parents": [
+        "H02"
+      ],
+      "applies": "Occupied plumbing after source or mixing custody. Reuse I04.3 for product-grade acceptance and I15.1 for shared industrial segregation where selected.",
+      "failure": "Accepted water can become unfit within occupied plumbing or during bypass, and the water-use operator may issue an unsafe release.",
+      "handoff": "Likely potable distribution and independent water quality teams → clinic, galley and residents, with monitored points of use, emergency release authority and documented safe isolation.",
+      "test": "Verify upstream custody and segregation are accepted for the selected I04.3 or I15.1 interface. Then seed a safe challenge downstream inside the occupied distribution system. Sample actual occupant draw points, reject the affected service, preserve unaffected branches and require independent verification at the draw points before reuse.",
+      "requires": [],
+      "sources": [
+        "https://www.nasa.gov/missions/station/nasa-achieves-water-recovery-milestone-on-international-space-station/",
+        "https://standards.nasa.gov/standard/NASA/NASA-STD-3001_VOL_2"
+      ]
+    },
+    {
+      "id": "H02.2",
+      "title": "Deliver reserve water after a service outage",
+      "parents": [
+        "H02",
+        "H21"
+      ],
+      "applies": "Complementary to production. Exact reserve depends on occupants and independent resupply limits.",
+      "failure": "A nearby tank is ineffective if residents cannot access, measure or dispense it during failure.",
+      "handoff": "Likely habitat plumbing and reserve planners → refuge and clinical teams, with working draw points and tested accessible transport if required.",
+      "test": "Remove the largest treatment or delivery path and measure independent access, usable volume, consumption and recoverable delivery under the selected outage case.",
+      "requires": [],
+      "sources": [
+        "https://www.nasa.gov/missions/station/nasa-achieves-water-recovery-milestone-on-international-space-station/",
+        "https://standards.nasa.gov/standard/NASA/NASA-STD-3001_VOL_2"
+      ]
+    },
+    {
+      "id": "H02.3",
+      "title": "Restore water-processor output after component life expires",
+      "parents": [
+        "H02"
+      ],
+      "applies": "Selected potable or process-water treatment train. Quality release is independently verified under H02.1.",
+      "failure": "A processor can initially meet water specifications yet become irrecoverable when a pump, consumable or other life-limited item expires.",
+      "handoff": "Likely water equipment supplier, qualified spares provider and local maintenance team → water utility operator, with life estimates, replaceable items and acceptance limits.",
+      "test": "Use representative aging and service loads to remove a life-limited item. Have local operators replace it from qualified stock and independently recover throughput within reserve time and budget.",
+      "requires": [],
+      "sources": [
+        "https://ntrs.nasa.gov/api/citations/20260003280/downloads/ISS%20ECLSS%20Testbed%202026_final_A.pdf",
+        "https://www.nasa.gov/missions/station/nasa-achieves-water-recovery-milestone-on-international-space-station/"
+      ]
+    },
+    {
+      "id": "H03.1",
+      "title": "Maintain sanitary collection when waste processing stops",
+      "parents": [
+        "H03"
+      ],
+      "applies": "Routine crew and family hygiene. A downstream recovery process is optional if storage independently covers the cycle.",
+      "failure": "Waste can breach occupied space or stop essential sanitation while industrial recovery remains available on paper.",
+      "handoff": "Likely sanitation equipment provider → habitat services, with usable and serviceable fixtures, sealed transfer interfaces and independently accessible backup.",
+      "test": "Run a loaded hygiene and sanitation simulation while downstream treatment is unavailable. Document continuity, operator handling and every escaped or unaccounted unit.",
+      "requires": [],
+      "sources": [
+        "https://ntrs.nasa.gov/api/citations/20240004480/downloads/ICES-2024-071%20Exploration%20Toilet%20%20Status%20%20final.pdf",
+        "https://standards.nasa.gov/standard/NASA/NASA-STD-3001_VOL_2"
+      ]
+    },
+    {
+      "id": "H03.2",
+      "title": "Release reusable residues and contain the rejects",
+      "parents": [
+        "H03"
+      ],
+      "applies": "Qualify only declared, civil-use recovered streams. Confirm other material stays in approved storage.",
+      "failure": "An untested output can contaminate a material line or silently fill the final disposal capacity.",
+      "handoff": "Likely waste operator → reclamation operator and habitat safety, with mass-identified outputs, quality limits and a reject destination.",
+      "test": "Conduct blind input/output accounting under mixed load, verify destination acceptance and demonstrate portable containment capacity through the specified downstream outage.",
+      "requires": [],
+      "sources": [
+        "https://www.nasa.gov/ames/space-biosciences/what-is-nasas-heat-melt-compactor/",
+        "https://standards.nasa.gov/standard/NASA/NASA-STD-3001_VOL_2"
+      ]
+    },
+    {
+      "id": "H04.1",
+      "title": "Qualify makeup nutrients and detect invisible sinks",
+      "parents": [
+        "H04"
+      ],
+      "applies": "Closed or partly closed growing systems using conventional crops and tracked nutrient reserves.",
+      "failure": "Repeated harvests can deplete an essential input despite an apparently balanced overall mass ledger.",
+      "handoff": "Likely food-system and analytical teams → agricultural operator, with independently measured element and salt inventory, sampling uncertainty and usable makeup stocks.",
+      "test": "Reconcile three seasonal cycles at predeclared element-specific tolerances. Identify a blind missing input and demonstrate allowed replacement stock and time.",
+      "requires": [],
+      "sources": [
+        "https://webs.uab.cat/melissapilotplant/en/the-melissa-pilot-plant/",
+        "https://doi.org/10.1029/94EO00285"
+      ]
+    },
+    {
+      "id": "H04.2",
+      "title": "Retain viable next-season seed stock",
+      "parents": [
+        "H04",
+        "H05"
+      ],
+      "applies": "Conventional crop propagation and reserves. Only relevant to crops in the adopted food plan.",
+      "failure": "A stored seed inventory can lose viability and leave the next planting season uncovered even after today's diet passes.",
+      "handoff": "Likely crop production team → farm operator, with separate labeled stock, storage evidence and a replacement planting calendar.",
+      "test": "Take blind representative samples from separately held lots after the planned storage period. Verify enough viable planting stock and time remain after loss of one lot.",
+      "requires": [],
+      "sources": [
+        "https://www.nasa.gov/directorates/esdmd/hhp/space-food-systems/",
+        "https://webs.uab.cat/melissapilotplant/en/the-melissa-pilot-plant/"
+      ]
+    },
+    {
+      "id": "H05.1",
+      "title": "Meet usable diet requirements with the adopted food basket",
+      "parents": [
+        "H05"
+      ],
+      "applies": "Crew or settlement menus across the declared life stages, dietary needs and preparations.",
+      "failure": "High measured energy output can still leave nutrient, accessibility or sustained consumption gaps.",
+      "handoff": "Likely agronomy, dietetics and menu teams → galley and resident services, with a menu and inventory model linked to locally available items and usable portions.",
+      "test": "Review repeated representative menus against applicable life-stage and accessibility needs. Independently reconcile edible production, waste and demonstrated preparation loads.",
+      "requires": [],
+      "sources": [
+        "https://www.nasa.gov/directorates/esdmd/hhp/space-food-systems/",
+        "https://humanresearchroadmap.nasa.gov/Gaps/gap.aspx?i=780"
+      ]
+    },
+    {
+      "id": "H05.2",
+      "title": "Validate food lot release and reserve preparation",
+      "parents": [
+        "H05"
+      ],
+      "applies": "Stored and freshly produced civil food. Use standard food quality verification and benign simulated failures.",
+      "failure": "Adequate volume on hand is ineffective if lots age out, a preparation utility fails or a food safety question cannot be resolved locally.",
+      "handoff": "Likely food quality laboratory and packaging provider → galley and clinical leads, with traceable lot acceptance, shelf evidence and outage preparation options.",
+      "test": "Blindly select stored lots at the declared aged condition, verify release evidence, and deliver an accessible menu during the declared interruption of refrigeration or preparation utilities.",
+      "requires": [],
+      "sources": [
+        "https://www.nasa.gov/directorates/esdmd/hhp/space-food-systems/",
+        "https://ntrs.nasa.gov/api/citations/20140012829/downloads/20140012829.pdf"
+      ]
+    },
+    {
+      "id": "H06.1",
+      "title": "Launder and return reusable textile stocks safely",
+      "parents": [
+        "H06"
+      ],
+      "applies": "Garments, linens and reusable filters where laundering is selected.",
+      "failure": "Unclean reusable goods or off-spec laundry effluent can increase hygiene and water demand despite low replacement mass.",
+      "handoff": "Likely apparel and laundry integrators → sanitation operator, with validated cleaning throughput and an accepted discharge handoff to habitat water.",
+      "test": "Recover required garments through a year-equivalent load on the planned water and energy budgets and independently verify hygiene and discharge limits.",
+      "requires": [],
+      "sources": [
+        "https://ntrs.nasa.gov/citations/20220006013",
+        "https://standards.nasa.gov/standard/NASA/NASA-STD-3001_VOL_2"
+      ]
+    },
+    {
+      "id": "H06.2",
+      "title": "Replace textile items to use-specific acceptance limits",
+      "parents": [
+        "H06"
+      ],
+      "applies": "Everyday textiles. Pressure garments and medical-grade products require separate qualification.",
+      "failure": "Reclaimed material can be plentiful while garments, bedding or filtration parts remain unavailable in usable form.",
+      "handoff": "Likely local textile and repair provider → habitat inventories, with fit, wear and replacement evidence by textile class.",
+      "test": "Deliver representative repaired and replacement items from declared stocks. Independent users verify fit, safe use, service life and measured losses across repeated cycles.",
+      "requires": [],
+      "sources": [
+        "https://ntrs.nasa.gov/citations/20220006013",
+        "https://standards.nasa.gov/standard/NASA/NASA-STD-3001_VOL_2"
+      ]
+    },
+    {
+      "id": "H07.1",
+      "title": "Inspect and restore segmented pressure barriers",
+      "parents": [
+        "H07",
+        "P09"
+      ],
+      "applies": "Occupied modules and fire-separated refuge boundaries at site conditions.",
+      "failure": "A hidden leakage path can defeat occupation of adjacent compartments or prevent restoration.",
+      "handoff": "Likely habitat structures and pressure-system provider → maintenance and incident team, with inspectable boundaries, structural access and a qualified replacement list.",
+      "test": "Fail an inert-loaded representative seam or interface and demonstrate isolation, qualified repair and independent leakage verification with the expected tools and stocks.",
+      "requires": [],
+      "sources": [
+        "https://standards.nasa.gov/standard/NASA/NASA-STD-3001_VOL_2",
+        "https://ntrs.nasa.gov/citations/20240002981"
+      ]
+    },
+    {
+      "id": "H07.2",
+      "title": "Qualify accessible escape interfaces within a module",
+      "parents": [
+        "H07",
+        "H15",
+        "H21"
+      ],
+      "applies": "Habitat access, signs, doors and assistive interfaces used by representative mobility needs.",
+      "failure": "A safe external refuge is out of reach if the local doors, controls or passage geometry exclude occupants.",
+      "handoff": "Likely habitat design and accessibility team → local rescue operator, with verified access dimensions and usable assistive provisions.",
+      "test": "Test evacuation at the module boundary in expected lighting or visibility limits. Demonstrate passage with safe proxies for the defined assistance needs and one route unavailable.",
+      "requires": [],
+      "sources": [
+        "https://standards.nasa.gov/standard/NASA/NASA-STD-3001_VOL_2",
+        "https://www.nasa.gov/reference/12-0-ground-assembly-design-and-emergency-egress-operations-vol-2/",
+        "https://mandates.un.org/mandate/A/RES/61/106"
+      ]
+    },
+    {
+      "id": "H08.1",
+      "title": "Prioritize occupied-side cooling and heating after isolation",
+      "parents": [
+        "H08"
+      ],
+      "applies": "Vehicle or site interior service branches. Plant heat rejection and external cooling are separately qualified.",
+      "failure": "Adequate aggregate heat rejection can coexist with unsafe conditions at a clinic, refuge or refrigerated stock point.",
+      "handoff": "Likely interior thermal systems provider → habitat and clinical operations, with priority branches, independently accessible controls and measurement at the actual loads.",
+      "test": "Isolate the declared worst occupied-side branch. Record exposure and recovery durations at refuge, food and clinical loads and verify them against each service limit.",
+      "requires": [],
+      "sources": [
+        "https://www.nasa.gov/wp-content/uploads/2021/02/473486main_iss_atcs_overview.pdf",
+        "https://standards.nasa.gov/standard/NASA/NASA-STD-3001_VOL_2"
+      ]
+    },
+    {
+      "id": "H08.2",
+      "title": "Control condensation and humidity in occupied volumes",
+      "parents": [
+        "H08",
+        "H07"
+      ],
+      "applies": "High moisture, maintenance access and insulated interior interfaces.",
+      "failure": "A habitat can hold average air temperature while hidden condensate affects equipment, surfaces or habitability.",
+      "handoff": "Likely habitation and thermal teams → environmental services, with monitoring points and maintainable access to at-risk locations.",
+      "test": "Run the representative high-moisture duty cycle and verify temperature and humidity bounds, inspections at susceptible surfaces and safe recovery from moisture overload.",
+      "requires": [],
+      "sources": [
+        "https://standards.nasa.gov/standard/NASA/NASA-STD-3001_VOL_2",
+        "https://www.nasa.gov/wp-content/uploads/2021/02/473486main_iss_atcs_overview.pdf"
+      ]
+    },
+    {
+      "id": "H09.1",
+      "title": "Deliver trustworthy route and shelter exposure records",
+      "parents": [
+        "H09"
+      ],
+      "applies": "Candidate transport or destination. Measurements and the model must represent the mission configuration.",
+      "failure": "Measured dose in one location can misrepresent crew exposure while sensors drift or shielding changes.",
+      "handoff": "Likely radiation instrumentation and modeling teams → clinical and vehicle safety reviewers, with calibrated data, position and activity context and uncertainty.",
+      "test": "Provide withheld instrument measurements from representative configurations. Reviewers reconcile detector response and model predictions for occupied and shielded reference positions.",
+      "requires": [],
+      "sources": [
+        "https://www.nasa.gov/missions/artemis/artemis-1/artemis-i-radiation-measurements-validate-orion-safety-for-astronauts/",
+        "https://pubmed.ncbi.nlm.nih.gov/23723233/"
+      ]
+    },
+    {
+      "id": "H09.2",
+      "title": "Qualify a usable shelter exposure envelope",
+      "parents": [
+        "H09"
+      ],
+      "applies": "Adult crew and declared exposure duration only. Independent developmental judgment remains H16.",
+      "failure": "Technically effective shielding fails the mission if there is too little accessible shelter area, time or support.",
+      "handoff": "Likely vehicle protection and clinical risk leads → mission design and refuge operators, with occupancy, availability and exposure bounds.",
+      "test": "Independently review route exposure and measured refuge conditions, including declared access delay and required occupancy. Document allowable and disallowed operating configurations.",
+      "requires": [
+        "H09.1"
+      ],
+      "sources": [
+        "https://www.nasa.gov/missions/artemis/artemis-1/artemis-i-radiation-measurements-validate-orion-safety-for-astronauts/",
+        "https://standards.nasa.gov/standard/NASA/NASA-STD-3001_VOL_2"
+      ]
+    },
+    {
+      "id": "H10.1",
+      "title": "Qualify occupant interfaces in a rotating habitat",
+      "parents": [
+        "H10"
+      ],
+      "applies": "Conditional on rotation as a gravity option. Static site alternatives have different operating constraints.",
+      "failure": "A rotating enclosure can meet an acceleration objective while occupants cannot safely use stairs, equipment or emergency routes.",
+      "handoff": "Likely habitat mechanical and human-factors teams → flight and clinical reviewers, with tested motion, vibration and accessible work and emergency limits.",
+      "test": "Complete unoccupied mechanical qualification and safe approved functional testing at representative geometry. Publish counterexamples, load conditions and the permitted adult-use envelope.",
+      "requires": [],
+      "sources": [
+        "https://ntrs.nasa.gov/api/citations/20260000043/downloads/NASATM-20260000043_Final.pdf",
+        "https://elib.dlr.de/143574/"
+      ]
+    },
+    {
+      "id": "H11.1",
+      "title": "Reconcile multi-loop resource measurements independently",
+      "parents": [
+        "H11",
+        "H23",
+        "P12"
+      ],
+      "applies": "Any claimed coupled closure trial from Earth analog through settlement.",
+      "failure": "Unmeasured imports, discards or interventions can produce a false claim that one or several resource loops are closed.",
+      "handoff": "Likely habitat instrumentation and auditors → independent readiness authority, with calibrated material and energy ledgers, off-nominal inputs and uncertainty.",
+      "test": "Reproduce water, air, food, waste, power and essential stock balances from raw data and controlled inventories. Blindly insert a test discrepancy and record detection before report release.",
+      "requires": [],
+      "sources": [
+        "https://ntrs.nasa.gov/api/citations/20040142392/downloads/20040142392.pdf#page=14",
+        "https://ntrs.nasa.gov/api/citations/20260003280/downloads/ISS%20ECLSS%20Testbed%202026_final_A.pdf"
+      ]
+    },
+    {
+      "id": "H11.2",
+      "title": "Survive failures that propagate between life-support loops",
+      "parents": [
+        "H11"
+      ],
+      "applies": "Selected multi-loop analog at design load. P09 qualifies a specific incident recovery workflow.",
+      "failure": "A cascade can exhaust backups even if each loop passes an isolated fault test.",
+      "handoff": "Likely environmental control integrator → analog operations, with a coupled failure matrix, operating restrictions and instrumentation.",
+      "test": "Exercise representative power, water and food interruptions in combination, after safe pretesting. Publish actual restore time and availability of separately accounted reserves.",
+      "requires": [],
+      "sources": [
+        "https://ntrs.nasa.gov/api/citations/20040142392/downloads/20040142392.pdf#page=14",
+        "https://standards.nasa.gov/standard/NASA/NASA-STD-3001_VOL_2"
+      ]
+    },
+    {
+      "id": "H12.1",
+      "title": "Verify diagnostic results without timely outside review",
+      "parents": [
+        "H12"
+      ],
+      "applies": "The declared onboard or resident clinic. Equipment and procedure detail belongs to authorized clinicians.",
+      "failure": "Staff can act confidently on a misleading result when congested, uncalibrated or unable to obtain a second interpretation.",
+      "handoff": "Likely diagnostic-equipment and clinical quality teams → local clinicians, with authenticated results, calibration evidence and an escalation boundary.",
+      "test": "Use blinded simulated cases with deliberately ambiguous and unreadable outputs. Independent clinicians grade result interpretation, known uncertainty and alternate path performance.",
+      "requires": [],
+      "sources": [
+        "https://www.nasa.gov/directorates/stmd/game-changing-development-program/autonomous-medical-operations-amo/",
+        "https://www.nasa.gov/reference/6-0-medical-operations/"
+      ]
+    },
+    {
+      "id": "H12.2",
+      "title": "Maintain emergency stabilization with a reduced team",
+      "parents": [
+        "H12",
+        "H21"
+      ],
+      "applies": "Local urgent care during an expected service outage. Clinical simulation only.",
+      "failure": "An available facility does not avert preventable harm if teams cannot coordinate time-critical care before refuge or hospital transfer.",
+      "handoff": "Likely emergency-care service and trainer → local duty crews, with approved simulator scenarios, staffing exposure and a documented care handoff.",
+      "test": "Perform an independently assessed set of timed cases without one critical role or device. Measure outcomes against clinical acceptance limits, backup use and the cases that remain beyond capability.",
+      "requires": [],
+      "sources": [
+        "https://www.nasa.gov/directorates/stmd/game-changing-development-program/autonomous-medical-operations-amo/",
+        "https://www.nasa.gov/reference/6-0-medical-operations/"
+      ]
+    },
+    {
+      "id": "H12.3",
+      "title": "Provide routine, chronic and rehabilitative care over time",
+      "parents": [
+        "H12",
+        "H15"
+      ],
+      "applies": "Crew or residents after short emergencies have passed. Model diverse functional requirements.",
+      "failure": "Repeated missed follow-up can create disability, growing medicine demand and unplanned care labor.",
+      "handoff": "Likely primary-care and rehabilitation leads → household and clinic services, with ongoing care plans, staffing and locally supportable devices.",
+      "test": "In a long-stay simulation, demonstrate planned follow-ups, changes in ability and transfer of supported care through absence of the regular clinician. Audit dropped cases and unplanned resource needs.",
+      "requires": [],
+      "sources": [
+        "https://www.nasa.gov/reference/6-0-medical-operations/",
+        "https://www.who.int/publications/b/71300"
+      ]
+    },
+    {
+      "id": "H12.4",
+      "title": "Keep clinic services available during a sanitation incident",
+      "parents": [
+        "H12",
+        "P09"
+      ],
+      "applies": "Civil healthcare infection prevention and service continuity. Use inert surrogates and assess clinical governance.",
+      "failure": "Loss of clean work areas or workflow isolation can disable all local care before an evacuation is possible.",
+      "handoff": "Likely clinical operations and habitat safety teams → clinic and sanitation operators, with cleared work areas, incident authority and supply boundary.",
+      "test": "Use an inert-safety exercise to isolate one affected care zone. Verify continued essential care with independent clean supply, accessible alternate routes and reviewable return-to-service evidence.",
+      "requires": [],
+      "sources": [
+        "https://www.nasa.gov/reference/6-0-medical-operations/",
+        "https://standards.nasa.gov/standard/NASA/NASA-STD-3001_VOL_2"
+      ]
+    },
+    {
+      "id": "H12.5",
+      "title": "Restore confidential clinical records and consent",
+      "parents": [
+        "H12",
+        "H20"
+      ],
+      "applies": "Health operations and delegated access across outages and custodians. Share only authorized data.",
+      "failure": "Lost clinical history can interrupt care, and uncontrolled access can expose sensitive records or suppress help-seeking.",
+      "handoff": "Likely clinical informatics and rights oversight teams → local care and records custodians, with accessible data exchange and reviewable authorizations.",
+      "test": "Disable the main records service during simulated care and have relief staff recover an authorized case. Independent reviewers verify minimum necessary access, record correction, provenance and denial of inappropriate access.",
+      "requires": [],
+      "sources": [
+        "https://www.nasa.gov/reference/7-0-crew-health-records/",
+        "https://www.nasa.gov/reference/6-0-medical-operations/"
+      ]
+    },
+    {
+      "id": "H12.6",
+      "title": "Restore critical clinical devices and verify calibration",
+      "parents": [
+        "H12"
+      ],
+      "applies": "Essential clinically accepted devices, associated consumables and verification equipment.",
+      "failure": "A spare instrument can be present and still unusable when replacement calibration or acceptance fixtures are unavailable.",
+      "handoff": "Likely equipment manufacturer and biomedical maintenance team → clinic operations, with repair specifications, qualified test fixtures and independent results.",
+      "test": "Simulate disappearance of one critical unit or accessory, restore a working device locally and have the clinic verify outputs and remaining repair stock before patient use.",
+      "requires": [
+        "I09.1"
+      ],
+      "sources": [
+        "https://www.nasa.gov/reference/6-0-medical-operations/",
+        "https://www.nasa.gov/directorates/stmd/game-changing-development-program/autonomous-medical-operations-amo/"
+      ]
+    },
+    {
+      "id": "H12.7",
+      "title": "Demonstrate maternal and pediatric service readiness in simulation",
+      "parents": [
+        "H12",
+        "H15"
+      ],
+      "applies": "Conditional for a population that includes pregnancies, infants, children or adolescents. Separate from H16 evidence about habitat safety.",
+      "failure": "A clinic able to serve healthy trained adults may not have trained coverage, equipment fit or scope for these age-specific care duties.",
+      "handoff": "Likely maternal, pediatric and community clinical teams → local clinic and dependent-care services, with consent safeguards, adopted capability limits and authorized coverage.",
+      "test": "Use independently designed simulator cases to verify approved capabilities, recognition of out-of-scope cases, clinical records, backup staffing and locally available fit-for-purpose supplies.",
+      "requires": [],
+      "sources": [
+        "https://www.nasa.gov/reference/6-0-medical-operations/",
+        "https://www.who.int/publications/i/item/9789241511216",
+        "https://www.who.int/publications/i/item/9789241565554"
+      ]
+    },
+    {
+      "id": "H13.1",
+      "title": "Sustain local oral-health staffing and instrument stock",
+      "parents": [
+        "H13",
+        "H14"
+      ],
+      "applies": "A bounded oral-care capability matched to the crew or resident population.",
+      "failure": "Passable general medical care can coexist with unmanageable dental emergencies or depleted dental-only tools and stocks.",
+      "handoff": "Likely dental service supplier and trainer → local clinical staff, with accepted equipment, coverage schedule and independent service instructions.",
+      "test": "Repeat the blinded dental simulator after removing, in turn, a specialist, a critical device and a stock source. Check remaining capacity, legitimate referral criteria and inventory coverage.",
+      "requires": [],
+      "sources": [
+        "https://humanresearchroadmap.nasa.gov/Gaps/gap.aspx?i=435",
+        "https://www.nasa.gov/reference/6-0-medical-operations/"
+      ]
+    },
+    {
+      "id": "H14.1",
+      "title": "Release stored medicines against verified quality limits",
+      "parents": [
+        "H14"
+      ],
+      "applies": "Only qualified flight or settlement formulary and device packaging.",
+      "failure": "A complete inventory can contain inaccessible, expired or off-spec products.",
+      "handoff": "Likely licensed supply provider and quality laboratory → local pharmacy authority, with lot identity, storage evidence and approved release decisions.",
+      "test": "Use independently aged or representative lots after the defined storage excursion. Verify product identity and reviewable release, reject and replacement decisions.",
+      "requires": [],
+      "sources": [
+        "https://ntrs.nasa.gov/api/citations/20230018496/downloads/Pharm%20evidence%20report_12-20-23_FINAL.pdf",
+        "https://www.nasa.gov/reference/6-0-medical-operations/"
+      ]
+    },
+    {
+      "id": "H14.2",
+      "title": "Maintain essential clinical stocks through supply loss",
+      "parents": [
+        "H14",
+        "H23"
+      ],
+      "applies": "Inventory continuity for finite medicines and sterile supplies. Candidate alternatives require independent clinical acceptance.",
+      "failure": "A usable lot can still run out before expected replenishment, leaving selected conditions untreatable.",
+      "handoff": "Likely clinical procurement, qualified providers and pharmacy → care operations, with demand ranges, usable stock cover and approved replacement paths.",
+      "test": "Exercise loss of the largest storage path and a plausible persistent demand rise. Audit whether every declared essential item remains covered or document explicitly which service requirement fails.",
+      "requires": [],
+      "sources": [
+        "https://ntrs.nasa.gov/api/citations/20230018496/downloads/Pharm%20evidence%20report_12-20-23_FINAL.pdf",
+        "https://www.nasa.gov/reference/6-0-medical-operations/"
+      ]
+    },
+    {
+      "id": "H14.3",
+      "title": "Sustain release and turnaround of reusable instruments",
+      "parents": [
+        "H14",
+        "H12"
+      ],
+      "applies": "Applicable only to devices approved for safe reuse within the chosen clinic.",
+      "failure": "Working clinical devices can still accumulate out of service if safe reuse and timely release cannot keep pace with demand.",
+      "handoff": "Likely equipment provider and clinical supply quality lead → clinic, with an approved reuse boundary, quality sign-off and accessible replacement inventory.",
+      "test": "Use simulated clinical workloads to exercise withdrawal, service, independent quality release and return. Verify sterile supply and instrument availability are maintained through turnaround, with no clinical procedures in the audit.",
+      "requires": [],
+      "sources": [
+        "https://www.nasa.gov/reference/6-0-medical-operations/",
+        "https://www.nasa.gov/directorates/stmd/game-changing-development-program/autonomous-medical-operations-amo/"
+      ]
+    },
+    {
+      "id": "H15.1",
+      "title": "Staff dependent care through ordinary and surge loads",
+      "parents": [
+        "H15",
+        "H19"
+      ],
+      "applies": "Childcare, disability support, age-related support and temporary incapacity where relevant.",
+      "failure": "Shared staff cannot concurrently run emergency repair and supply essential care after a specialist is absent.",
+      "handoff": "Likely residents and care-service planners → operations, with demand by shift, verified backup roles and protected rest.",
+      "test": "Test a representative roster against ordinary and surge demand with turnover and absent staff. Verify continuity of access, assistance, privacy and declared workers' rest limits.",
+      "requires": [],
+      "sources": [
+        "https://mandates.un.org/mandate/A/RES/61/106",
+        "https://www.who.int/publications/b/71300"
+      ]
+    },
+    {
+      "id": "H15.2",
+      "title": "Protect children and provide an independent access path",
+      "parents": [
+        "H15",
+        "H20"
+      ],
+      "applies": "Communities with children or dependent residents. Govern with age-appropriate consent and independent oversight.",
+      "failure": "Dependents can lose access to safety and care when complaints must pass through the individual or organization implicated.",
+      "handoff": "Likely rights, education and care leads → local safeguarding authority, with accessible confidential reporting and independent review.",
+      "test": "Use reviewed tabletop scenarios to demonstrate safe disclosure, immediate access to support and adjudication after loss of the usual supervisor, preserving privacy throughout.",
+      "requires": [],
+      "sources": [
+        "https://www.unicef.org/child-rights-convention/convention-text",
+        "https://mandates.un.org/mandate/A/RES/61/106"
+      ]
+    },
+    {
+      "id": "H16.1",
+      "title": "Resolve pregnancy-specific habitat risks",
+      "parents": [
+        "H16"
+      ],
+      "applies": "Undated research gap for communities expected to reproduce. No human exposure experiment is proposed.",
+      "failure": "Adult health results can conceal pregnancy-specific risks that make a planned settlement unacceptable.",
+      "handoff": "Likely independent clinical, radiation and ethics reviewers → settlement readiness authority, with applicable evidence by life stage, exposure boundary and open unknowns.",
+      "test": "Reviewers identify what existing evidence can and cannot establish for the actual habitat. Keep the requirement blocked unless independently adequate evidence is available.",
+      "requires": [],
+      "sources": [
+        "https://science.nasa.gov/wp-content/uploads/2023/05/139_b284f81d6a4343e603ea6b48904b40d6_RoncaApril.pdf",
+        "https://pubmed.ncbi.nlm.nih.gov/30975860/"
+      ]
+    },
+    {
+      "id": "H16.2",
+      "title": "Resolve childhood and developmental exposure limits",
+      "parents": [
+        "H16"
+      ],
+      "applies": "Undated research gap for children at the planned site. Assess rights and existing evidence before any decision.",
+      "failure": "An adult-safe vehicle or habitat may leave essential developmental and pediatric risks unbounded.",
+      "handoff": "Likely separate pediatric, development, health physics and rights reviewers → settlement planners, with child-specific evidence limits.",
+      "test": "An independent review maps applicable data and uncertainty across developmental stages and confirms whether the site is supportable. Unbounded questions remain explicit.",
+      "requires": [],
+      "sources": [
+        "https://science.nasa.gov/wp-content/uploads/2023/05/139_b284f81d6a4343e603ea6b48904b40d6_RoncaApril.pdf",
+        "https://www.unicef.org/child-rights-convention/convention-text"
+      ]
+    },
+    {
+      "id": "H16.3",
+      "title": "Resolve decades-long aging health and function limits",
+      "parents": [
+        "H16"
+      ],
+      "applies": "Undated lifetime safety requirement for communities of mixed ages, even with adult short-duration data.",
+      "failure": "A short healthy-adult result can miss health, workforce and dependent-care losses that accumulate later.",
+      "handoff": "Likely aging, rehabilitation and health-risk researchers → settlement safety and care management, with lifetime exposure and service-need applicability.",
+      "test": "Independent experts assess evidence for cumulative effects, changes in function and actual support conditions. Document limits and remove unwarranted extrapolations from readiness inputs.",
+      "requires": [],
+      "sources": [
+        "https://www.who.int/publications/b/71300",
+        "https://pubmed.ncbi.nlm.nih.gov/30975860/"
+      ]
+    },
+    {
+      "id": "H17.1",
+      "title": "Keep dwell schedules, sleep and lighting compatible",
+      "parents": [
+        "H17"
+      ],
+      "applies": "Long-duration crew and settlement operations with agreed local timekeeping.",
+      "failure": "A capable team can become unable to sustain qualified performance with chronic work-rest or lighting mismatch.",
+      "handoff": "Likely habitation human-factors and operations leads → crew schedulers, with acceptable light, noise and work-rest conditions.",
+      "test": "Run an approved representative shift rotation with an unexpected incident rehearsal. Publish measured environment, adequate rest opportunities and retention of critical staffing.",
+      "requires": [],
+      "sources": [
+        "https://www.nasa.gov/reference/risk-from-inadequate-sleep-and-irregular-schedules/",
+        "https://standards.nasa.gov/standard/NASA/NASA-STD-3001_VOL_2"
+      ]
+    },
+    {
+      "id": "H17.2",
+      "title": "Offer confidential behavioral support and bereavement care",
+      "parents": [
+        "H17",
+        "H15"
+      ],
+      "applies": "Deep isolation with no timely ground clinician or outside counsel.",
+      "failure": "Individuals can lack trusted support and participation may decline without visible failure on a technical task.",
+      "handoff": "Likely behavioral health and community services team → users and duty leads, with private access and an independent route around normal supervision.",
+      "test": "During an ethically reviewed analog, verify availability and privacy of alternate support after a conflict or staffing outage using voluntary scenarios and specified welfare safeguards.",
+      "requires": [],
+      "sources": [
+        "https://ntrs.nasa.gov/citations/20220007465",
+        "https://www.nasa.gov/reference/6-0-medical-operations/"
+      ]
+    },
+    {
+      "id": "H18.1",
+      "title": "Authorize and renew practical critical-role qualifications",
+      "parents": [
+        "H18",
+        "P07"
+      ],
+      "applies": "Operator, repair, clinic and supervision roles where locally exercised competence matters.",
+      "failure": "An intact library can coexist with no authorized skilled person to restore a service.",
+      "handoff": "Likely instructors and qualification authority → successor operations team, with practice tools, assessed competencies and a locally administered renewal route.",
+      "test": "Remove the current instructor and demonstrate two independently qualified successors can learn, perform and recertify defined critical work using local tools and records.",
+      "requires": [],
+      "sources": [
+        "https://www.unesco.org/en/legal-affairs/recommendation-concerning-technical-and-vocational-education-and-training-tvet?hub=249867",
+        "https://www.nist.gov/community-resilience/planning-guide"
+      ]
+    },
+    {
+      "id": "H18.2",
+      "title": "Continue accessible schooling during instructor or network loss",
+      "parents": [
+        "H18",
+        "H15"
+      ],
+      "applies": "Residents' education where child or adult learners rely on offline resources.",
+      "failure": "Workforce apprenticeships can pass while general education becomes inaccessible during a long service disruption.",
+      "handoff": "Likely community educators and accessibility specialists → local schools and household support, with teaching resources, accessible materials and equivalent assessment.",
+      "test": "Run an education continuity exercise during network and instructor absence. Demonstrate access and assessment for representative learners and give safeguarding and accessibility oversight independent review.",
+      "requires": [],
+      "sources": [
+        "https://www.unesco.org/en/legal-affairs/recommendation-concerning-technical-and-vocational-education-and-training-tvet?hub=249867",
+        "https://www.unicef.org/child-rights-convention/convention-text"
+      ]
+    },
+    {
+      "id": "H20.1",
+      "title": "Provide local grievance, remedy and independent review",
+      "parents": [
+        "H20"
+      ],
+      "applies": "Local residents and crew. Interparty jurisdiction and authority conflicts belong to P05.",
+      "failure": "A local service authority can continue to act without remedy when the Earth response takes years.",
+      "handoff": "Likely charter and civil rights leads → resident representative body and local adjudicators, with decision records, accessible review and enforceable local remedies.",
+      "test": "Introduce a contested service or employment decision during simulated communication loss and verify an independent adjudicator can restore access or provide another effective lawful remedy.",
+      "requires": [],
+      "sources": [
+        "https://www.jaxa.jp/library/space_law/chapter_4/4-2-2-16/index_e.html",
+        "https://www.unicef.org/child-rights-convention/convention-text",
+        "https://mandates.un.org/mandate/A/RES/61/106"
+      ]
+    },
+    {
+      "id": "H20.2",
+      "title": "Constrain and transfer emergency authority",
+      "parents": [
+        "H20",
+        "P06"
+      ],
+      "applies": "Local civilian emergency response and interim succession during outages.",
+      "failure": "A lost authority can leave a decision vacuum or an unrestricted de facto administrator controlling essential services.",
+      "handoff": "Likely settlement governance body → alternate local duty officers and review board, with a succession order, scope, expiry and after-action procedure.",
+      "test": "Exercise leadership loss, disputed rationing and emergency expiry without outside contact. Verify continuity, documented limits and enforceable restoration of ordinary authority.",
+      "requires": [],
+      "sources": [
+        "https://www.jaxa.jp/library/space_law/chapter_4/4-2-2-16/index_e.html",
+        "https://www.nist.gov/community-resilience/planning-guide"
+      ]
+    },
+    {
+      "id": "H20.3",
+      "title": "Preserve resident civil status through administration loss",
+      "parents": [
+        "H20"
+      ],
+      "applies": "Local personal status, consent and dependent protections under the adopted civil charter.",
+      "failure": "A historic record or clinic can operate while new residents cannot prove eligibility or assert basic protections.",
+      "handoff": "Likely civil registry and privacy leads → authorized resident service bodies, with continued registration, correction, access and minimal disclosure.",
+      "test": "Simulate a custodian and archive-path loss, then issue and correct a synthetic resident record. Review whether services and rights can be exercised without exposing unrelated private information.",
+      "requires": [],
+      "sources": [
+        "https://www.unicef.org/child-rights-convention/convention-text",
+        "https://www.jaxa.jp/library/space_law/chapter_4/4-2-2-16/index_e.html"
+      ]
+    },
+    {
+      "id": "H20.4",
+      "title": "Protect resident data used in forecasts and allocation",
+      "parents": [
+        "H20",
+        "H19",
+        "P06"
+      ],
+      "applies": "Aggregate model inputs and protected civil records. Participating in a model or clinical service carries no demographic obligation.",
+      "failure": "Coercive use of personal information can deter care and participation or make the planning model untrustworthy.",
+      "handoff": "Likely privacy and community oversight teams → demography, clinical and allocation operators, with narrow data roles and an enforceable complaint path.",
+      "test": "Inspect an independently seeded data request through access, denial and appeal. Verify the analyst can reproduce authorized aggregate results without accessing unnecessary resident records.",
+      "requires": [],
+      "sources": [
+        "https://www.nasa.gov/reference/7-0-crew-health-records/",
+        "https://www.unicef.org/child-rights-convention/convention-text",
+        "https://population.un.org/wpp/assets/Files/WPP2024_Methodology-Report_Final.pdf"
+      ]
+    },
+    {
+      "id": "H21.1",
+      "title": "Prove full refuge load with shared support isolated",
+      "parents": [
+        "H21"
+      ],
+      "applies": "Refuge during credible loss of the primary occupied module or receiving site.",
+      "failure": "An accessible refuge can still fail if it shares a disabled power, air or water path with the site it must replace.",
+      "handoff": "Likely refuge utilities provider → rescue and habitability authorities, with tested independent services and measurable reserve duration.",
+      "test": "Load an independent refuge to the declared population and remove the common paths. Measure continuity and consumption for the full recovery case without emergency imports.",
+      "requires": [],
+      "sources": [
+        "https://www.nasa.gov/reference/12-0-ground-assembly-design-and-emergency-egress-operations-vol-2/",
+        "https://standards.nasa.gov/standard/NASA/NASA-STD-3001_VOL_2"
+      ]
+    },
+    {
+      "id": "H21.2",
+      "title": "Track and transfer occupants during loss of a route",
+      "parents": [
+        "H21"
+      ],
+      "applies": "Transit or settlement evacuation with agreed mobility assistance and local dispatch.",
+      "failure": "An intact refuge cannot help people if dispatch loses track of them or they cannot reach the alternate route in time.",
+      "handoff": "Likely transport, dispatch and resident-services teams → local rescue operator, with independent maps, occupancy accountability and demonstrated alternate paths.",
+      "test": "Conduct a safe no-notice drill with a blocked route and representative assistance cases. Reconcile every occupant and compare safe transfer time with the most restrictive hazard margin.",
+      "requires": [
+        "H07.2"
+      ],
+      "sources": [
+        "https://www.nasa.gov/reference/12-0-ground-assembly-design-and-emergency-egress-operations-vol-2/",
+        "https://mandates.un.org/mandate/A/RES/61/106"
+      ]
+    },
+    {
+      "id": "H22.1",
+      "title": "Establish site baseline and protected boundary inventory",
+      "parents": [
+        "H22"
+      ],
+      "applies": "Proposed destination or analog before civil contact with a sensitive environment.",
+      "failure": "Changing the environment first can destroy scientific evidence or leave future containment results uninterpretable.",
+      "handoff": "Likely site science and environmental protection leads → permitted habitat operators, with baseline measurements, uncertainty and mapped hold areas.",
+      "test": "Independent reviewers reproduce the baseline and no-disturbance maps from remote observations and approve or reject proposed boundary access with stated uncertainty.",
+      "requires": [],
+      "sources": [
+        "https://treaties.un.org/doc/Publication/UNTS/Volume%20610/volume-610-I-8843-English.pdf#page=5",
+        "https://cosparhq.cnes.fr/cospar-policy-on-planetary-protection/"
+      ]
+    },
+    {
+      "id": "H22.2",
+      "title": "Detect and contain boundary failures during degraded operations",
+      "parents": [
+        "H22"
+      ],
+      "applies": "Civil protection verification with inert tracers and no biological releases.",
+      "failure": "Leaks or misrouted waste during evacuation can violate containment without being reported.",
+      "handoff": "Likely containment engineering and environmental monitoring teams → operations and independent authority, with measured detection and justified return-to-service limits.",
+      "test": "Run ordinary and degraded-operation surrogate containment challenges with independent witnesses. Reconcile material and trace decisions to detect, stop and resume operations.",
+      "requires": [
+        "H22.1"
+      ],
+      "sources": [
+        "https://cosparhq.cnes.fr/cospar-policy-on-planetary-protection/",
+        "https://treaties.un.org/doc/Publication/UNTS/Volume%20610/volume-610-I-8843-English.pdf#page=5"
+      ]
+    },
+    {
+      "id": "H23.1",
+      "title": "Prove critical replenishment beyond demonstration stock",
+      "parents": [
+        "H23",
+        "P12"
+      ],
+      "applies": "Decade-class and actual-site closure. If local semiconductor manufacturing is credited, require the applicable I16.2, I16.4 and I18.5 substrate, consumables and recovery evidence. Protected spares prove only their qualified cover duration.",
+      "failure": "A long-running test can simply consume imported reserves that cannot be restored after its acceptance clock ends.",
+      "handoff": "Likely inventory, maintenance and industrial teams → settlement operator and independent reviewer, with item-level depletion outlook and accepted replacement production.",
+      "test": "Audit all survival-critical imports and outside interventions and independently qualify replacements after end-of-life events. Trace actual burn-down and remaining service of credits from finite spares. Credit a renewable fabrication line only with demonstrated substrate, consumables and post-loss line release evidence on that route.",
+      "requires": [],
+      "sources": [
+        "https://ntrs.nasa.gov/api/citations/20260003280/downloads/ISS%20ECLSS%20Testbed%202026_final_A.pdf",
+        "https://www.nasa.gov/isam/"
+      ]
+    },
+    {
+      "id": "H24.1",
+      "title": "Accept independent installed services and civil authority at both sites",
+      "parents": [
+        "H24"
+      ],
+      "applies": "Actual inhabited sites in distinct systems. Reuse A16.2 for the physical outage rehearsal, which may first occur in analogs.",
+      "failure": "An analog can pass while deployed utilities, emergency authorization or resident remedies still depend on a single offsite authority or controller.",
+      "handoff": "Likely separate site installation authorities and civic operators → independent cross-site reviewers, with verified as-installed dependency and local authorization ledgers plus actual continuity records.",
+      "test": "Audit both actual as-installed configurations against the applicable outage evidence. After disabling outside administrative support for a reviewed exercise, independently demonstrate local decision and remedy authority at both sites and trace each claimed independent utility to its installed sources.",
+      "requires": [
+        "A16.2"
+      ],
+      "sources": [
+        "https://www.nist.gov/community-resilience/planning-guide",
+        "https://ntrs.nasa.gov/api/citations/20260003280/downloads/ISS%20ECLSS%20Testbed%202026_final_A.pdf"
+      ]
+    },
+    {
+      "id": "H24.2",
+      "title": "Prove exportable seed capacity while preserving origin recovery",
+      "parents": [
+        "H24"
+      ],
+      "applies": "Required only when the first settlement supplies a locally launched second-system seed mission. Separately qualified Earth departure is an alternative.",
+      "failure": "An origin site can maintain ordinary services and still exhaust essential stocks or repair labor by loading and dispatching an outbound seed.",
+      "handoff": "Likely origin production, staging and logistics teams → second-system dispatch operator and origin safety authority, with measured output, transit inventory and verified origin replacement coverage.",
+      "test": "Demonstrate a representative production-to-dispatch cycle. Independently audit exportable output, labor and depletion while the origin recovers from a simultaneous declared loss of a production or service asset.",
+      "requires": [],
+      "sources": [
+        "https://arxiv.org/abs/1612.03238",
+        "https://dspace.mit.edu/entities/publication/b96ef855-5036-4e68-9c59-58b2aefb9a01"
+      ]
+    }
+  ],
+  "source_titles": {
+    "https://standards.nasa.gov/standard/NASA/NASA-STD-3001_VOL_2": "NASA human-systems standard, Volume 2",
+    "https://ntrs.nasa.gov/api/citations/20240004480/downloads/ICES-2024-071%20Exploration%20Toilet%20%20Status%20%20final.pdf": "NASA exploration toilet status",
+    "https://www.nasa.gov/directorates/esdmd/hhp/space-food-systems/": "NASA Space Food Systems",
+    "https://humanresearchroadmap.nasa.gov/Gaps/gap.aspx?i=780": "NASA exploration food evidence gap",
+    "https://ntrs.nasa.gov/api/citations/20140012829/downloads/20140012829.pdf": "NASA food package and environment study",
+    "https://www.nasa.gov/reference/6-0-medical-operations/": "NASA medical operations standard",
+    "https://www.nasa.gov/reference/7-0-crew-health-records/": "NASA crew health records standard",
+    "https://www.who.int/publications/b/71300": "WHO integrated care for older people",
+    "https://www.nasa.gov/reference/risk-from-inadequate-sleep-and-irregular-schedules/": "NASA sleep and work-schedule evidence",
+    "https://www.nist.gov/community-resilience/planning-guide": "NIST community resilience planning",
+    "https://www.who.int/publications/i/item/9789241511216": "WHO maternal and newborn care quality standards",
+    "https://www.who.int/publications/i/item/9789241565554": "WHO pediatric facility quality standards",
+    "https://arxiv.org/abs/1612.03238": "Metzger et al. scenario for bootstrapping space industry",
+    "https://dspace.mit.edu/entities/publication/b96ef855-5036-4e68-9c59-58b2aefb9a01": "Ho et al. dynamic space logistics network model"
+  }
+}

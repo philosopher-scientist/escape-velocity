@@ -275,7 +275,7 @@ Window: 2060–2120
 Route: Crew  
 Requires: F03, F05, F06, F07, F18, F19, H11, H21, P08  
 Baseline: Long-duration human missions and Artemis I radiation measurements show different parts of the problem. Orion's shielding measurement and present supply chains do not establish decades of crew autonomy or interstellar recovery.  
-Advance: Qualify a maintainable crew-transport architecture on a safe in-system mission while keeping the destination and settlement gates independent.  
+Advance: Qualify a maintainable crew-transport architecture on a safe in-system mission while keeping the destination and settlement gates independent. The staged reference architecture uses F06 assembly and F07 transfer. A pre-integrated craft carrying all stores must qualify its own launch, installed inventories and reserves.  
 Steps: Exercise habitat power, refuge, stored resources, repair and approved human health monitoring together. Verify an emergency return or refuge and recovery in the local trial. Reassess any proposed stellar route without assuming local rescue remains available.  
 Pass: A multiyear flight and workup demonstrate specified care, protection, replacement and operating reserve after independent fault reviews. Compare measured life-support and spare use against the crewed journey and qualify the destination separately.  
 Timing: Follows demonstrated recovery and cargo capture. Exposure, human research and long trials can outlast a few hardware development cycles. The window is for qualification evidence within the Solar System.  
@@ -290,7 +290,7 @@ Route: Capture
 Requires: F19, P10, P11, A13, A14, A15, I24  
 Baseline: Existing flight records cover escape and Solar System orbit insertion. Mission concepts for stellar flyby and ultralight capture leave sizable industrial payload braking and deployment unresolved.  
 Advance: Deliver a meaningful protected cargo package to a bound state in another stellar system and use it to establish verified operations before any interstellar crew commits.  
-Steps: Use actual stellar reconnaissance results to select and qualify a site and route. Consider orbital alternatives to landing. Allocate transfer, braking and contingency resources. Commission cargo, power, navigation and communications autonomously and validate the delivered inventory.  
+Steps: Use the returned reconnaissance to authorize a route and select a candidate site. A14 supplies the survey method tested in a Solar System analogue. The first stopped vehicle can collect the destination measurements after arrival. A surface-dependent crew waits for those results or equivalent prior scout evidence. An orbital cargo endpoint can qualify a different resource chain. Allocate transfer, braking and contingency resources. Commission cargo, power, navigation and communications autonomously and validate the delivered inventory.  
 Pass: Receive independent evidence of a bound orbit or controlled landing plus useful powered operations, protected stock and stable environmental observations for the declared evaluation period. The arrival and Earth receipt are separate milestones.  
 Timing: No tested transport closes the intended cargo-case budget. The arithmetic begins at authorized departure and adds flight, commissioning, operating evidence and propagation time.  
 Confidence: Unbounded  

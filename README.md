@@ -2,9 +2,9 @@
 
 **Outrun the Supernova** is a multigenerational research program to establish an independently survivable human community beyond the Solar System and ultimately replicate that capability in a second extrasolar system. The Sun will evolve through a red giant phase and become a white dwarf. The case for starting now rests on long engineering lead times and the benefits of building resilience along the way. [NASA Sun facts](https://science.nasa.gov/sun/facts/)
 
-**[Explore the interactive unlock timeline](https://philosopher-scientist.github.io/escape-velocity/unlock-timeline-v2.html#atlas).** The detail slider reveals more innovation names on the wishbone timeline. Select a name to open its evidence card. Branches meet the spine at the opening year of each proposed demonstration window. Eight undated advances appear separately. A milestone summary connects the research to mission decisions. [Download the standalone timeline](https://github.com/philosopher-scientist/escape-velocity/raw/refs/heads/main/unlock-timeline-v2.html)
+**[Explore the interactive unlock timeline](https://philosopher-scientist.github.io/escape-velocity/unlock-timeline-v2.html#atlas).** The detail slider reveals more innovation names on the wishbone timeline. Select a name to open its evidence card. The fifth slider setting adds component checks under the gates that use them. Branches meet the spine at the opening year of each proposed demonstration window. Eight undated advances appear separately. A milestone summary connects the research to mission decisions. [Download the standalone timeline](https://github.com/philosopher-scientist/escape-velocity/raw/refs/heads/main/unlock-timeline-v2.html)
 
-**[Explore the innovation relationship graph](https://philosopher-scientist.github.io/escape-velocity/relationship-graph.html).** Select any innovation to see its prerequisites, the later advances that need it and its connections to other workstreams. The graph includes the register’s 234 prerequisite links and 30 research hypotheses about influences, trade-offs and alternatives. [Download the standalone graph](https://github.com/philosopher-scientist/escape-velocity/raw/refs/heads/main/relationship-graph.html)
+**[Explore the innovation relationship graph](https://philosopher-scientist.github.io/escape-velocity/relationship-graph.html).** Select any innovation to see its prerequisites, the later advances that need it and its connections to other workstreams. Select **Include component checks** to inspect the producing team, receiving operator, failure consequence and proposed acceptance test. The overview includes the register’s 234 gate prerequisite links and 30 research hypotheses about influences, trade-offs and alternatives. [Download the standalone graph](https://github.com/philosopher-scientist/escape-velocity/raw/refs/heads/main/relationship-graph.html)
 
 The [original visual roadmap](https://philosopher-scientist.github.io/escape-velocity/) introduces the urgency, the travel-time arithmetic and the case for funding early experiments. Each of the three HTML files works independently offline.
 
@@ -12,6 +12,7 @@ The [original visual roadmap](https://philosopher-scientist.github.io/escape-vel
 | --- | --- |
 | [Goal](GOAL.md) | The outcome and acceptance criteria for this first delivery |
 | [Roadmap](roadmap/README.md) | The backward dependency chain, scenario timelines and decision gates |
+| [Bottom-up provider audit](roadmap/audit/README.md) | Mission blockers, make-or-buy assumptions, shared interfaces and a review ledger for every gate |
 | [Unlock register](roadmap/unlocks/README.md) | Milestones, timing methodology and five detailed research volumes |
 | [Research](research/README.md) | Primary-source briefings on urgency, transport, settlement and targets |
 | [Funding portfolio](program/portfolio.md) | What to study first, what evidence to buy and when to reallocate |
@@ -25,6 +26,7 @@ Both views read the five Markdown registers under `roadmap/unlocks/`. The timeli
 
 ```sh
 python3 -B tools/timeline_data.py
+python3 -B tools/component_audit.py --write
 python3 -B tools/build_timeline.py
 python3 -B tools/build_timeline.py --check
 python3 -B tools/build_relationships.py

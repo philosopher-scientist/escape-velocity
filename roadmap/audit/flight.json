@@ -1,0 +1,998 @@
+{
+  "reviews": {
+    "F01": "Split common delivery definitions from end-to-end budget reproduction. A05 uses this interface to optimize uncertainty, while P01 and P03 price procurement or supplier cases.",
+    "F02": "Split traceable sensor response from the field exposure product. A03 owns the inference for rare tails, and F03 owns actual protection design qualification.",
+    "F03": "Separate protection material characterization from integrated operation after damage. Reuse H09 crew dosimetry and A03 route exposure, which measure different quantities.",
+    "F04": "Separate acquisition and navigation sensor fusion from terminal guidance and independent interlocks. A07 owns clock and estimation evidence, while F04 makes the integrated flight decision.",
+    "F05": "Separate nominal heat-rejection performance from isolation and replacement. Reuse the commissioning method with industrial heat rejection and habitat loops once the interfaces are shown compatible.",
+    "F06": "Separate interchangeable interfaces, launch-surviving acceptance, orbital assembly, and delivery logistics. I24 develops locally produced structure, while this gate must connect modules that have actually cleared launch and receiving checks.",
+    "F07": "Keep stable storage apart from transfers and inventory reconciliation. Shared fluid accounting can serve a depot customer or destination staging test, provided the fluid, duty cycle and measured loss bounds apply.",
+    "F08": "Separate installed power/thermal accounting from a payload-carrying duty-cycle mission. P08 handles long cruise electrical continuity, which has different load, dormancy and repair conditions.",
+    "F09": "Retain the precursor as an integrated flight gate. The distinct missing deliverable is a navigation-tagged transport data handoff that a successor team can use to tell location, range and timing from the raw science stream.",
+    "F10": "Separate production yield and properties from deployment and durability qualification, because manufacturable material may still fail when integrated with a payload.",
+    "F11": "Retain the vehicle flight gate. Separate the acceptance and independent safe-hold evidence that permits repeated civil trials from flight performance data collected after approval. Reuse F10 sail and F04 navigation test evidence.",
+    "F12": "Separate encounter science from proof that the received data can be used. Reuse A10 selection, A09 link validation and A11 preservation, and distinguish this precursor from P11 first stellar receipt.",
+    "F13": "Split the measured braking mechanism from a verified bound state. Each can succeed without the other, and the option applies only to compatible light sails and host-star conditions.",
+    "F14": "Retain one optional viability gate. Add a distinct calibrated interaction evidence handoff to architecture review, without duplicating the parent's installed-system comparison.",
+    "F15": "Split usable system accounting from availability and maintenance. A positive measured operating cycle can coexist with a duty factor that is unacceptable for flight.",
+    "F16": "Split installed model and comparison from integrated demonstration. Keep the whole branch optional and use civil system numbers, without estimating a flight date from terrestrial fusion evidence alone.",
+    "F17": "Retain one optional stage comparison. Add independent reference-cycle and restart evidence as an input so that the parent trade can reuse depot and stage verification without treating them as actual authorization.",
+    "F18": "Split survival after interruption, internal replacement and external service access. A11 owns ground succession and A06 computing recovery. External fixture, access and human exposure evidence is separate because onboard diagnostics and qualified spares cannot make an inaccessible task feasible.",
+    "F19": "Separate safe bound arrival from useful cargo commissioning. For mission options that require surface delivery, add separately qualified controlled descent, touchdown and landing-state release, before industry handles physical unloading.",
+    "F20": "Separate crewed operations, local refuge recovery and stocked logistics endurance. For missions that rely on returning crew from a surface to an orbital refuge, require a separate ascent, rendezvous and safe transfer demonstration. Reuse H-series health and refuge evidence within its tested scale.",
+    "F21": "Separate dispatch authorization, first useful stopped site operations, and evidence returned to Earth. A14 can qualify survey methods on analogs before dispatch. Actual destination ground truth follows stopped arrival or comes from a previous captured scout, and remains required before the population commitment.",
+    "F22": "Retain at parent level without a child. The HHU BASE team reported transport of 92 antiprotons. Independently reviewed installed-system energy and storage evidence could reopen the civil trade, but present particle-scale evidence creates no separately qualified mission interface. Continue baseline transport R&D on alternatives.",
+    "F23": "Retain at parent level without a child. Alcubierre's result is a theoretical metric with exotic matter and the Fuchs et al. result concerns constant sublight motion. A reproducible physical effect that changes the transport envelope would reopen the research gate. Current models give no separate procurement, vehicle or schedule interface to audit."
+  },
+  "blockers": [
+    {
+      "id": "F01.1",
+      "title": "Comparable delivered payload definition",
+      "parents": [
+        "F01",
+        "A05",
+        "P01"
+      ],
+      "applies": "All candidate routes. Use encounter, captured orbit or commissioned services as distinct delivery endpoints and carry the unfilled endpoint explicitly.",
+      "failure": "A flyby mass can be misread as an equal amount of useful cargo after capture.",
+      "handoff": "Mission systems engineering → concept teams and cost estimators, versioned inventory boundary, accepted condition and service requirements. Agree the interface before anyone buys data or prices a route.",
+      "test": "Two teams classify the same masses, spares and commissioned services consistently on blind flyby and capture scenarios. Disagreements have an explicit decision owner.",
+      "requires": [],
+      "sources": [
+        "https://www.nasa.gov/reference/2-0-fundamentals-of-systems-engineering/",
+        "https://arxiv.org/abs/1805.01306",
+        "https://link.springer.com/article/10.1007/s11214-022-00943-x"
+      ]
+    },
+    {
+      "id": "F01.2",
+      "title": "Reproducible phase and reserve ledger",
+      "parents": [
+        "F01",
+        "A05",
+        "P10"
+      ],
+      "applies": "For concept selection and comparisons. Keep an infeasible reserve case as an output.",
+      "failure": "An attractive cruise point can conceal mutually incompatible braking, cooling, dispatch and late-life reserves.",
+      "handoff": "Trajectory, power and mass leads → integrated assessment team, phase-specific mass/energy and reserve ledgers. This is separate from the definitions and feeds optimization rather than selecting a route.",
+      "test": "Reproduce published reference speeds and independently reconcile a specified scenario's launch, flight, braking and residual budgets. Pessimistic inputs produce an explicitly infeasible result when a ledger overdraws.",
+      "requires": [
+        "F01.1"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/1805.01306",
+        "https://link.springer.com/article/10.1007/s11214-022-00943-x",
+        "https://standards.nasa.gov/node/263"
+      ]
+    },
+    {
+      "id": "F02.1",
+      "title": "Cross-calibrated environment measurements",
+      "parents": [
+        "F02",
+        "A03",
+        "F09"
+      ],
+      "applies": "All rapid transits and onboard protection sizing. Carry instrument-specific selection effects when fusion is not warranted.",
+      "failure": "A spurious grain-size difference or unmeasured sensor limit biases protection and abort decisions.",
+      "handoff": "Instrument labs → precursor flight science, calibrated particle response, blind-test data and geometry. The measured response can be accepted before procurement of the full route survey.",
+      "test": "Independent instruments recover known populations over their overlap range, report saturation and non-detections, and preserve the trace from signals to detection limits.",
+      "requires": [],
+      "sources": [
+        "https://arxiv.org/abs/1510.06180",
+        "https://arxiv.org/abs/1608.05284"
+      ]
+    },
+    {
+      "id": "F02.2",
+      "title": "Local interstellar observation product",
+      "parents": [
+        "F02",
+        "A03",
+        "F09"
+      ],
+      "applies": "First outbound sensor campaign and route updates. Use measured local bounds with explicit gaps on untargeted segments.",
+      "failure": "A heliosphere-filtered sample is mistaken for the unfiltered route and rare exposure is understated.",
+      "handoff": "Precursor science → exposure model and flight protection owners, navigation-tagged counts, flux and censoring data. Share observations once, model tail uncertainty at A03.",
+      "test": "Publish a calibration-traceable flight data product distinguishing inside, transition and outside observations where reached. An independent analyst reproduces the local density/flux estimate and marks unsampled intervals.",
+      "requires": [
+        "F02.1"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/1510.06180",
+        "https://link.springer.com/article/10.1007/s11214-022-00943-x"
+      ]
+    },
+    {
+      "id": "F03.1",
+      "title": "Profile-matched protection material response",
+      "parents": [
+        "F03",
+        "F12",
+        "F20"
+      ],
+      "applies": "For shields, sensors and electronics exposed in cruise. Reduce speed or narrow allowable route when measured response misses the allocation.",
+      "failure": "Unaccounted aging, cumulative exposure or mixed stresses make protected payloads fail well before encounter.",
+      "handoff": "Materials qualification → vehicle design and reliability, measured damage curves and uncertainty with mass and thermal implications. Use A03 for exposure and H09 for dose, avoiding duplicate measurement campaigns.",
+      "test": "Blind qualification articles reproduce modeled remaining function and failure thresholds within the declared range after representative cumulative exposure. Publish uncovered operating conditions.",
+      "requires": [
+        "A03.1"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/1608.05284",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11446838/"
+      ]
+    },
+    {
+      "id": "F03.2",
+      "title": "Protected service after localized damage",
+      "parents": [
+        "F03",
+        "F18",
+        "F20"
+      ],
+      "applies": "For maintainable cargo and crew vehicles where shields have replaceable sections. Use isolated refuge or speed reduction where no repair access exists.",
+      "failure": "Damage to one section can remove essential services or defeat the crew’s safe maintenance route.",
+      "handoff": "Vehicle structures and protection teams → maintainers and safety reviewers, damaged-state load and service map and replacement task. Vehicle-level access and spares decide whether replaceable panels deliver a benefit.",
+      "test": "After a predeclared local failure, instrumented protected services continue and operators restore the protection state without consuming protected reserve or blocking safe access.",
+      "requires": [
+        "F03.1"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/1608.05284",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11446838/",
+        "https://www.nasa.gov/reference/2-0-fundamentals-of-systems-engineering/"
+      ]
+    },
+    {
+      "id": "F04.1",
+      "title": "Independent cruise navigation and degraded sensing",
+      "parents": [
+        "F04",
+        "F09",
+        "A07"
+      ],
+      "applies": "Outbound science craft and occupied transport. Choose instruments by trajectory and retain a reduced-service mode when uncertainty grows.",
+      "failure": "The craft proceeds with a biased location or time estimate while its Earth fix is stale.",
+      "handoff": "Sensor and navigation teams → flight operations, error bounds and degraded modes by mission phase. A07 supplies estimator and time evidence for relevant architectures.",
+      "test": "An independent reference confirms error bounds on withheld tracking and sensor-outage cases. The estimator flags loss of confidence before making a navigation decision.",
+      "requires": [
+        "F01.1"
+      ],
+      "sources": [
+        "https://www.jpl.nasa.gov/nmp/ds1/tech/autonav.html",
+        "https://arxiv.org/abs/2506.21666",
+        "https://www.nasa.gov/centers-and-facilities/goddard/nasa-team-first-to-demonstrate-x-ray-navigation-in-space/"
+      ]
+    },
+    {
+      "id": "F04.2",
+      "title": "Terminal navigation commit and hold",
+      "parents": [
+        "F04",
+        "F12",
+        "F19",
+        "A07"
+      ],
+      "applies": "Approach, encounter or capture. Select a safe hold, alternate pass or approved abort when a usable solution is absent.",
+      "failure": "Accurate cruise navigation can still miss a narrow observation or arrival corridor or commit to an unsafe insertion.",
+      "handoff": "Navigation lead → science scheduler and guidance authority, truth-checked state, valid age, uncertainty and hold rules. Test flight authority separately from calibration of the cruise estimator.",
+      "test": "Representative approaches with wrong or missing terminal observations either meet declared navigation tolerance or enter the tested safe branch before the last reversible decision.",
+      "requires": [
+        "F04.1"
+      ],
+      "sources": [
+        "https://www.jpl.nasa.gov/nmp/ds1/tech/autonav.html",
+        "https://www.nasa.gov/centers-and-facilities/nesc/space-rendezvous/",
+        "https://www.nasa.gov/news-release/nasas-juno-spacecraft-in-orbit-around-mighty-jupiter/"
+      ]
+    },
+    {
+      "id": "F05.1",
+      "title": "Installed heat rejection across the operating envelope",
+      "parents": [
+        "F05",
+        "F08",
+        "F16",
+        "H08",
+        "I23"
+      ],
+      "applies": "Power and propulsion loops, with habitat/industrial reuse only where working conditions match. Derate instead of claiming surplus heat removal.",
+      "failure": "Nominal radiator figures hide pump load, deployed mass and thermal transients, forcing lower duty or shutdown.",
+      "handoff": "Thermal engineering → bus, power and propulsion integrators, measured envelope including mass, parasitic power and temperature excursions. Carry a shared acceptance interface even if radiators are procured separately.",
+      "test": "Integrated calorimetry and electrical power measurements close the heat balance at the declared loads and operating temperatures. Allocations include deployed hardware and interfaces.",
+      "requires": [
+        "F01.1"
+      ],
+      "sources": [
+        "https://ntrs.nasa.gov/api/citations/20250007547/downloads/TFAWS_MARVL_v4.pdf",
+        "https://ntrs.nasa.gov/citations/20220017479"
+      ]
+    },
+    {
+      "id": "F05.2",
+      "title": "Isolate and replace a failed radiator section",
+      "parents": [
+        "F05",
+        "F18",
+        "H08",
+        "I23"
+      ],
+      "applies": "Maintainable power platforms. For an inaccessible or disposable unit, prove mission operation on predefined derated capacity or required backup.",
+      "failure": "Repair causes coolant loss or a cooling interruption longer than critical loads tolerate.",
+      "handoff": "Thermal and service robotics → maintenance crew, isolation envelope and portable replacement evidence. Tool and connector availability enters the same spare/reserve ledger.",
+      "test": "Isolate a prescribed failed segment under load, measure retained heat rejection and fluid losses, then replace or bypass it and separately verify recommissioning.",
+      "requires": [
+        "F05.1"
+      ],
+      "sources": [
+        "https://ntrs.nasa.gov/api/citations/20250007547/downloads/TFAWS_MARVL_v4.pdf",
+        "https://ntrs.nasa.gov/citations/20220017479"
+      ]
+    },
+    {
+      "id": "F06.1",
+      "title": "Interchangeable service and structural interfaces",
+      "parents": [
+        "F06",
+        "F19",
+        "I24",
+        "P03"
+      ],
+      "applies": "Multi-launch or replaceable vehicles. A monolithic launch may omit module interchange but still needs its receiving interfaces validated.",
+      "failure": "A substitute module connects physically yet has incompatible load, data, power or fluid behavior.",
+      "handoff": "Interface engineering → contracting, flight assembly and suppliers, controlled mechanical and service envelopes and acceptance fixtures. Separate this from who manufactures a module.",
+      "test": "Two independently prepared compatible modules pass blind integration, including connector integrity under declared service loads and a documented safe rejection of an incompatible module.",
+      "requires": [],
+      "sources": [
+        "https://ntrs.nasa.gov/citations/20250002322",
+        "https://ntrs.nasa.gov/citations/20250008988",
+        "https://www.nasa.gov/reference/2-0-fundamentals-of-systems-engineering/"
+      ]
+    },
+    {
+      "id": "F06.2",
+      "title": "Postlaunch module inspection and release",
+      "parents": [
+        "F06",
+        "F19"
+      ],
+      "applies": "Any separately delivered module. Quarantine or replace a unit that cannot be released for assembly.",
+      "failure": "Launch-induced damage or a latent transport fault propagates into the otherwise correctly assembled vehicle.",
+      "handoff": "Launch integrator → orbital quality and assembly lead, release criteria, hardware identity and load-exposure record. Supplier acceptance and postlaunch release stay individually auditable.",
+      "test": "A representative launch-qualified article passes receiving inspection and reference health tests, while a deliberately degraded analog is rejected before structural or service integration.",
+      "requires": [
+        "F06.1"
+      ],
+      "sources": [
+        "https://standards.nasa.gov/standard/nasa/nasa-std-7001",
+        "https://www.nasa.gov/reference/2-0-fundamentals-of-systems-engineering/"
+      ]
+    },
+    {
+      "id": "F06.3",
+      "title": "Orbital assembly and configuration acceptance",
+      "parents": [
+        "F06",
+        "F19",
+        "I24",
+        "A13"
+      ],
+      "applies": "Modular vehicles with planned assembly access. A crew-assisted procedure remains viable if intervention, risk and schedule allocations close.",
+      "failure": "Neither component function nor docking proves a complete load path or working services.",
+      "handoff": "Orbital assembly lead → vehicle operator, as-built configuration, functional checks and replaceable failed-module path. Use I24 manufacturing acceptance only for a locally made input.",
+      "test": "Operate and inspect an assembled analog built from separate deliveries. Rework one failed assembly step and pass declared structural, fluid, electrical and data acceptance after recovery.",
+      "requires": [
+        "F06.1",
+        "F06.2"
+      ],
+      "sources": [
+        "https://ntrs.nasa.gov/citations/20250002322",
+        "https://ntrs.nasa.gov/citations/20250008988"
+      ]
+    },
+    {
+      "id": "F06.4",
+      "title": "Launch staging and late-arrival continuity",
+      "parents": [
+        "F06",
+        "F20",
+        "P01",
+        "P03"
+      ],
+      "applies": "When modules, crew, stores or receiving assets fly separately. Stage stock or revise build order when a delivery misses its window.",
+      "failure": "A slipped critical shipment idles the assembly or strands exposed hardware and consumes crew stock, even when each module qualifies.",
+      "handoff": "Launch and freight planning → assembly operator and sponsor, availability, manifest, staging buffer and spare or substitute decisions. This feeds cost and supplier work without assuming a contract exists.",
+      "test": "Replay an independent manifest under a missed shipment and unavailable supplier. Demonstrate a qualified reorder, cleared substitute or explicit hold without breaching storage, hazard and reserve limits.",
+      "requires": [
+        "F06.1"
+      ],
+      "sources": [
+        "https://ntrs.nasa.gov/citations/20250008988",
+        "https://www.nasa.gov/reference/2-0-fundamentals-of-systems-engineering/"
+      ]
+    },
+    {
+      "id": "F07.1",
+      "title": "Space storage endurance with interruption accounting",
+      "parents": [
+        "F07",
+        "F17",
+        "F20"
+      ],
+      "applies": "Propellant or other cold logistics where hold losses matter. Use qualified alternate storage or shorten holds when total losses are excessive.",
+      "failure": "Unannounced boil-off, venting or unreadable storage measurements make available mass lower than planned at departure.",
+      "handoff": "Storage system owner → depot operator, endurance curve and reserve rule including power, metering and interruptions. Test storage life before treating transfer cadence as assured.",
+      "test": "Independent mass accounting confirms usable inventory after an agreed hold and interruption with operating losses, under declared safe conditions.",
+      "requires": [
+        "F01.1"
+      ],
+      "sources": [
+        "https://www.nasa.gov/isam/robotic-refueling-mission-3/",
+        "https://ntrs.nasa.gov/citations/20240010894"
+      ]
+    },
+    {
+      "id": "F07.2",
+      "title": "Repeated measured handoff to independent vehicles",
+      "parents": [
+        "F07",
+        "F20",
+        "F19"
+      ],
+      "applies": "Routes with depot staging or pre-positioned reserve. An all-onboard route must carry the corresponding mass instead.",
+      "failure": "Two apparently functioning vehicles cannot safely transfer and reliably reconcile useful stock, stranding cargo or crew.",
+      "handoff": "Depot operator → receiving vehicle, compatible connector, released usable quantity and metered withdrawal evidence. Supply, sale or internal provision use the same acceptance boundary.",
+      "test": "Receive and transfer stock across two independently metered events, including a late arrival or interrupted transfer and successful restart. Calibrate discrepancy and bound unrecovered inventory.",
+      "requires": [
+        "F06.1",
+        "F07.1"
+      ],
+      "sources": [
+        "https://www.nasa.gov/isam/robotic-refueling-mission-3/",
+        "https://ntrs.nasa.gov/citations/20240010894"
+      ]
+    },
+    {
+      "id": "F08.1",
+      "title": "Cargo-stage installed power and thermal accounting",
+      "parents": [
+        "F08",
+        "F16",
+        "P08"
+      ],
+      "applies": "Electric propulsion with locally useful energy sources. If power-to-installed-mass misses the mission allocation, compare a conventional alternative or change cargo class.",
+      "failure": "Subsystem efficiency hides installed cooling, shielding or electrical conversion burdens that erase payload advantage.",
+      "handoff": "Power and thermal teams → electric stage integration, installed mass, heat, delivered power and degradation at actual load. Maintains a purchase-neutral system boundary.",
+      "test": "Independent inputs and outputs close the measured balance through power steps and transient loads. Installed radiator and protected hardware appear in the mass statement.",
+      "requires": [
+        "F05.1"
+      ],
+      "sources": [
+        "https://science.nasa.gov/mission/dawn/technology/ion-propulsion/",
+        "https://www.nasa.gov/general/nasa-locks-in-sr1-freedom-mission-architecture/",
+        "https://ntrs.nasa.gov/citations/20220017479"
+      ]
+    },
+    {
+      "id": "F08.2",
+      "title": "Payload-carrying electric stage endurance",
+      "parents": [
+        "F08",
+        "F16"
+      ],
+      "applies": "Cargo cases needing long low-thrust service. Use a different architecture if a flight-like age or duty demand cannot be met.",
+      "failure": "A successful peak power or thrust check hides wear or restarts that prevent actual delivery.",
+      "handoff": "Stage supplier and flight operations → freight or destination operator, delivered payload plus thrust duty, spares and restart record. Keep full mission acceptance separate from subsystem accounting.",
+      "test": "Deliver a reference payload after measured repeated operating, dormant and restart intervals. Tracking and remaining reserves agree with the integrated forecast within declared margins.",
+      "requires": [
+        "F08.1"
+      ],
+      "sources": [
+        "https://science.nasa.gov/mission/dawn/technology/ion-propulsion/",
+        "https://www.nasa.gov/general/nasa-locks-in-sr1-freedom-mission-architecture/",
+        "https://www.nasa.gov/reference/2-0-fundamentals-of-systems-engineering/"
+      ]
+    },
+    {
+      "id": "F09.1",
+      "title": "Traceable encounter-tagged precursor records",
+      "parents": [
+        "F09",
+        "F12",
+        "A03",
+        "F18"
+      ],
+      "applies": "Precursor science taken across the heliosphere and other route transitions. Permit reduced-scope science where independent position or time validation is lost.",
+      "failure": "A useful instrument count cannot be attributed to sampled location or time after clock, range or ground-system changes, so downstream teams cannot use it to qualify a route.",
+      "handoff": "Trajectory and precursor operators → route analysts and science archive, synchronized times, reconstructed track, data gaps and telemetry provenance. This interface is separate from completing a flight or proving escape speed.",
+      "test": "Given delayed precursor telemetry and an independently reconstructed reference, outside analysts reproduce the association of the observation to trajectory and epoch, preserving censored intervals and the evidence boundary.",
+      "requires": [
+        "F02.1",
+        "F04.1",
+        "A11.2"
+      ],
+      "sources": [
+        "https://science.nasa.gov/mission/voyager/voyager-1/",
+        "https://link.springer.com/article/10.1007/s11214-022-00943-x",
+        "https://www.nasa.gov/reference/delay-disruption-tolerant-networking-overview/"
+      ]
+    },
+    {
+      "id": "F10.1",
+      "title": "Large-area sail lot acceptance",
+      "parents": [
+        "F10",
+        "F11",
+        "F13"
+      ],
+      "applies": "Light-sail routes only. Return to another material or payload class if lot yield cannot support flight cadence.",
+      "failure": "Coupon performance cannot be bought or produced repeatably across the needed membrane area.",
+      "handoff": "Materials producer → sail integration, accepted lot yield and spatial property map from handling through release. Compare specialist purchase with in-house production without substituting unit cost for yield.",
+      "test": "Independent lots meet the optical, structural and mass envelope after representative handling. Inspected defect incidence supports the selected production and rejection policy.",
+      "requires": [
+        "F01.1"
+      ],
+      "sources": [
+        "https://authors.library.caltech.edu/records/05n2a-0wd28",
+        "https://ntrs.nasa.gov/citations/20260004973"
+      ]
+    },
+    {
+      "id": "F10.2",
+      "title": "Integrated sail deployment and retained function",
+      "parents": [
+        "F10",
+        "F11",
+        "F13"
+      ],
+      "applies": "Sails whose structures and payload attachments must operate together in vacuum. Hold flight approval if deployment is incomplete or creates a misaligned load path.",
+      "failure": "A qualified membrane can fail when deployment hardware, stiffness or thermal history changes its usable performance.",
+      "handoff": "Sail integration → propulsion flight test, as-deployed optical and structural behavior with payload attachment. Flight control consumes the installed envelope.",
+      "test": "A representative full assembly deploys and stays within its performance envelope through agreed transport, vacuum and cycling conditions. Disagreement with element tests changes the flight allocation.",
+      "requires": [
+        "F10.1"
+      ],
+      "sources": [
+        "https://www.jaxa.jp/press/2010/07/20100709_ikaros_e.html",
+        "https://ntrs.nasa.gov/citations/20260004973",
+        "https://authors.library.caltech.edu/records/05n2a-0wd28"
+      ]
+    },
+    {
+      "id": "F11.1",
+      "title": "Independently witnessed civil test release and hold",
+      "parents": [
+        "F11",
+        "F12"
+      ],
+      "applies": "For approved civil sail performance tests where a separate operating authority controls continuation. Use benign solar-driven or conventional tests where they can supply the evidence.",
+      "failure": "A technically viable experiment cannot establish that it reliably pauses after invalid vehicle-health or operating inputs.",
+      "handoff": "Independent test safety authority → experiment operator, approved operating envelope, observation validity and pause/reset evidence. This releases trials without carrying hardware, targeting or emitter design.",
+      "test": "Conduct a benign, non-energized or otherwise approved dry run with simulated invalid telemetry and withheld clearance. Independent witnesses observe the required hold and only the specified approved release lets the trial proceed.",
+      "requires": [
+        "F04.1",
+        "F10.2"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/1805.01306",
+        "https://www.jaxa.jp/press/2010/07/20100709_ikaros_e.html",
+        "https://authors.library.caltech.edu/records/05n2a-0wd28"
+      ]
+    },
+    {
+      "id": "F12.1",
+      "title": "Fast-encounter observation package",
+      "parents": [
+        "F12",
+        "A10",
+        "P11"
+      ],
+      "applies": "High-speed flyby with finite viewing, power and memory. Reduce science scope, change approach or choose a slower precursor if minimum coverage fails.",
+      "failure": "The probe survives and transmits engineering telemetry but misses irreplaceable observations.",
+      "handoff": "Trajectory and mission science → instrument and onboard autonomy teams, timed required data products, priorities and variation envelope. Reuse A10 selection evaluation and keep encounter-specific acceptance here.",
+      "test": "A timing-realistic encounter rehearsal or precursor returns calibrated observations for the declared minimum, with observation timestamps and choices retained even under changed geometry.",
+      "requires": [
+        "F04.2",
+        "A10.1"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/1805.01306",
+        "https://ntrs.nasa.gov/citations/20220001538",
+        "https://arxiv.org/abs/1801.07778"
+      ]
+    },
+    {
+      "id": "F12.2",
+      "title": "Usable receiver reconstruction after flyby",
+      "parents": [
+        "F12",
+        "A09",
+        "P11"
+      ],
+      "applies": "For precursor flyby evidence. Stellar data receipt has a separate actual-flight milestone at P11.",
+      "failure": "A nominally received sequence of packets cannot substantiate the required observation.",
+      "handoff": "Flight science operations and communications → an independent analysis receiver, complete data product plus losses, calibration, context and reconstruction record. Reuse A09 terminal and A11 format work.",
+      "test": "After a fast encounter analog and representative weak-link or disruption condition, a successor analyst independently reconstructs and interprets the declared minimum scientific product. Report measured range and extrapolation.",
+      "requires": [
+        "F12.1",
+        "A09.2",
+        "A11.1"
+      ],
+      "sources": [
+        "https://www.jpl.nasa.gov/news/nasas-deep-space-communications-demo-exceeds-project-expectations/",
+        "https://arxiv.org/abs/1801.07778",
+        "https://pds.nasa.gov/datastandards/about/"
+      ]
+    },
+    {
+      "id": "F13.1",
+      "title": "Measured stellar-photon braking mechanism",
+      "parents": [
+        "F13"
+      ],
+      "applies": "Optional for suitable low areal-mass sails and compatible approach trajectories. Use an onboard brake or flyby when measured bounds do not support capture.",
+      "failure": "Approach planning relies on braking authority beyond measured material or trajectory behavior.",
+      "handoff": "Sail and flight science → trajectory design, reproducible force and guidance data across a safe civil test envelope. Commit capture only after a separate bound-state test.",
+      "test": "Independently measured momentum change and attitude behavior agree with the declared predictive error in a representative uncrewed test. State which target conditions are still untested.",
+      "requires": [
+        "F04.1",
+        "F10.2",
+        "F11.1"
+      ],
+      "sources": [
+        "https://www.jaxa.jp/press/2010/07/20100709_ikaros_e.html",
+        "https://arxiv.org/abs/1701.08803"
+      ]
+    },
+    {
+      "id": "F13.2",
+      "title": "Confirmed bound orbit after photon-assisted braking",
+      "parents": [
+        "F13",
+        "F19"
+      ],
+      "applies": "Optional for low-mass capture. An agreed auxiliary brake stays in the ledger, and a partial slowing test counts as component evidence.",
+      "failure": "The design removes some speed yet remains on an unbound trajectory, losing continuous target access.",
+      "handoff": "Trajectory and independent tracking → science operations, measured achieved capture and retained operations budget. This is separate from force measurement because geometry and navigation can still defeat it.",
+      "test": "Independent postpass tracking verifies a stable bound state for the test objective and available power and communications support continued useful operation.",
+      "requires": [
+        "F04.2",
+        "F13.1"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/1701.08803",
+        "https://www.nasa.gov/news-release/nasas-juno-spacecraft-in-orbit-around-mighty-jupiter/"
+      ]
+    },
+    {
+      "id": "F14.1",
+      "title": "Calibrated environmental-braking interaction record",
+      "parents": [
+        "F14",
+        "F19"
+      ],
+      "applies": "Optional only on routes where a measured environmental effect might contribute to braking. Reject extrapolation outside the tested conditions.",
+      "failure": "System studies assume a controllable momentum transfer when the instrument response or ambient plasma was not independently measured.",
+      "handoff": "Civil plasma researchers and independent instrumentation team → transport option assessment, calibrated interaction data and uncertainty without device specifications. F14 owns installed mass/route comparison.",
+      "test": "A second team reconstructs a measured impulse estimate and uncertainty on benign experiments, confirms calibration under blind conditions and enumerates the regimes where the observers could not resolve a result.",
+      "requires": [
+        "F02.1"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/1707.02801",
+        "https://arxiv.org/abs/1510.06180"
+      ]
+    },
+    {
+      "id": "F15.1",
+      "title": "Full-boundary usable fusion energy measurement",
+      "parents": [
+        "F15",
+        "F16"
+      ],
+      "applies": "Optional civilian architecture screening. Continue the conventional evidence path while usable net output is unproven.",
+      "failure": "Target gain may be entered as available electrical or propulsive power despite a negative complete-system balance.",
+      "handoff": "Civil facility owner → independent energy assessor and mission trade team, time-resolved, complete accounting of useful output and supporting inputs. Use reviewed process data without conveying enabling hardware controls.",
+      "test": "Independent instruments verify positive useful system output in a declared operating cycle and disclose the inputs, energy boundary and uncertainty. Retain any nonpositive result as such.",
+      "requires": [],
+      "sources": [
+        "https://annual.llnl.gov/fy-2025/national-ignition-facility-2025",
+        "https://lift.llnl.gov/"
+      ]
+    },
+    {
+      "id": "F15.2",
+      "title": "Repeated civil fusion duty and service record",
+      "parents": [
+        "F15",
+        "F16"
+      ],
+      "applies": "Where a steady or recurrent civil power source is proposed. Reject transport credit when service availability or reserve demands fail.",
+      "failure": "A positive cycle is too infrequent, short-lived or maintenance-intensive to sustain transport.",
+      "handoff": "Civil facility operations → reliability and mission architecture, verified downtime, duty factor and maintenance burden. Field operations decide whether economics justify procurement separate from the underlying physics result.",
+      "test": "During a declared independent campaign, measured usable output persists across operating and recovery cycles and maintenance usage is enough to update credible lifetime intervals.",
+      "requires": [
+        "F15.1"
+      ],
+      "sources": [
+        "https://annual.llnl.gov/fy-2025/national-ignition-facility-2025",
+        "https://lift.llnl.gov/"
+      ]
+    },
+    {
+      "id": "F16.1",
+      "title": "Installed civil fusion transport comparison",
+      "parents": [
+        "F16",
+        "F19",
+        "P10"
+      ],
+      "applies": "Optional cargo route screen following civil energy evidence. Keep conventional architecture and safety comparisons viable in parallel.",
+      "failure": "A component-energy result is converted into an unsupported delivered-payload advantage.",
+      "handoff": "Power and civil propulsion systems → independent concept assessment, installed power, thrust, thermal, lifespan and braking ledger. Compare at common payload and operation scope before any hardware commitment.",
+      "test": "A second assessor recovers the same uncertainty bounds and finds an actionable cargo advantage only when measured installed system allowances close.",
+      "requires": [
+        "F01.2",
+        "F05.1",
+        "F08.1",
+        "F15.2"
+      ],
+      "sources": [
+        "https://www.bis-space.com/technical-projects/",
+        "https://annual.llnl.gov/fy-2025/national-ignition-facility-2025",
+        "https://ntrs.nasa.gov/citations/20220017479"
+      ]
+    },
+    {
+      "id": "F16.2",
+      "title": "Independent evidence of civil fusion flight advantage",
+      "parents": [
+        "F16",
+        "P10"
+      ],
+      "applies": "Optional and separately authorized uncrewed use. Another propulsion architecture remains eligible for the baseline.",
+      "failure": "A promising installed design cannot demonstrate integrated performance under real transportation conditions.",
+      "handoff": "Authorized flight demonstration team → transport architecture reviewer, independently observed thrust duty, heat, power and delivered outcome. Preserve test boundary and measured scale limits.",
+      "test": "A civil uncrewed integration test measures the declared transport outcome and the comparison against a reference mission remains favorable with measured protection, availability and stopping costs.",
+      "requires": [
+        "F16.1",
+        "F08.2"
+      ],
+      "sources": [
+        "https://www.bis-space.com/technical-projects/",
+        "https://annual.llnl.gov/fy-2025/national-ignition-facility-2025",
+        "https://www.nasa.gov/reference/2-0-fundamentals-of-systems-engineering/"
+      ]
+    },
+    {
+      "id": "F17.1",
+      "title": "Independently qualify reuse and restart assumptions",
+      "parents": [
+        "F17",
+        "F19",
+        "P10"
+      ],
+      "applies": "For an optional, regulated high-thrust civil stage after lengthy storage or repeated operations. Restrict credit to a single demonstrated event when repeated or delayed use is unqualified.",
+      "failure": "A favorable theoretical departure or braking comparison assumes restarts and turnaround that the accepted evidence cannot support.",
+      "handoff": "Authorized test owner and vehicle logistics → independent architecture and safety reviewers, report on measured starts, time since service and usable inventory, without engine or reactor implementation data. F17 owns the overall trade.",
+      "test": "From an approved independent test and its inventory record, reviewers reproduce duty-cycle, functional restart and availability bounds. Apply those bounds unchanged in matched comparisons and flag excluded operating points.",
+      "requires": [
+        "F01.2",
+        "F07.1"
+      ],
+      "sources": [
+        "https://ntrs.nasa.gov/citations/20170012321",
+        "https://www.nasa.gov/reference/2-0-fundamentals-of-systems-engineering/"
+      ]
+    },
+    {
+      "id": "F18.1",
+      "title": "Essential services through lost contact and low power",
+      "parents": [
+        "F18",
+        "F09",
+        "F19",
+        "P08",
+        "A08"
+      ],
+      "applies": "Long cruises, including trips with predictable low-contact intervals. Enter a protected standby mode when normal availability cannot be sustained.",
+      "failure": "A realistic power or link interruption permanently loses data or maintenance functions before Earth can answer.",
+      "handoff": "Vehicle operations and power team → autonomous control, minimum loads, energy and recovery envelope. Reuse A08 decision evidence and A11 receiver/authority succession without substituting a lab model for flight service.",
+      "test": "Reference article or relevant flight analog survives prescribed contact and power scarcity, keeps the minimum service and recovers telemetry within reserves.",
+      "requires": [
+        "F05.1",
+        "A08.2"
+      ],
+      "sources": [
+        "https://science.nasa.gov/mission/voyager/voyager-1/",
+        "https://www.nasa.gov/reference/delay-disruption-tolerant-networking-overview/",
+        "https://www.nasa.gov/reference/2-0-fundamentals-of-systems-engineering/"
+      ]
+    },
+    {
+      "id": "F18.2",
+      "title": "Repair scarce and aged flight spares",
+      "parents": [
+        "F18",
+        "F20",
+        "I17",
+        "I25"
+      ],
+      "applies": "Maintainable long-service vehicles. If a unit cannot be reached or replaced, size redundant service life and inventory by the demonstrated failure modes.",
+      "failure": "Redundant stock shares the same aging exposure, or the crew cannot physically restore the failed function.",
+      "handoff": "Maintenance and stores → reliability and crew lead, aged-spare acceptance, access/tool constraints and consumption record. Applicable suppliers qualify stock via P03 instead of assuming an Earth resupply.",
+      "test": "A team diagnoses and restores a deliberately failed critical function using only the planned aged spares, accessible tools and local instructions. Independent observers reconcile lost inventory and service availability.",
+      "requires": [
+        "F18.1",
+        "A06.2"
+      ],
+      "sources": [
+        "https://science.nasa.gov/mission/voyager/voyager-1/",
+        "https://ntrs.nasa.gov/citations/20250008988",
+        "https://www.nasa.gov/reference/2-0-fundamentals-of-systems-engineering/"
+      ]
+    },
+    {
+      "id": "F18.3",
+      "title": "External maintenance access and worksite recovery",
+      "parents": [
+        "F18",
+        "F06",
+        "F20",
+        "A13"
+      ],
+      "applies": "Conditional on credits for replacing externally mounted hardware. Qualify a robotic access path or protected approved human egress where staffing, exposure and refuge permit. Otherwise allocate isolation, bypass or verified no-service lifetime.",
+      "failure": "An external part fails and qualified stores cannot reach, grapple, disconnect or safely replace it, causing loss beyond planned redundancy.",
+      "handoff": "Vehicle servicing and crew safety teams → robotics operators or maintenance crew, demonstrated access, approved worksite limits, interchangeable service/tool interface and recovery route. Keep it distinct from having spares in inventory.",
+      "test": "Using a mechanically representative mockup or approved space analog and the carried tools, safely reach, replace and validate an externally mounted representative module. Under a failed tool or blocked worksite case demonstrate safe return, an alternate path or validated continued service.",
+      "requires": [
+        "F06.1",
+        "F18.2"
+      ],
+      "sources": [
+        "https://www.nasa.gov/blogs/spacestation/2019/05/02/robotics-work-successful-station-returned-to-full-power/",
+        "https://www.nasa.gov/international-space-station/mobile-servicing-system/",
+        "https://ntrs.nasa.gov/citations/20250008988"
+      ]
+    },
+    {
+      "id": "F19.1",
+      "title": "Safe uncrewed capture and fallback execution",
+      "parents": [
+        "F19",
+        "F21",
+        "P10"
+      ],
+      "applies": "Cargo that must enter a bound orbit before unloading. Credit a destination braking service only after its own readiness exists and rehearse safe no-capture mode.",
+      "failure": "The payload passes the target or enters an unsafe state after degraded navigation or propulsion.",
+      "handoff": "Guidance, braking and mission safety → destination operations, independently verified insertion state and credible alternative branch. Requires a selected brake qualification, with no particular technology prescribed.",
+      "test": "In a representative uncrewed sequence, independent trajectory determination verifies bound-state tolerance and proves a predeclared degradation successfully follows the safe branch.",
+      "requires": [
+        "F04.2",
+        "F18.1"
+      ],
+      "sources": [
+        "https://www.nasa.gov/news-release/nasas-juno-spacecraft-in-orbit-around-mighty-jupiter/",
+        "https://www.nasa.gov/centers-and-facilities/nesc/space-rendezvous/",
+        "https://www.nasa.gov/reference/2-0-fundamentals-of-systems-engineering/"
+      ]
+    },
+    {
+      "id": "F19.2",
+      "title": "Cargo release and autonomous commissioning",
+      "parents": [
+        "F19",
+        "F21",
+        "A13",
+        "I24"
+      ],
+      "applies": "Uncrewed cargo delivery and service startup in orbit or at an authorized surface site. Integrated orbital cargo can start on its own bus. Apply F06.3 only when the case credits orbital assembly and I24.2 only when it credits physical offload. Retain an orbital cache if surface delivery is unsafe.",
+      "failure": "Correct arrival leaves essential equipment unpowered, inaccessible or damaged and therefore useless at the site.",
+      "handoff": "Transport operator → destination commissioning lead, protected and reconciled inventory, receiving interfaces, release evidence and startup sequence. An integrated payload can transfer operating responsibility without moving hardware. Orbital assembly and safe physical offload have their own acceptance releases where used.",
+      "test": "After independent capture confirmation, witness release of the representative payload in its declared operating configuration, reconcile working inventory, verify startup and sustain named functions through a contact outage. When applicable, verify records of assembly or offload separately.",
+      "requires": [
+        "F19.1"
+      ],
+      "sources": [
+        "https://www.nasa.gov/centers-and-facilities/nesc/space-rendezvous/",
+        "https://ntrs.nasa.gov/citations/20250008988",
+        "https://www.nasa.gov/reference/2-0-fundamentals-of-systems-engineering/"
+      ]
+    },
+    {
+      "id": "F19.3",
+      "title": "Controlled orbital-to-surface delivery and release",
+      "parents": [
+        "F19",
+        "F21",
+        "A14"
+      ],
+      "applies": "Only when the architecture requires landing. Remain in a useful orbital state or take a prequalified alternate route if hazard clearance, navigation or delivered condition fails.",
+      "failure": "A successful planetary-system capture cannot deliver usable equipment to the surface, or descent damages cargo before the receiving team can accept it.",
+      "handoff": "Lander integrator and descent operations → surface authority and receiving crew, supported terrain and operating envelope, independently verified landing health, cargo condition and safe transfer release. Industry owns extraction and unloading after physical custody is accepted.",
+      "test": "Representative inert cargo moves from a bound orbital state through approved controlled descent to a verified safe landing state. Independent checks reconcile landing location, system health and intact accessible inventory, and an injected navigation or hazard fault executes the predeclared hold or alternate.",
+      "requires": [
+        "F04.2",
+        "F19.1",
+        "A14.1"
+      ],
+      "sources": [
+        "https://www.nasa.gov/stmd-flight-opportunities/transitions-of-flight-tested-technologies/hazard-detection-lidar-system-goes-to-the-moon/",
+        "https://science.nasa.gov/mission/osiris-rex/in-depth/",
+        "https://www.nasa.gov/reference/2-0-fundamentals-of-systems-engineering/"
+      ]
+    },
+    {
+      "id": "F20.1",
+      "title": "Crew flight work and health across a normal mission cycle",
+      "parents": [
+        "F20",
+        "H23"
+      ],
+      "applies": "Crewed in-system precursor. Credit earlier H-series health and life-support results only inside their proven environment and staffing scope.",
+      "failure": "A functioning habitat test hides crew workload, privacy, maintenance, care or spare use on a moving flight platform.",
+      "handoff": "Crew and clinical/life-support providers → independent mission medical and engineering reviewers, duties, observed health and audited care/restock needs. Integrate clinical and mechanical evidence without claiming interstellar endurance.",
+      "test": "A safe flight analog runs the proposed shifts and maintenance with measured care, rest, radiation and resource budgets. Independent review accounts for missed capacity and traceable corrective actions.",
+      "requires": [
+        "F18.2",
+        "H11",
+        "H12"
+      ],
+      "sources": [
+        "https://www.nasa.gov/reference/environmental-control-and-life-support-systems-eclss/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11446838/",
+        "https://www.nasa.gov/reference/2-0-fundamentals-of-systems-engineering/"
+      ]
+    },
+    {
+      "id": "F20.2",
+      "title": "Reachable refuge and mission recovery with crew onboard",
+      "parents": [
+        "F20",
+        "P09"
+      ],
+      "applies": "In-system crew qualification with approved rescue or return. Alternate refuge for a stellar ship needs independent evidence without immediate Earth rescue.",
+      "failure": "A stable crew module cannot be evacuated or recovered under a time-critical casualty and degraded lifesupport.",
+      "handoff": "Crew safety and rescue authority → mission operator, fault/evacuation timeline, local refuge capacity and conditions for abort. Reuse H21 refuge tests and extend to the installed flight vehicle.",
+      "test": "Through a safe simulated crew casualty and a separate equipment fault, a crew reaches refuge, retains necessary care and protects escape resources within the declared response limits.",
+      "requires": [
+        "F20.1",
+        "H21"
+      ],
+      "sources": [
+        "https://www.nasa.gov/reference/environmental-control-and-life-support-systems-eclss/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11446838/",
+        "https://www.nasa.gov/reference/2-0-fundamentals-of-systems-engineering/"
+      ]
+    },
+    {
+      "id": "F20.3",
+      "title": "Crew transit inventory and delayed replenishment rehearsal",
+      "parents": [
+        "F20",
+        "F07",
+        "H11",
+        "P03"
+      ],
+      "applies": "Crew precursor and any multiyear voyage stores plan. Apply F06.4 only when stores or equipment arrive on multiple launches, and F07.2 only when the plan credits depot-to-vehicle fluid transfer. A fully onboard stores case carries its own mass and reserve burden.",
+      "failure": "A real delay or local replacement campaign consumes inaccessible inventory or reaches expiration before the next staging or rendezvous.",
+      "handoff": "Crew stores and logistics provider → health/maintenance and route planners, audited location, life, criticality and alternative supply of spares and consumables. Use vendor records and installed reservations under the same ledger.",
+      "test": "Run the trial through a prescribed resupply or stock outage, independently reconcile inventory and demonstrate access, safe use of qualified substitutes and minimum reserves.",
+      "requires": [
+        "F20.1"
+      ],
+      "sources": [
+        "https://www.nasa.gov/reference/environmental-control-and-life-support-systems-eclss/",
+        "https://www.nasa.gov/isam/robotic-refueling-mission-3/",
+        "https://www.nasa.gov/reference/2-0-fundamentals-of-systems-engineering/"
+      ]
+    },
+    {
+      "id": "F20.4",
+      "title": "Surface-to-orbit return and refuge transfer",
+      "parents": [
+        "F20",
+        "F21"
+      ],
+      "applies": "Only when crew or recovery planning credits an orbital refuge, ascent capability or staged return. Use qualified surface refuges or avoid surface deployment when return access is unresolved.",
+      "failure": "A surface casualty calls for an orbital refuge that the crew cannot reach after vehicle dormancy, loss of the planned docking opportunity or a delayed response.",
+      "handoff": "Surface return and rendezvous operators → crew safety authority and orbital refuge operator, measured ascent-to-capture and time-to-care envelope, accessible transfer and tested fallback. This is separate from outbound descent and nominal habitat acceptance.",
+      "test": "An approved uncrewed or suitable crew analog confirms bounded ascent, independently tracked rendezvous, safe transfer and protected reserve at a representative end-of-dormancy condition. A separate approved fault trial demonstrates a valid surface hold or alternate refuge when the orbital transfer is unavailable.",
+      "requires": [
+        "F04.2",
+        "F19.3",
+        "F20.2"
+      ],
+      "sources": [
+        "https://www.nasa.gov/history/apollos-lunar-module-bridged-technological-leap-to-the-moon/",
+        "https://www.nasa.gov/centers-and-facilities/nesc/space-rendezvous/",
+        "https://www.nasa.gov/reference/2-0-fundamentals-of-systems-engineering/"
+      ]
+    },
+    {
+      "id": "F21.1",
+      "title": "Remote dispatch readiness for stopped reconnaissance",
+      "parents": [
+        "F21",
+        "A14",
+        "A15"
+      ],
+      "applies": "Before dispatch for a cargo ship that will itself gather on-site evidence. If an earlier scout exists, integrate its verified data. Keep orbital stand-off when destination constraints are unresolved.",
+      "failure": "A mission requires verified local data it cannot collect until it arrives, creating an unachievable or unsafe departure gate.",
+      "handoff": "Remote science, protection and trajectory reviewers → mission dispatch authority, remote site/route basis, bound-arrival plan, surveying acceptance and orbital fallback. Analog ground survey qualifies the method, not the distant site's material yield.",
+      "test": "Independent flight-readiness review can choose an approved route or stand-off, verifies pre-existing data and documents the specific local tests deferred until arrival. No site production is credited preflight without suitable prior ground truth.",
+      "requires": [
+        "F19.1",
+        "A14.1",
+        "A15.2",
+        "P10",
+        "P11"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/1701.08803",
+        "https://science.nasa.gov/mission/osiris-rex/in-depth/",
+        "https://sma.nasa.gov/sma-disciplines/planetary-protection/",
+        "https://www.nasa.gov/reference/2-0-fundamentals-of-systems-engineering/"
+      ]
+    },
+    {
+      "id": "F21.2",
+      "title": "First useful operations after stopped extrasolar arrival",
+      "parents": [
+        "F21",
+        "A14",
+        "I24"
+      ],
+      "applies": "Initial cargo at an approved orbital site or eligible surface location. Stay in orbit if landing or local access remains unqualified.",
+      "failure": "An actual stopped ship remains unable to sustain useful power, equipment or monitoring at its destination.",
+      "handoff": "Autonomous cargo vehicle → destination industrial and survey operators, verified bound/captured state, inventory and installed services. A14 receives ground-truth observations after appropriate access, before crews commit.",
+      "test": "Distinct onboard observations verify bound arrival or authorized landing and the declared powered operations, health and usable inventory through the initial evaluation period. Earth confirmation is tested at F21.3. Ground resource claims have separate evidence.",
+      "requires": [
+        "F19.2",
+        "F21.1"
+      ],
+      "sources": [
+        "https://www.nasa.gov/news-release/nasas-juno-spacecraft-in-orbit-around-mighty-jupiter/",
+        "https://science.nasa.gov/mission/osiris-rex/in-depth/",
+        "https://link.springer.com/article/10.1007/s11214-022-00943-x"
+      ]
+    },
+    {
+      "id": "F21.3",
+      "title": "Independently recover arrival and site-status evidence",
+      "parents": [
+        "F21",
+        "P11",
+        "A09",
+        "A11"
+      ],
+      "applies": "When Earth operators are expected to authorize later cargo or crew. An onboard operation without Earth receipt remains locally observed and unconfirmed from Earth.",
+      "failure": "The program mistakes deployed capability estimates for independently confirmed evidence and commits crews without reliable site records.",
+      "handoff": "Destination operations and receiving sites → independent review and crew authorization, time-stamped received inventory, trajectory, readiness and integrity evidence. Measure arrival and receipt separately.",
+      "test": "A separate receiving organization reconstructs and audits minimum arrival and site evidence from the actual mission, reporting observed time and omissions independently from predicted arrival.",
+      "requires": [
+        "F21.2",
+        "A11.1"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/1801.07778",
+        "https://www.jpl.nasa.gov/news/nasas-deep-space-communications-demo-exceeds-project-expectations/",
+        "https://pds.nasa.gov/datastandards/about/"
+      ]
+    }
+  ],
+  "source_titles": {
+    "https://ntrs.nasa.gov/citations/20220001538": "NASA AEGIS autonomous science operations results",
+    "https://ntrs.nasa.gov/citations/20250008988": "NASA 2025 in-space servicing, assembly and manufacturing assessment",
+    "https://pds.nasa.gov/datastandards/about/": "NASA Planetary Data System standards",
+    "https://science.nasa.gov/mission/osiris-rex/in-depth/": "NASA OSIRIS-REx mission and Bennu access evidence",
+    "https://standards.nasa.gov/standard/nasa/nasa-std-7001": "NASA payload vibroacoustic test criteria",
+    "https://www.nasa.gov/international-space-station/mobile-servicing-system/": "NASA space station mobile servicing system",
+    "https://www.nasa.gov/blogs/spacestation/2019/05/02/robotics-work-successful-station-returned-to-full-power/": "NASA ISS robotic module replacement and restored power",
+    "https://www.nasa.gov/centers-and-facilities/nesc/space-rendezvous/": "NASA Engineering and Safety Center space rendezvous",
+    "https://www.nasa.gov/history/apollos-lunar-module-bridged-technological-leap-to-the-moon/": "NASA Apollo lunar ascent and rendezvous history",
+    "https://www.nasa.gov/reference/2-0-fundamentals-of-systems-engineering/": "NASA Systems Engineering Handbook, fundamental processes",
+    "https://www.nasa.gov/reference/delay-disruption-tolerant-networking-overview/": "NASA delay and disruption tolerant networking"
+  }
+}

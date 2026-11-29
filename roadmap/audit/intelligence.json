@@ -1,0 +1,716 @@
+{
+  "reviews": {
+    "A01": "Split the catalog and selection-function evidence from joint hazard inference. A16 reuses the astronomical correlations alongside institutional or supply dependence.",
+    "A02": "Separate activity and instrument discrimination, orbit/irradiation confirmation, and atmosphere retrieval. A close-orbit result cannot warrant an atmosphere or suitability claim.",
+    "A03": "Retain one inference gate over calibrated F02 measurements. Keep cumulative loading and rare loss distinct in its output and report unconstrained tails explicitly.",
+    "A04": "Split empirical calibration of wear and failure mechanisms from independent prediction of correlated performance. A05 and A16 consume the uncertainty and correlation products.",
+    "A05": "Separate independently reproducible robust feasibility from the investment value of information. Both use F01 delivery definitions, with no duplicate mission definition.",
+    "A06": "Split installed computing under cumulative faults from recovery of valid state on a different spare. A12 deals with qualification and rollback across hardware generations over a wider boundary.",
+    "A07": "Separate metrological time continuity from a trustworthy phase-specific estimate. F04 consumes these estimates for navigation decisions rather than duplicating clock comparison.",
+    "A08": "Split an independent safety supervisor from recovery in compound faults with reserve depletion. Reuse the latter in F18, F19 and A13 with phase-specific evidence.",
+    "A09": "Split measured terminal and channel behavior from independent low-photon science reconstruction. A11 handles successor operations and P11 handles actual stellar receipt.",
+    "A10": "Separate guaranteed primary coverage from discovery-selection bias and completeness. F12 is the flight validation that commits both evidence products to an encounter.",
+    "A11": "Split semantic readability of old data from operational receiving authority, network disruption and instruction succession. P07 retains broader practical knowledge and governance.",
+    "A12": "Split rebuilding and verifying a release on replacement hardware from local recovery after a failed migration. Reuse A06 checkpoint integrity and A11 archive semantics.",
+    "A13": "Split agreement about changing worksite state from a dissimilar team's physical recovery from failures under resource constraints. F06 manages orbital assembly acceptance, and I24 manages locally manufactured asset acceptance.",
+    "A14": "Separate safe site/map qualification from local resource/refuge truth. Analog evidence can qualify the method before F21 dispatch, and actual destination ground truth can only precede that dispatch if a previous captured scout collected it. F21 postarrival or a prior scout supplies the actual target data before crew commitment.",
+    "A15": "Split the interpretation of ambiguous evidence from contamination custody and fallback decisions. H22 and P05 use this evidence when deciding whether to constrain human or industrial activity.",
+    "A16": "Split documented exposure and supply dependence from a paired fault exercise. A01 provides joint stellar exposure and A04 supplies correlated failure tools without duplicating those models."
+  },
+  "blockers": [
+    {
+      "id": "A01.1",
+      "title": "Calibrated stellar neighborhood selection function",
+      "parents": [
+        "A01",
+        "A16"
+      ],
+      "applies": "For nearby proper motions, uncertain progenitors and moving site samples. Carry an explicit structurally missing population where survey completeness is not bounded.",
+      "failure": "An apparent absence of hazardous systems is an artifact of catalog filters or poor astrometry.",
+      "handoff": "Astrometry analysts → hazard modelers, reference epoch, covariances, coverage, source classes and detection completeness. Keep catalog uncertainty separate from model uncertainty.",
+      "test": "Independent analysts reproduce inclusion weights and uncertainty propagation from a frozen catalog snapshot and document classes the inventory cannot constrain.",
+      "requires": [],
+      "sources": [
+        "https://science.nasa.gov/mission/gaia/",
+        "https://arxiv.org/abs/2208.09335"
+      ]
+    },
+    {
+      "id": "A01.2",
+      "title": "Joint stellar exposure across moving candidate sites",
+      "parents": [
+        "A01",
+        "A05",
+        "A16"
+      ],
+      "applies": "Compare site pairs across relevant time horizons and source classes. Preserve multiple risk bands or defer a choice when plausible models reverse rankings.",
+      "failure": "Two sites credited as independent share a high-exposure interval, or a speculative hazard range drives a false relocation decision.",
+      "handoff": "Astrometry and space environment researchers → destination and risk reviewers, exposure distributions by event type, location and epoch. Distinguish model assumptions from observed sources.",
+      "test": "On blind or synthetic reference cases independent teams reproduce high-correlation sites, identify reversible rankings and demonstrate how missing source classes and propagation models affect them.",
+      "requires": [
+        "A01.1"
+      ],
+      "sources": [
+        "https://science.nasa.gov/mission/gaia/",
+        "https://arxiv.org/abs/2210.11622",
+        "https://standards.nasa.gov/node/263"
+      ]
+    },
+    {
+      "id": "A02.1",
+      "title": "Separate weak signal from instrument and stellar variability",
+      "parents": [
+        "A02",
+        "A15"
+      ],
+      "applies": "Nearby targets with activity or low-amplitude detections. Retain an ambiguous or absent detection where instruments and data cannot discriminate explanations.",
+      "failure": "Periodic signals from stellar activity or observing artifacts are accepted as planets or stable environmental inputs.",
+      "handoff": "Instrument teams → planet analysis and survey leads, calibrated multi-epoch exposures with independent activity and noise controls. Calibration is accepted before candidate validation.",
+      "test": "A blinded injection/recovery campaign states sensitivity and false detections. Independent instrument reductions agree on detectable signals within the declared variability envelope.",
+      "requires": [],
+      "sources": [
+        "https://arxiv.org/abs/1609.03449",
+        "https://science.nasa.gov/astrophysics/programs/habitable-worlds-observatory/"
+      ]
+    },
+    {
+      "id": "A02.2",
+      "title": "Orbit and irradiation constraints for candidate routes",
+      "parents": [
+        "A02",
+        "F21",
+        "A14"
+      ],
+      "applies": "Remote selection before captured reconnaissance. Keep another target or orbital option open when bounds are insufficient.",
+      "failure": "Predicted seasons, accessibility or relative trajectory rely on fragile orbital estimates.",
+      "handoff": "Planet science → route and surface survey teams, orbit, activity and irradiance uncertainty plus known detection limits. This interface can be accepted even when atmosphere remains unresolved.",
+      "test": "Independent observation and analysis recover compatible orbit and irradiation bounds on a candidate and publish excluded regions and observational limits. The route team identifies which uncertainties still affect a decision.",
+      "requires": [
+        "A02.1"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/1609.03449",
+        "https://science.nasa.gov/astrophysics/programs/habitable-worlds-observatory/"
+      ]
+    },
+    {
+      "id": "A02.3",
+      "title": "Atmosphere retrieval against independent false cases",
+      "parents": [
+        "A02",
+        "A15"
+      ],
+      "applies": "Planet-sensitive decisions, with separate limits for detection and retention. Use orbital habitation or alternative sites where spectra are inadequate.",
+      "failure": "Terrestrial habitability or biosignature evidence is inferred from an ambiguous spectrum or an assumed planet type.",
+      "handoff": "Spectroscopy and retrieval teams → site science and planetary protection, repeatable atmosphere ranges, host contamination and model degeneracies. Keep spectrum inference separate from orbit detection.",
+      "test": "Independent retrievals under varied plausible stellar and instrument assumptions recover compatible intervals and expose ambiguous controls. The result reports unresolved species and surface-condition limits.",
+      "requires": [
+        "A02.1",
+        "A02.2"
+      ],
+      "sources": [
+        "https://science.nasa.gov/astrophysics/programs/habitable-worlds-observatory/",
+        "https://arxiv.org/abs/1609.03449"
+      ]
+    },
+    {
+      "id": "A03.1",
+      "title": "Decision-grade cumulative and rare route exposure",
+      "parents": [
+        "A03",
+        "F02",
+        "F03",
+        "P10"
+      ],
+      "applies": "High-speed routes where material loss and rare events have different consequences. Cap allowed speed, carry margins or defer when rare tails remain unbounded.",
+      "failure": "An estimated mean grain load masks a catastrophic tail or cumulative erosion estimate exceeds protection allowance especially outside calibrated ranges.",
+      "handoff": "Statistics and environment science → flight protection and transport trade teams, exposure and quantile bounds, sample censoring and explicit unknowable tail. F02 owns sensor calibration and field data, and F03 owns physical shielding.",
+      "test": "Independent fits reproduce shielding-driving loads on held-out counts and show the delta by plausible tail model. Publish which scenarios fail because residual risk cannot be bounded.",
+      "requires": [
+        "F02.1",
+        "F02.2"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/1510.06180",
+        "https://arxiv.org/abs/1608.05284",
+        "https://standards.nasa.gov/node/263"
+      ]
+    },
+    {
+      "id": "A04.1",
+      "title": "Demonstrate accelerated versus ordinary aging correspondence",
+      "parents": [
+        "A04",
+        "A06",
+        "F18"
+      ],
+      "applies": "Critical components with inaccessible spares or long dormant operation. Require ordinary observations in uncertain cases where accelerated tests use a different mechanism.",
+      "failure": "A short accelerated trial yields a misleading extrapolation because stress changes the mechanism.",
+      "handoff": "Qualification and materials teams → reliability analysts, ordinary and accelerated exposure histories, stressors and observed failure classes. Keep materials from other workstreams as accepted inputs rather than repeating experiments.",
+      "test": "Blinded failure examination identifies the same mechanisms and proportional limits across declared test regimes, or explicitly disqualifies the acceleration model for affected cases.",
+      "requires": [],
+      "sources": [
+        "https://standards.nasa.gov/node/263",
+        "https://s3vi.ndc.nasa.gov/ssri-kb/topics/40/?page=1",
+        "https://www.nasa.gov/reference/2-0-fundamentals-of-systems-engineering/"
+      ]
+    },
+    {
+      "id": "A04.2",
+      "title": "Validate correlated lifetime and recovery predictions",
+      "parents": [
+        "A04",
+        "A05",
+        "A16",
+        "P08"
+      ],
+      "applies": "Decisions with shared supplier, common environment or synchronized maintenance. Carry weakly identified correlation rather than assuming independence.",
+      "failure": "Component-level reliability is combined as independent while common failures dominate mission risk.",
+      "handoff": "Reliability analyst → mission safety and planning, held-out predictive coverage and common-cause matrix with bounded extrapolation. Operability and repair observations can be supplied once by the original tests.",
+      "test": "Predict held-out failures and service-restoration periods at the declared coverage. The model flags input families with no validated extrapolation and identifies the strongest sensitivity to common causes.",
+      "requires": [
+        "A04.1"
+      ],
+      "sources": [
+        "https://standards.nasa.gov/node/263",
+        "https://www.nist.gov/community-resilience/planning-guide"
+      ]
+    },
+    {
+      "id": "A05.1",
+      "title": "Independent robust feasibility-boundary reproduction",
+      "parents": [
+        "A05",
+        "P10",
+        "F01"
+      ],
+      "applies": "Compare payload classes and routes under common definitions and uncertainty, including cases where no architecture passes.",
+      "failure": "Optimistic single-point solutions win because acceptance envelopes exclude correlated force, protection, power or support failures.",
+      "handoff": "Optimization team → independent trajectory and system reviewers, versioned model, evidence and coupled constraints with numerical tolerances. The F01 outcome definition and ledger are shared.",
+      "test": "An independent solver reproduces selected feasible and infeasible cases within declared tolerances, flags infeasible extremes and identifies where correlated assumptions shift the boundary.",
+      "requires": [
+        "F01.2",
+        "A01.2",
+        "A03.1",
+        "A04.2"
+      ],
+      "sources": [
+        "https://standards.nasa.gov/node/263",
+        "https://arxiv.org/abs/1805.01306",
+        "https://www.nasa.gov/reference/2-0-fundamentals-of-systems-engineering/"
+      ]
+    },
+    {
+      "id": "A05.2",
+      "title": "Measure which next result could change investment",
+      "parents": [
+        "A05",
+        "P01",
+        "P02"
+      ],
+      "applies": "Prioritize research where uncertainty drives decisions among terminals, routes and replacement strategies. Drop a measurement if it would leave the choice unchanged across plausible results.",
+      "failure": "Research spend improves precision but cannot resolve the binding decision or change its risk.",
+      "handoff": "Decision analysis → funders and subsystem leads, current decision reversals, experiment sensitivity, cost and fallback with stated assumptions. Keep sponsor approval and credible value bounds separate.",
+      "test": "Recalculate rankings with an independently supplied sample result, report whether an investment decision actually changes, and trace each reversal to the affected constraint and experimental uncertainty.",
+      "requires": [
+        "A05.1"
+      ],
+      "sources": [
+        "https://standards.nasa.gov/node/263",
+        "https://www.nasa.gov/reference/2-0-fundamentals-of-systems-engineering/",
+        "https://arxiv.org/abs/1805.01306"
+      ]
+    },
+    {
+      "id": "A06.1",
+      "title": "Essential compute under coupled aging and radiation faults",
+      "parents": [
+        "A06",
+        "A08",
+        "F18"
+      ],
+      "applies": "Onboard compute and memory in long unattended cruise or surface operations. Swap to a qualified low-power or redundant profile where retention fails.",
+      "failure": "Parts that pass standalone qualification cannot carry essential loads through cumulative or common radiation and aging damage.",
+      "handoff": "Compute qualification → payload reliability and safety managers, fault or wear matrix, installed power and available capacity. Instrument the product rather than prescribing device architecture.",
+      "test": "Representative aged devices under declared faults keep essential function and memory correctness within accepted availability and energy bounds. Record failure and common-mode limits.",
+      "requires": [
+        "A04.1"
+      ],
+      "sources": [
+        "https://www.nasa.gov/technology/hello-universe-nasas-next-gen-space-processor-undergoes-testing/",
+        "https://s3vi.ndc.nasa.gov/ssri-kb/topics/40/?page=1"
+      ]
+    },
+    {
+      "id": "A06.2",
+      "title": "Verified state recovery on a dissimilar compute spare",
+      "parents": [
+        "A06",
+        "A12",
+        "F18"
+      ],
+      "applies": "Long cruises and detached robots with no live recovery support. Restart to a proven safe minimal state if current state is corrupt.",
+      "failure": "A replacement boots but cannot resume a valid mission state or restores corrupted decisions silently.",
+      "handoff": "Runtime team → operations and maintenance, portable checkpoints, trusted ground reference and independent state validation. This is operational continuity separate from A12 release migration.",
+      "test": "A dissimilar spare reconstructs the approved essential state after disrupted or invalid checkpoints and returns the critical service within the reserve deadline under representative power and fault limits.",
+      "requires": [
+        "A06.1"
+      ],
+      "sources": [
+        "https://www.nasa.gov/technology/hello-universe-nasas-next-gen-space-processor-undergoes-testing/",
+        "https://www.nasa.gov/reference/2-0-fundamentals-of-systems-engineering/",
+        "https://standards.nasa.gov/node/263"
+      ]
+    },
+    {
+      "id": "A07.1",
+      "title": "Traceable clock stability and long-outage timing recovery",
+      "parents": [
+        "A07",
+        "F04",
+        "A09"
+      ],
+      "applies": "Vehicles whose observations or terminal acquisition depend on local time. Use a redundant validated time source or defer operations after unbounded drift.",
+      "failure": "Long dormant clock behavior yields incorrect observations or missed communication windows even when sensors function.",
+      "handoff": "Timing and metrology → nav filter, communications and operations, time references, drift bounds, warmup and fault flags. Qualification can be accepted independently of navigation software.",
+      "test": "Independently referenced trials measure clock error and recovery after extended interruption and temperature or load changes. A blind clock fault is detected before it drives an out-of-tolerance timed operation.",
+      "requires": [
+        "A06.1"
+      ],
+      "sources": [
+        "https://www.jpl.nasa.gov/missions/deep-space-atomic-clock-dsac/",
+        "https://arxiv.org/abs/2506.21666",
+        "https://standards.nasa.gov/node/263"
+      ]
+    },
+    {
+      "id": "A07.2",
+      "title": "Transition-safe celestial state estimator",
+      "parents": [
+        "A07",
+        "F04",
+        "A09"
+      ],
+      "applies": "For cruise and approach phases where celestial references and rate can change. Hold, narrow permitted operations or choose another sensor path when error is unbounded.",
+      "failure": "Valid time and star sightings combine into a biased estimate that appears sufficiently precise to downstream guidance.",
+      "handoff": "Navigation filter team → guidance and operations, local time/pose estimate with covariance, phase and validity flag. F04 separately tests the flight commit and hold decision.",
+      "test": "On independently reconstructed tracks, uncertainty intervals have the declared coverage through withheld observations, clock drift and navigation handoff. Invalid input produces the agreed out-of-envelope state.",
+      "requires": [
+        "A07.1",
+        "A06.2"
+      ],
+      "sources": [
+        "https://www.jpl.nasa.gov/missions/deep-space-atomic-clock-dsac/",
+        "https://science.nasa.gov/mission/gaia/",
+        "https://arxiv.org/abs/2506.21666"
+      ]
+    },
+    {
+      "id": "A08.1",
+      "title": "Independent limits on autonomous decisions",
+      "parents": [
+        "A08",
+        "A13",
+        "F19"
+      ],
+      "applies": "Close approach, commissioning or fault recovery without timely oversight. Use a separate hold-state function if complex planning cannot be trusted.",
+      "failure": "An adaptive planner pursues a local objective through protected resource, environmental or physical safety limits.",
+      "handoff": "Autonomy architect and independent mission safety team → controls integration, enforceable constraints, failure priority and permitted safe states. Keep evidence of independence separate from planner behavior.",
+      "test": "A physically instrumented or hardware-in-loop trial shows an unacceptable planner output is rejected and a bounded safe response initiated within the predeclared interval.",
+      "requires": [
+        "A06.1"
+      ],
+      "sources": [
+        "https://ntrs.nasa.gov/citations/20260005696",
+        "https://standards.nasa.gov/node/263",
+        "https://www.nasa.gov/reference/2-0-fundamentals-of-systems-engineering/"
+      ]
+    },
+    {
+      "id": "A08.2",
+      "title": "Compound-fault recovery within protected reserves",
+      "parents": [
+        "A08",
+        "F18",
+        "F19",
+        "A13"
+      ],
+      "applies": "Long-delay transport and remote work sites. Remaining reserve determines whether to restore, isolate or enter safe standby.",
+      "failure": "A single-fault success hides interacting failures that exhaust energy, consumables or intervention time.",
+      "handoff": "Independent trial operators → flight or worksite authority, compound fault outcomes and measured time/stock/energy consumed. Keep best-effort restoration separate from safety constraints.",
+      "test": "Blinded compound faults recover required service or reach a declared safe state before reserves expire. An independent observer reproduces fault classification, records ambiguity and verifies physical state.",
+      "requires": [
+        "A08.1",
+        "A04.2",
+        "A06.2"
+      ],
+      "sources": [
+        "https://ntrs.nasa.gov/citations/20260005696",
+        "https://standards.nasa.gov/node/263"
+      ]
+    },
+    {
+      "id": "A09.1",
+      "title": "Bound civil optical terminal and receiver availability",
+      "parents": [
+        "A09",
+        "F12",
+        "P11"
+      ],
+      "applies": "Photon-limited flybys and suitable optical links. Include weather/site availability and consider a longer collection interval or alternate validated receiving path.",
+      "failure": "Bidirectional acquisition or received-count forecasts omit drift, optical background or observing gaps and no science is received when the encounter ends.",
+      "handoff": "Flight optical terminal and receiving observatory → link and coding teams, observed received counts and background, acquisition limits, and usable contact schedule. This interface contains no high-power emitter design.",
+      "test": "Flight-supported civil test and a separate receiver campaign reconcile input counts and contact availability within uncertainty over representative backgrounds and pointing changes. Report which range extrapolation remains unsupported.",
+      "requires": [
+        "A06.1",
+        "A07.2"
+      ],
+      "sources": [
+        "https://www.jpl.nasa.gov/news/nasas-deep-space-communications-demo-exceeds-project-expectations/",
+        "https://arxiv.org/abs/1801.07778"
+      ]
+    },
+    {
+      "id": "A09.2",
+      "title": "Independent reconstruction at representative weak-link limits",
+      "parents": [
+        "A09",
+        "F12",
+        "P11"
+      ],
+      "applies": "Declared science packet and observation window with optional receiver diversity. Adjust product size or independent observatory access when needed.",
+      "failure": "Raw data registers as received but errors or missing intervals invalidate the science product.",
+      "handoff": "Link and coding team → unaffiliated receiver and science archive, controlled blinded traffic and reconstructed product with error and contact evidence. Carry stored science integrity across temporary receiver outages.",
+      "test": "With held-back truth under predeclared low counts, outages and background, a separate receiving team reconstructs the entire minimum product within permitted errors and realistic schedule and energy allowances.",
+      "requires": [
+        "A09.1"
+      ],
+      "sources": [
+        "https://www.jpl.nasa.gov/news/nasas-deep-space-communications-demo-exceeds-project-expectations/",
+        "https://arxiv.org/abs/1801.07778",
+        "https://pds.nasa.gov/datastandards/about/"
+      ]
+    },
+    {
+      "id": "A10.1",
+      "title": "Guaranteed minimum science during a constrained encounter",
+      "parents": [
+        "A10",
+        "F12",
+        "P11"
+      ],
+      "applies": "Time-critical encounter with uncertain geometry or instrumentation. Reduce guaranteed coverage or redirect the maneuver when conditions make it impossible.",
+      "failure": "Autonomy allocates its brief instrument and storage window to discoveries at the expense of its essential science.",
+      "handoff": "Science owners → observation planner, predeclared questions, timing/priority, safe sensing envelope and required evidence. Tie the schedule to F12 without duplicating the flight test.",
+      "test": "Across blind encounter profiles the accepted subset answers the declared primary questions and reports conditions where required observations could not be captured.",
+      "requires": [
+        "A06.2",
+        "A08.1"
+      ],
+      "sources": [
+        "https://ntrs.nasa.gov/citations/20220001538",
+        "https://arxiv.org/abs/1801.07778"
+      ]
+    },
+    {
+      "id": "A10.2",
+      "title": "Audit scientific selection and unexpected observations",
+      "parents": [
+        "A10",
+        "F12"
+      ],
+      "applies": "Where onboard ranking filters raw science that cannot all be returned. Retain a controlled reference sample or narrow the claims when selection cannot be reconstructed.",
+      "failure": "A scientifically interesting result appears biased or cannot be interpreted because discarded conditions and selection behavior are unknown.",
+      "handoff": "Science autonomy → independent scientists, sampling provenance, unexpected-observation policy and retained rejection statistics. Separate from minimum coverage, which does not expose bias.",
+      "test": "Independent reviewers compare blind reconstruction to reference/unfiltered data, recover a justified finding and quantify modes where selection suppressed evidence or introduced bias.",
+      "requires": [
+        "A10.1"
+      ],
+      "sources": [
+        "https://ntrs.nasa.gov/citations/20220001538",
+        "https://pds.nasa.gov/datastandards/about/"
+      ]
+    },
+    {
+      "id": "A11.1",
+      "title": "Semantically recover a science archive without the original software",
+      "parents": [
+        "A11",
+        "A12",
+        "F21",
+        "P07"
+      ],
+      "applies": "Large scientific data and operational records surviving institution or vendor loss. Keep open, validated alternate representations for unsupported dependencies.",
+      "failure": "Bytes survive but future analysts cannot interpret units, calibration or origin and observations are effectively lost.",
+      "handoff": "Archive lead → successor analysis team, data, control vocabularies, schema, preservation and calibration metadata. Reuse broadly while P07 owns operating knowledge and skills succession.",
+      "test": "With original personnel and software unavailable, the successor recovers units, provenance and reference outputs from an offline archive. Independent science reviewers audit interpretation against retained evidence.",
+      "requires": [],
+      "sources": [
+        "https://pds.nasa.gov/datastandards/about/",
+        "https://www.nasa.gov/reference/delay-disruption-tolerant-networking-overview/"
+      ]
+    },
+    {
+      "id": "A11.2",
+      "title": "Receiving-site and command authority succession",
+      "parents": [
+        "A11",
+        "A12",
+        "F09",
+        "P11"
+      ],
+      "applies": "Long unattended missions with delayed or interrupted links. Alternate receiver or safe passive mode where current authority cannot be independently established.",
+      "failure": "Loss of a ground site or ambiguous authority permanently breaks data continuity or applies an obsolete instruction.",
+      "handoff": "Network and operations lead → independent receiver, approved authority, expiration and provenance records plus disruption/recovery interfaces. This governs recovery rather than requiring a particular vendor stack.",
+      "test": "A successor takes scheduled ownership after an injected site and decoder outage, receives/replays the required products and rejects predeclared obsolete inputs. Demonstrate temporary continuity without simultaneous original site service.",
+      "requires": [
+        "A11.1"
+      ],
+      "sources": [
+        "https://www.nasa.gov/reference/delay-disruption-tolerant-networking-overview/",
+        "https://pds.nasa.gov/datastandards/about/",
+        "https://www.nasa.gov/reference/2-0-fundamentals-of-systems-engineering/"
+      ]
+    },
+    {
+      "id": "A12.1",
+      "title": "Reproducible validation on replacement local hardware",
+      "parents": [
+        "A12",
+        "A13",
+        "P07",
+        "I17"
+      ],
+      "applies": "Long-lived sites with hardware migration. Use an existing qualified functional equivalent where the exact old build cannot be reproduced.",
+      "failure": "Independent maintainers cannot qualify replacement compute or tools after the original vendor and build environment disappear.",
+      "handoff": "Release engineers and local metrology → replacement hardware and operations teams, build specifications, local validation and qualified reference vectors. A06 owns valid runtime state and A11 owns interpreted old records.",
+      "test": "After retiring the original tooling, a successor builds or qualifies an essential replacement and matches the frozen functional and timing acceptance tests within declared tolerances.",
+      "requires": [
+        "A06.2",
+        "A11.1"
+      ],
+      "sources": [
+        "https://pds.nasa.gov/datastandards/about/",
+        "https://standards.nasa.gov/node/263",
+        "https://www.nasa.gov/reference/2-0-fundamentals-of-systems-engineering/"
+      ]
+    },
+    {
+      "id": "A12.2",
+      "title": "Local rollback that preserves a qualified mission function",
+      "parents": [
+        "A12",
+        "A13",
+        "A16",
+        "P07"
+      ],
+      "applies": "Detached spacecraft or settlements making a software or hardware transition. Remain on a previous validated configuration if independent verification is unavailable.",
+      "failure": "An interrupted change consumes the only known working release or mutates data so that safe recovery is impossible.",
+      "handoff": "Release and safety authority → local operators, qualified prior release, state compatibility and stop/recovery procedure independent of Earth. Validate actual installed behavior rather than only release paperwork.",
+      "test": "A deliberately interrupted migration on replacement hardware restores the previous operating profile, checks and essential data within supported reserves. Independent review can trace which release and evidence govern the restored state.",
+      "requires": [
+        "A12.1",
+        "A08.2"
+      ],
+      "sources": [
+        "https://standards.nasa.gov/node/263",
+        "https://www.nasa.gov/reference/2-0-fundamentals-of-systems-engineering/",
+        "https://pds.nasa.gov/datastandards/about/"
+      ]
+    },
+    {
+      "id": "A13.1",
+      "title": "Reconcile a changing physical worksite across robots",
+      "parents": [
+        "A13",
+        "F19",
+        "I24"
+      ],
+      "applies": "Distributed construction or inspection where map, inventory and equipment state can diverge. Limit operations to independently surveyed areas after conflict.",
+      "failure": "A team operates on an obsolete map or duplicates assumed stock, damaging structure or losing available resources.",
+      "handoff": "Survey, sensing and inventory teams → worksite scheduler, common versioned local frame, measured object/service state, load/equipment limits and discrepancy flags. Reuse I24 part acceptance rather than representing it in software only.",
+      "test": "Independent inspection confirms that crews recognize stale locations and conflicting inventories, correct their work order while under energy limits and leave a traceable physical record.",
+      "requires": [
+        "A07.2",
+        "A08.1",
+        "A12.1",
+        "I17"
+      ],
+      "sources": [
+        "https://ntrs.nasa.gov/citations/20250002322",
+        "https://ntrs.nasa.gov/citations/20260005696",
+        "https://www.nasa.gov/reference/2-0-fundamentals-of-systems-engineering/"
+      ]
+    },
+    {
+      "id": "A13.2",
+      "title": "Distributed repair after loss of a robot or work channel",
+      "parents": [
+        "A13",
+        "F19",
+        "I24"
+      ],
+      "applies": "For dissimilar autonomous or semi-autonomous fleets. A qualified manual repair method remains valid at staffed sites when autonomous recovery falls short.",
+      "failure": "Single-point fleet faults halt construction and exhaust time, spares or site power before an essential service can be restored.",
+      "handoff": "Robotic service team → site operator and subsystem owner, verified restored service with resources and interaction overhead charged. Keep engineering / physical acceptance separate from scheduler success.",
+      "test": "During a blinded vehicle or channel outage, independent observers verify an essential physical service is repaired, local state agrees with inventory and power and spare budgets are respected.",
+      "requires": [
+        "A13.1",
+        "A08.2",
+        "A12.2"
+      ],
+      "sources": [
+        "https://ntrs.nasa.gov/citations/20250002322",
+        "https://ntrs.nasa.gov/citations/20260005696",
+        "https://ntrs.nasa.gov/citations/20250008988"
+      ]
+    },
+    {
+      "id": "A14.1",
+      "title": "Qualify hazard-aware access and site mapping on analogs",
+      "parents": [
+        "A14",
+        "F19",
+        "F21",
+        "I01"
+      ],
+      "applies": "Before mission dispatch, validate methods using physical analogs or previously known sites. Remote observations choose an admissible plan, while target ground truth remains a later deliverable absent an earlier scout.",
+      "failure": "A remotely plausible site lacks accessible terrain, stable operation or a safe alternate route.",
+      "handoff": "Geoscience and navigation teams → cargo dispatch and site survey, access confidence, terrain ground-truth error and approved orbital or alternate-site fallback. This can qualify the method without granting permission to land elsewhere.",
+      "test": "Blinded analog survey reconciles remote maps with local measurements and independently confirms accessible and unsafe zones plus a verified alternate. The acceptance report states exactly what remains unknown at the selected extrasolar site.",
+      "requires": [
+        "A02.2",
+        "A08.2",
+        "A13.1"
+      ],
+      "sources": [
+        "https://science.nasa.gov/mission/osiris-rex/in-depth/",
+        "https://pubmed.ncbi.nlm.nih.gov/20966242/",
+        "https://sma.nasa.gov/sma-disciplines/planetary-protection/"
+      ]
+    },
+    {
+      "id": "A14.2",
+      "title": "Measure accessible resources and refuge at the actual site",
+      "parents": [
+        "A14",
+        "F21",
+        "H21",
+        "P12"
+      ],
+      "applies": "Before committing a resource-dependent population or local surface production. Use observations qualified as F21.2 from the stopped precursor or an equivalent earlier scout. Remain orbital or use staged imports where access or safe refuge is unresolved.",
+      "failure": "Assumed materials, uptake rate or backup refuge do not exist at the operational scale when the population arrives.",
+      "handoff": "Local robotic survey and resource test teams → industry, crew safety and go/no-go review, traceable reachable yield, work/energy cost, access hazards and a qualified fallback. I01 assesses inventory and industrial teams own accepted production.",
+      "test": "Use actual ground operations to verify accessible inventory and recovery/refuge evidence through a declared environmental interval. Compare measured yield, availability and energy with reserves and reject a surface deployment when they do not close.",
+      "requires": [
+        "A14.1",
+        "F21.2",
+        "I01"
+      ],
+      "sources": [
+        "https://science.nasa.gov/mission/osiris-rex/in-depth/",
+        "https://pubmed.ncbi.nlm.nih.gov/20966242/",
+        "https://www.nasa.gov/reference/2-0-fundamentals-of-systems-engineering/"
+      ]
+    },
+    {
+      "id": "A15.1",
+      "title": "Independent interpretation of ambiguous indigenous signals",
+      "parents": [
+        "A15",
+        "A02",
+        "H22"
+      ],
+      "applies": "Planetary protection for uncertain observations. Default to further observation or stand-off if plausible source ambiguity affects irreversible action.",
+      "failure": "A false positive can halt a viable mission, or a false negative allows damage to unique environments.",
+      "handoff": "Science team → independent scientific and protection reviewers, data and control provenance plus competing origin hypotheses and unresolved ambiguity. This outputs evidence rather than operational permission.",
+      "test": "Independent reviewers reproduce the result from preserved controls, score agreed competing interpretations and identify observations that would change a stand-off or revisit decision.",
+      "requires": [
+        "A02.1"
+      ],
+      "sources": [
+        "https://science.nasa.gov/astrophysics/programs/habitable-worlds-observatory/",
+        "https://sma.nasa.gov/sma-disciplines/planetary-protection/",
+        "https://pds.nasa.gov/datastandards/about/"
+      ]
+    },
+    {
+      "id": "A15.2",
+      "title": "Verify environmental custody and stand-off decisions",
+      "parents": [
+        "A15",
+        "F21",
+        "H22",
+        "P05"
+      ],
+      "applies": "Any mission that may contact a protected environment. Use orbital observation or another site if difficult-to-bound release or other constraints cannot be resolved.",
+      "failure": "Untracked mission contamination or an irreversible activity makes observations uninterpretable or harms a protected destination.",
+      "handoff": "Planetary protection and mission assurance → dispatch, site and governance authorities, traceable custody, reviewed constraints and permitted fallback. Reuse beyond the probe only at representative scale.",
+      "test": "Independent reviewers trace control and witness records across the activity, correctly detect a blinded control discrepancy and select the approved stand-off branch when thresholds remain unresolved.",
+      "requires": [
+        "A15.1"
+      ],
+      "sources": [
+        "https://sma.nasa.gov/sma-disciplines/planetary-protection/",
+        "https://www.nasa.gov/reference/2-0-fundamentals-of-systems-engineering/"
+      ]
+    },
+    {
+      "id": "A16.1",
+      "title": "Audit the shared hazard and support inventory across sites",
+      "parents": [
+        "A16",
+        "A01",
+        "A04",
+        "P03"
+      ],
+      "applies": "At least two separately operated sites. Count common vendors, formats, tools, institutional sources and star exposure under realistic correlation.",
+      "failure": "Distributed installations still lose the same important input and recover together only with a shared provider.",
+      "handoff": "Astronomical risk and operations teams → paired-site assessors, exposure and dependency matrix with undocumented paths explicitly identified. Produce it once from A01 and A04 evidence and local support bills.",
+      "test": "Independent auditors reconstruct reported common dependencies from manifests and operating records and show which shared loss could cause joint failure, including under missing-data cases.",
+      "requires": [
+        "A01.2",
+        "A04.2",
+        "A12.1"
+      ],
+      "sources": [
+        "https://www.nist.gov/community-resilience/planning-guide",
+        "https://standards.nasa.gov/node/263",
+        "https://arxiv.org/abs/2210.11622"
+      ]
+    },
+    {
+      "id": "A16.2",
+      "title": "Simultaneous independent-site recovery test",
+      "parents": [
+        "A16",
+        "H24",
+        "P12"
+      ],
+      "applies": "Two inhabited-site analogs with authorized nonhuman or safe continuity exercises, and eventually actual separate operations evidence. Parallel recovery is required before crediting independence.",
+      "failure": "Each site succeeds in isolation but depends on the same online service, operating team or resupply during a real joint event.",
+      "handoff": "Independent site operators → external continuity reviewers, verified parallel service continuity, inputs and provenance with no critical inter-site service. H24 owns inherited human continuity claims and criteria.",
+      "test": "Two sites recover specified services under the same declared common outage, without borrowing the failed provider or each other’s critical resources for the stated interval. Reviewers reconcile actual resource use.",
+      "requires": [
+        "A16.1",
+        "A12.2"
+      ],
+      "sources": [
+        "https://www.nist.gov/community-resilience/planning-guide",
+        "https://standards.nasa.gov/node/263",
+        "https://www.nasa.gov/reference/2-0-fundamentals-of-systems-engineering/"
+      ]
+    }
+  ],
+  "source_titles": {
+    "https://arxiv.org/abs/1609.03449": "Anglada-Escudé et al., Proxima Centauri planet evidence",
+    "https://arxiv.org/abs/2208.09335": "Gaia DR3 empirical selection-function study",
+    "https://ntrs.nasa.gov/citations/20220001538": "NASA AEGIS autonomous science operations results",
+    "https://ntrs.nasa.gov/citations/20250008988": "NASA 2025 in-space servicing, assembly and manufacturing assessment",
+    "https://pds.nasa.gov/datastandards/about/": "NASA Planetary Data System standards",
+    "https://s3vi.ndc.nasa.gov/ssri-kb/topics/40/?page=1": "NASA single-event-effects testing guidance",
+    "https://science.nasa.gov/mission/osiris-rex/in-depth/": "NASA OSIRIS-REx mission and Bennu access evidence",
+    "https://www.nasa.gov/reference/2-0-fundamentals-of-systems-engineering/": "NASA Systems Engineering Handbook, fundamental processes",
+    "https://www.nasa.gov/reference/delay-disruption-tolerant-networking-overview/": "NASA delay and disruption tolerant networking"
+  }
+}
