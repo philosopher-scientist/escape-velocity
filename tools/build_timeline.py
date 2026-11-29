@@ -1,0 +1,119 @@
+"""Build the standalone v2 atlas from the checked Markdown and the v1 guide."""
+from collections import defaultdict
+from html import escape
+from itertools import groupby
+from pathlib import Path
+import sys
+
+from timeline_data import ROOT, VOLUMES, read_catalog, read_milestones
+
+HERE = Path(__file__).resolve().parent
+OUTPUT = ROOT / "unlock-timeline-v2.html"
+
+
+def links(items):
+    return " · ".join(f'<a href="{escape(url, quote=True)}">{escape(label)}</a>' for label, url in items)
+
+
+def dependencies(keys, records):
+    return " ".join(f'<a class="ref" href="#{key}" title="{escape(records[key]["title"], quote=True)}">{key}</a>'
+                    for key in keys)
+
+
+def render_milestones(rows, records):
+    return "".join(
+        f'<li><div class="atlas-date">{escape(window)}</div><div><h3>{escape(title)}</h3>'
+        f'<p>{escape(advance)}</p><div class="refs">{dependencies(keys, records)}</div></div></li>'
+        for window, title, advance, keys in rows
+    )
+
+
+def render_record(row, records):
+    years = row["years"]
+    if years:
+        # All rugs use the same linear calendar axis, including the right endpoint.
+        lo, hi = years
+        scale = (f'<div class="time-rug" aria-hidden="true"><i style="left:{lo-2025}%;'
+                 f'width:{hi-lo}%"></i></div>')
+    else:
+        scale = '<div class="open-end">Evidence needed to assign a date</div>'
+    info = "".join(f'<dt>{label}</dt><dd>{escape(row[field])}</dd>' for label, field in (
+        ("Evidence today", "Baseline"), ("Steps along the way", "Steps"),
+        ("Pass condition", "Pass"), ("Why this window", "Timing")))
+    deps = dependencies(row["prerequisites"], records) or "No prior catalog test"
+    return (f'<article class="atlas-record" id="{row["key"]}" tabindex="-1" data-volume="{row["volume"]}">'
+            f'<header><span class="record-code">{row["key"]} · {escape(row["Sector"])}</span>'
+            f'<h4>{escape(row["title"])}</h4></header><div class="record-date">'
+            f'<b>{escape(row["Window"])}</b>{scale}</div><p class="advance">{escape(row["Advance"])}</p>'
+            f'<dl class="record-research"><dt>Route and timing confidence</dt>'
+            f'<dd>{row["Route"]} · {row["Confidence"]}</dd><dt>Requires</dt><dd>{deps}</dd>'
+            f'{info}<dt>Baseline sources</dt><dd>{links(row["sources"])}</dd></dl></article>')
+
+
+def render_catalog(records):
+    def era(row):
+        return row["years"][0] // 10 * 10 if row["years"] else 9999
+    ordered = sorted(records.values(), key=lambda r: (era(r), r["years"] or (), r["key"]))
+    chunks = []
+    for decade, items in groupby(ordered, key=era):
+        rows = list(items)
+        label = ("Undated" if decade == 9999 else f"{decade}s")
+        summary = defaultdict(list)
+        for row in rows:
+            summary[row["volume"]].append(row)
+        groups = []
+        for volume in VOLUMES:
+            if volume not in summary:
+                continue
+            names = ", ".join(r["title"][0].lower() + r["title"][1:] for r in summary[volume][:2])
+            groups.append(f'<div class="era-volume" data-volume="{volume}"><b>{VOLUMES[volume]}</b>'
+                          f'<span>{len(summary[volume])} advances</span><p>{escape(names)}.</p></div>')
+        chunks.append(f'<div class="atlas-era"><h3 class="era-heading">{label}</h3>'
+                      f'<div class="era-overview">{"".join(groups)}</div><div class="era-records">'
+                      + "".join(render_record(row, records) for row in rows) + '</div></div>')
+    return "".join(chunks)
+
+
+def replace_once(page, old, new):
+    if page.count(old) != 1:
+        raise ValueError(f"Expected one template anchor: {old[:60]}")
+    return page.replace(old, new, 1)
+
+
+def build():
+    records = read_catalog()
+    milestones = read_milestones(records)
+    page = (ROOT / "index.html").read_text()
+    body = (HERE / "timeline-section.html.in").read_text()
+    for key, value in {
+        "COUNT": str(len(records)), "MILESTONES": render_milestones(milestones, records),
+        "CATALOG": render_catalog(records),
+        "OPTIONS": "".join(f'<option value="{v}">{name}</option>' for v, name in VOLUMES.items())
+    }.items():
+        body = replace_once(body, "{{" + key + "}}", value)
+    for old, new in (
+        ("<title>Escape Velocity · Outrun the Supernova</title>", "<title>Interstellar unlock timeline · Escape Velocity</title>"),
+        ("</style>", (HERE / "timeline.css").read_text() + "\n</style>"),
+        ('<a href="#urgency">Urgency</a>', '<a href="#atlas">Timeline</a><a href="#urgency">Urgency</a>'),
+        ('<p class="eyebrow">Interstellar roadmap · November 2026</p>', '<p class="eyebrow">Escape Velocity · Research atlas / v2</p>'),
+        ('<h1>Outrun the<br><span>supernova.</span></h1>', '<h1>Interstellar<br><span>unlock timeline.</span></h1>'),
+        ('Build the capability for humans to travel to another star, stop there, and sustain a community without Earth. Then establish a second independent extrasolar settlement.',
+         'The Sun will become a red giant and then a white dwarf. Our reason to start now is the time it takes to learn how to reach another star, stop there, and sustain a community across generations.'),
+        ('class="cta" href="#urgency">Explore the timeline', 'class="cta" href="#atlas">Explore the timeline'),
+        ('  <section id="urgency">', body + '\n  <section id="urgency">'),
+        ('</body>', '<script>\n' + (HERE / "timeline.js").read_text() + '\n</script>\n</body>'),
+        ('Escape Velocity · Roadmap baseline, November 2026', 'Escape Velocity · Unlock timeline · 29 November 2026 · MIT-0'),
+    ):
+        page = replace_once(page, old, new)
+    return page
+
+
+if __name__ == "__main__":
+    output = build()
+    if "--check" in sys.argv:
+        if not OUTPUT.exists() or OUTPUT.read_text() != output:
+            raise SystemExit("Generated v2 differs from its sources")
+        print("Verified generated v2 matches catalog and template")
+    else:
+        OUTPUT.write_text(output)
+        print(OUTPUT.name)

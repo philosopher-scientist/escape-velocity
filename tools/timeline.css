@@ -1,0 +1,50 @@
+#atlas { --atlas-stroke: #354864; background: radial-gradient(ellipse at 100% 0%, #142339, transparent 50%), var(--bg); }
+#atlas [hidden] { display: none !important; }
+.hero h1 { font-size: clamp(2.9rem, 6.7vw, 6.2rem); }
+.atlas-controls { padding: 1.1rem clamp(1rem, 3vw, 2rem); border: 1px solid var(--atlas-stroke); border-radius: .85rem; background: var(--panel); }
+.slider-title, .slider-stops { display:flex; align-items: baseline; justify-content:space-between; gap:.55rem; }
+.slider-title label { font-size:1.1rem; font-weight:680; }
+.slider-title output { color:var(--mint); font-size:.82rem; }
+#resolution { display:block; width:100%; margin:.7rem 0 .1rem; min-height:2rem; accent-color:var(--mint); cursor:pointer; }
+.slider-stops, .view-note, .match-count, .atlas-guide, .axis-key { color:var(--muted); font-size:.88rem; }
+.slider-stops { font-size:.76rem; }
+.view-note { margin-top:.8rem; }
+.match-count:empty { display:none; } .match-count { margin-top:.6rem; }
+.atlas-filters { display:flex; gap:.8rem; flex-wrap:wrap; border-top:1px solid var(--line); margin-top:.85rem; padding-top:.7rem; }
+.atlas-filters label { flex:1 1 13rem; font-size:.83rem; font-weight:640; }
+.atlas-filters select,.atlas-filters input { width:100%; display:block; margin-top:.18rem; background:var(--bg); color:var(--ink); font:inherit; padding:.55rem .7rem; border:1px solid var(--atlas-stroke); border-radius:.35rem; }
+.atlas-milestones { list-style:none; padding:0; margin:1.6rem 0; }
+.atlas-milestones li { display:grid; grid-template-columns:minmax(12rem, .45fr) 1fr; gap:.8rem 2rem; border-left:2px solid #527c83; position:relative; padding:0 0 1.6rem 1.6rem; margin-left:.35rem; }
+.atlas-milestones li::before { content:""; position:absolute; top:.25rem; left:-.39rem; width:.65rem; height:.65rem; border-radius:50%; background:var(--mint); box-shadow:0 0 0 4px var(--bg); }
+.atlas-milestones li:last-child { padding-bottom:0; border-color:transparent; }
+.atlas-date,.record-code,.record-date b { font-family:ui-monospace, monospace; font-size:.86rem; color:var(--mint); }
+.atlas-milestones p,.advance,.record-research dd { color:var(--muted); margin-top:.4rem; }
+.ref { display:inline-block; font: .75rem/1.6 ui-monospace,monospace; color:var(--blue); padding:.05rem .36rem; border:1px solid var(--line); border-radius:.25rem; text-decoration:none; }
+.refs { margin-top:.55rem; }
+.atlas-guide { margin:1.4rem 0 .5rem; }
+.atlas-era { margin-top:1.6rem; }
+.era-heading { color:var(--gold); font-size:1.7rem; margin-bottom:.65rem; }
+.era-overview { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,15rem),1fr)); gap:.65rem; }
+.era-volume { border:1px solid var(--line); border-radius:.5rem; padding:.8rem; background:var(--panel); }
+.era-volume span { display:block; color:var(--mint); font-size:.82rem; }
+.era-volume p { margin-top:.45rem; font-size:.9rem; color:var(--muted); }
+.atlas-record { display:grid; grid-template-columns:1fr minmax(9rem, 22%); column-gap:1.15rem; border-top:1px solid var(--line); padding:1rem 0; scroll-margin-top:1rem; }
+.atlas-record:target { border-top-color:var(--mint); }
+.atlas-record h4 { margin:.15rem 0; font-size:1.18rem; line-height:1.3; }
+.record-code { color:var(--muted); font-size:.76rem; }
+.record-date b { font-weight:600; }
+.time-rug { position:relative; margin:.4rem 0; height:.5rem; background:repeating-linear-gradient(90deg, #384560 0 1px, transparent 1px 10%),#202d43; border-radius:.2rem; }
+.time-rug i { display:block; position:absolute; height:100%; background:var(--mint); border-radius:.2rem; }
+.open-end { color:var(--muted); font-size:.78rem; }
+.advance,.record-research { grid-column:1/-1; }
+.record-research { display:grid; grid-template-columns:minmax(8rem, .28fr) 1fr; gap:.5rem 1rem; margin:.8rem 0 .2rem; padding:.85rem 1rem; background:var(--panel); border-radius:.5rem; font-size:.93rem; }
+.record-research dt { font-weight:650; }
+.record-research dd { margin:0; min-width:0; overflow-wrap:anywhere; }
+.atlas-method { margin-top:1.5rem; }
+@media(max-width:660px) {
+ .atlas-milestones li {grid-template-columns:1fr;gap:.3rem;padding-left:1rem;}
+ .atlas-record {grid-template-columns:1fr;gap:.2rem;}
+ .record-date {max-width:100%;} .record-research {grid-template-columns:1fr;gap:.2rem;}
+ .record-research dt:not(:first-child) {margin-top:.55rem;}
+ .slider-stops {font-size:.69rem;} .slider-title {flex-wrap:wrap;}
+}

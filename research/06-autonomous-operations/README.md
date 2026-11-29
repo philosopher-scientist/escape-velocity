@@ -1,0 +1,24 @@
+# Autonomous operations and communications
+
+**The crew and equipment must handle urgent decisions locally.** From the Proxima reference distance of 4.24 light-years, a message takes 4.24 years each way and an immediate reply cycle can take no less than 8.48 years. The mission must also survive interruptions to flight terminals and the ground network. Assign control authority, data return and long-term stewardship requirements before choosing a spacecraft architecture. [Transport and optical link evidence](../02-transport/README.md)
+
+| Evidence at the November 2026 baseline | What it buys |
+| --- | --- |
+| Deep Space 1 demonstrated onboard optical navigation. | Flight heritage for local navigation without continuous instructions. Higher-speed departure and interstellar arrival add geometry, endurance and shielding requirements. [JPL AutoNav](https://www.jpl.nasa.gov/nmp/ds1/tech/autonav.html) |
+| NASA reports operational Delay/Disruption Tolerant Networking in its Near Space and Deep Space networks as of 2026. Bundle Protocol v7 provides a standard for transferring queued data across disrupted paths. | Begin with interoperable store-and-forward designs where link assumptions fit. Link physics, durable storage and local mission authority remain separate requirements. [NASA operational DTN](https://www.nasa.gov/communicating-with-missions/delay-disruption-tolerant-networking/) · [RFC 9171](https://www.rfc-editor.org/rfc/rfc9171.html) |
+| DSOC demonstrated 267 Mbps at around 31 million km and a separate maximum-range downlink around 494 million km. The Mars analog CHAPEA Mission 2 ran for 378 days with delays up to 22 minutes one way and a ground team. | Useful demonstrations of optical data return and delayed crew operations at their tested scales. Validate extrapolations with a separate link model and progressively more autonomous operations. [JPL DSOC](https://www.jpl.nasa.gov/news/nasas-deep-space-communications-demo-exceeds-project-expectations/) · [NASA CHAPEA](https://www.nasa.gov/missions/analog-field-testing/chapea/chapea-mission-2-crew-reflects-after-378-days-on-simulated-mars/) |
+
+## Requirements by time scale
+
+- **Seconds to days.** Give validated local controllers authority over immediate safety functions. Give people an accountable way to take over, isolate a failed subsystem or use a safe refuge. Test combinations of power loss, drift, broken sensors and resource depletion at the integrated level, with safe fallbacks designed into the interfaces.
+- **Days to years.** Queue mission evidence for multiple contact opportunities. Set minimum data volumes, priorities, error detection and storage/recovery limits before testing. Design messages so later operators can determine their age, operating assumptions and provenance. Exercise a loss of ground support without breaking independent onsite operation.
+- **Decades to generations.** Fund long-lived receivers and operators as mission infrastructure. Rehearse ground-site transfer, migration to new tooling, recovery from archived manifests and independent physical copies of original observations, manuals and interpretation. Prove a successor team can recover the minimum usable mission data and resume operating the Earth end.
+
+For illustration, a decimal 256 kB science product contains about 2.05 million bits. A hypothetical net data rate of 1 bit/s would need about **23.7 days** to deliver it continuously, or **237 days** if the link is available for 10% of calendar time. Both durations start after the first possible 4.24-year light-time from Proxima. Data creation, recovery procedures and retransmissions can add time. Report time of first detectable signal and time of the minimum accepted payload separately.
+
+## What would change the next decision
+
+1. For G1, run a fault campaign where an independent operator checks time to detect, time to recover, operator workload, state restored and the actual evidence received. Include interrupted contact and stale measurements. Publish the tested failure and environment envelopes.
+2. For G2–G3, reproduce the optical or radio budget and demonstrate recoverable data across a staged real flight profile. Establish that receivers, storage and successor teams can reconstruct the agreed science, even after a realistic contact gap.
+3. For G4, verify that a robotic seed can commission, diagnose and reconfigure power and manufacturing with years between exchanges. Require local safe outcomes while the Earth link is unavailable. Credit a successful earthbound delay test only at its demonstrated scale.
+4. For G5–G6, include local self-government, medicine and maintenance in continuity reviews. Test the separation of authority, supplies and communications across settlements. Shared dependencies found in those exercises stay in the risk register. [Settlement continuity](../03-settlement/README.md) · [Local industry](../05-local-industry/README.md)

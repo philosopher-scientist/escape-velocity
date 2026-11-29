@@ -1,0 +1,411 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>Escape Velocity · Outrun the Supernova</title>
+<style>
+:root {
+  color-scheme: dark;
+  --bg: #090e1a;
+  --panel: #11192b;
+  --line: #2b3751;
+  --ink: #f2f3f7;
+  --muted: #b0bdd1;
+  --blue: #a6b7ff;
+  --gold: #f2c485;
+  --mint: #98e0cf;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  background: var(--bg);
+  color: var(--ink);
+}
+* { box-sizing: border-box; }
+html { scroll-padding-top: 1rem; }
+body { margin: 0; font-size: 1rem; line-height: 1.6; }
+a { color: var(--blue); text-underline-offset: .23em; }
+a:hover { color: var(--ink); }
+:focus-visible { outline: 2px solid var(--mint); outline-offset: 4px; }
+h1, h2, h3, p, figure, dl, dd { margin: 0; }
+h1, h2, h3 { line-height: 1.12; text-wrap: balance; }
+h2 { font-size: clamp(2rem, 4.6vw, 3.4rem); letter-spacing: -.035em; }
+h3 { font-size: 1.22rem; letter-spacing: -.02em; }
+p { text-wrap: pretty; }
+small { font-size: .82rem; }
+.wrap { width: min(1160px, calc(100% - 2 * clamp(1rem, 5vw, 4rem))); margin-inline: auto; }
+.skip { position: absolute; top: .7rem; left: 1rem; z-index: 3; transform: translateY(-180%); background: var(--panel); padding: .5rem 1rem; }
+.skip:focus { transform: none; }
+.mono, .eyebrow, time, select { font-family: ui-monospace, "SF Mono", Consolas, monospace; }
+.eyebrow { font-size: .75rem; font-weight: 650; letter-spacing: .11em; text-transform: uppercase; color: var(--mint); }
+.site-top { border-bottom: 1px solid var(--line); background: #0b1120; }
+.top-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .45rem 2rem; padding-block: .9rem; }
+.brand { font-size: .88rem; font-weight: 720; letter-spacing: .03em; color: var(--ink); text-decoration: none; }
+.brand span { color: var(--mint); margin-right: .4rem; }
+nav { display: flex; flex-wrap: wrap; gap: .2rem 1.1rem; }
+nav a { text-decoration: none; color: var(--muted); font-size: .86rem; }
+nav a:hover { text-decoration: underline; }
+.hero { isolation: isolate; position: relative; overflow: hidden; border-bottom: 1px solid var(--line);
+  background: radial-gradient(ellipse at 86% 39%, #1c2860 0, #111938 33%, transparent 66%),
+    linear-gradient(112deg, #0c1324 5%, #101633 100%); }
+.hero::before { content: ""; position: absolute; inset: 0; z-index: -1; opacity: .5; pointer-events: none;
+  background-image: radial-gradient(circle, #b8c5fd 1px, transparent 1.6px), radial-gradient(circle, #a4baff 1px, transparent 1.5px);
+  background-size: 101px 119px, 197px 181px; background-position: 12px 42px, 61px 11px;
+  mask-image: linear-gradient(105deg, transparent 22%, black 80%); }
+.hero-grid { display: grid; grid-template-columns: 1.28fr .72fr; align-items: center; gap: 1.2rem; min-height: 530px; padding-block: clamp(3rem, 8vw, 6.8rem); }
+.hero h1 { font-size: clamp(3.1rem, 7.9vw, 7.15rem); letter-spacing: -.046em; line-height: .97; margin-top: 1.1rem; }
+.hero h1 span { color: var(--blue); }
+.lede { max-width: 36rem; color: #dce4f3; font-size: clamp(1rem, 1.7vw, 1.18rem); margin-block: 1.4rem 1.55rem; }
+.cta { display: inline-flex; gap: .65rem; align-items: center; border-radius: .45rem; padding: .65rem 1.05rem; background: var(--mint); color: #081d22; text-decoration: none; font-weight: 750; }
+.cta:hover { background: #baf3e7; color: #081d22; }
+.orbit-art { width: min(100%, 25rem); aspect-ratio: 1; display: grid; grid-template: 1fr / 1fr; place-items: center; justify-self: end; position: relative; }
+.orbit { grid-area: 1 / 1; width: var(--diameter); aspect-ratio: 1; border: 1px solid #a6b7ff47; border-radius: 50%; }
+.orbit:nth-child(2n) { border-style: dashed; border-color: #a6b7ff47; }
+.sun { grid-area: 1 / 1; width: 23%; border-radius: 50%; aspect-ratio: 1;
+  background: radial-gradient(circle at 47% 38%, #fff7da 1%, #f7cf91 36%, #ca7359 82%);
+  box-shadow: 0 0 1.4rem #ffc58080, 0 0 4rem #ed97665c, 0 0 7rem #f7ae6e30; }
+.trajectory { grid-area: 1 / 1; width: 83%; height: 1px; transform: rotate(-35deg); background: linear-gradient(90deg, transparent 47%, #a1eddb 53%, #a1eddb76); }
+.trajectory::after { content: ""; position: absolute; right: 0; top: -3px; width: 7px; height: 7px; border-radius: 50%; background: var(--mint); box-shadow: 0 0 1rem 4px #98e0cf75; }
+section { padding-block: clamp(2.85rem, 7vw, 5.7rem); border-bottom: 1px solid var(--line); }
+.section-heading { display: grid; gap: .7rem; margin-bottom: 1.65rem; }
+.section-heading p:last-child { color: var(--muted); max-width: 47rem; }
+.clocks, .target-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .8rem; }
+.card { border: 1px solid var(--line); border-radius: .8rem; background: var(--panel); padding: clamp(1rem, 2.35vw, 1.65rem); }
+.clock { display: grid; align-content: start; gap: .75rem; }
+.clock strong { font-size: clamp(1.72rem, 3.4vw, 2.65rem); letter-spacing: -.044em; line-height: 1.06; }
+.clock p, .target-grid p { color: var(--muted); }
+.clock-a strong { color: var(--mint); } .clock-b strong { color: var(--blue); } .clock-c strong { color: var(--gold); }
+.risk { margin-top: .8rem; padding: 1.1rem 1.35rem; display: grid; grid-template-columns: minmax(10rem, .4fr) 1fr; gap: .55rem 1.5rem; align-items: center; border: 1px solid #615142; border-radius: .8rem; background: #241e25; }
+.risk p { color: #e1d4d2; } .risk h3, .risk a { color: var(--gold); }
+.road-section { background: #0c1221; }
+.gates { list-style: none; display: grid; margin: 0; padding: 0; position: relative; }
+.gates::before { content: ""; position: absolute; left: 1.22rem; top: 1.75rem; bottom: 1.75rem; width: 1px; background: linear-gradient(var(--mint), var(--blue), var(--line)); }
+.gate { display: grid; grid-template-columns: 2.5rem minmax(9.5rem, .43fr) 1fr; column-gap: clamp(.75rem, 2.8vw, 2.25rem); align-items: start; padding-block: 1.1rem; }
+.gate + .gate { border-top: 1px solid #26324a; }
+.gate:first-child { padding-top: .25rem; }
+.gate:last-child { padding-bottom: .25rem; }
+.gate-id { z-index: 1; display: grid; place-items: center; background: #1e2b48; color: #dce5ff; border: 1px solid #46598c; padding: .36rem .15rem; border-radius: .4rem; font-size: .75rem; }
+.gate:first-child .gate-id { background: var(--mint); color: #081d22; border-color: var(--mint); }
+.gate .when { font-size: .87rem; color: var(--mint); align-self: center; }
+.gate p { color: var(--muted); margin-top: .32rem; }
+.case-note { margin-top: 1.3rem; color: var(--muted); }
+.calc-grid { display: grid; grid-template-columns: minmax(0, .72fr) minmax(0, 1.28fr); gap: .85rem; }
+.calc-inputs { display: grid; align-content: start; gap: .65rem; }
+.calc-inputs label { font-size: .87rem; color: var(--muted); font-weight: 630; }
+select { width: 100%; font-size: .95rem; color: var(--ink); background: #0c1426; border: 1px solid #4c5e86; border-radius: .4rem; padding: .65rem .55rem; }
+.calc-inputs p { color: var(--muted); font-size: .9rem; margin-top: .35rem; }
+.calc-inputs small { color: var(--blue); min-height: 2.65em; }
+.metrics { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .75rem; }
+.metrics dt { color: var(--muted); font-size: .81rem; }
+.metrics dd { color: var(--ink); font-size: clamp(1.18rem, 3.1vw, 2.28rem); font-variant-numeric: tabular-nums; font-weight: 720; line-height: 1.08; letter-spacing: -.045em; margin-top: .3rem; }
+.metrics small { display: block; margin-top: .45rem; color: var(--mint); font-weight: 400; letter-spacing: 0; }
+.chart { margin-top: 1rem; display: grid; gap: .32rem; }
+.chart-row { display: grid; gap: .35rem; }
+.bar-track { height: .72rem; border-radius: 1rem; background: #27334c; position: relative; overflow: hidden; }
+.bar-track span { display: block; height: 100%; background: var(--blue); border-radius: inherit; }
+.chart-row + .chart-row .bar-track span { background: var(--mint); }
+.axis { display: flex; justify-content: space-between; gap: .5rem; color: var(--muted); font-size: .72rem; }
+.calc-foot { color: var(--muted); margin-top: 1rem; font-size: .86rem; }
+.subheading { margin-top: 2rem; margin-bottom: .9rem; font-size: clamp(1.4rem, 3vw, 2.15rem); }
+.table-wrap { overflow-x: auto; border: 1px solid var(--line); border-radius: .75rem; background: var(--panel); }
+table { width: 100%; border-collapse: collapse; text-align: left; font-variant-numeric: tabular-nums; }
+th, td { padding: .67rem .8rem; border-bottom: 1px solid var(--line); }
+th { color: #dfebff; font-size: .85rem; }
+td { color: var(--muted); }
+tr:last-child td { border-bottom: 0; }
+.target-grid article { display: grid; align-content: start; gap: .63rem; }
+.target-grid .distance { color: var(--mint); font-size: 1.1rem; font-weight: 700; }
+.unlock-section { background: #0c1221; }
+.funding { display: grid; grid-template-columns: 1fr 1fr; gap: .8rem; margin-bottom: 1.65rem; }
+.fund { display: grid; grid-template-columns: 3.3rem minmax(0, 1fr); gap: .75rem; align-items: start; }
+.fund strong { color: var(--gold); font-size: 1.55rem; line-height: 1.15; }
+.fund p { color: var(--muted); margin-top: .35rem; font-size: .93rem; }
+details { background: var(--panel); border: 1px solid var(--line); border-radius: .55rem; padding: .2rem 1rem; }
+details + details { margin-top: .6rem; }
+summary { cursor: pointer; padding-block: .7rem; font-weight: 680; }
+details p, details li { color: var(--muted); }
+details p:last-child { padding-bottom: .8rem; }
+.sources-list { padding-left: 1.25rem; padding-bottom: .3rem; columns: 2; }
+.sources-list li { margin-bottom: .45rem; break-inside: avoid; }
+footer { padding-block: 1.4rem 2.5rem; color: var(--muted); font-size: .86rem; }
+footer p + p { margin-top: .4rem; }
+@media (max-width: 790px) {
+  .hero-grid { min-height: unset; }
+  .clocks, .target-grid { grid-template-columns: 1fr; }
+  .clock, .target-grid article { gap: .53rem; }
+  .calc-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 580px) {
+  .hero-grid { grid-template-columns: 1fr; padding-block: 2.7rem; }
+  .orbit-art { position: absolute; z-index: -1; right: -4rem; bottom: .4rem; width: 14rem; opacity: .31; }
+  .risk, .funding { grid-template-columns: 1fr; }
+  .gate { grid-template-columns: 2.5rem 1fr; row-gap: .35rem; }
+  .gate-copy { grid-column: 2; }
+  .gate .when { align-self: end; }
+  .sources-list { columns: 1; }
+  th, td { padding: .5rem .4rem; font-size: .74rem; }
+}
+@media (max-width: 420px) {
+  .metrics { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .calc-inputs select { font-size: .85rem; }
+  nav { gap: .35rem .65rem; }
+  nav a { font-size: .81rem; }
+}
+@media print {
+  :root { color-scheme: light; --bg: white; --panel: white; --line: #aab1bb; --ink: #111827; --muted: #283040; --blue: #293d84; --mint: #17634d; --gold: #80490d; }
+  .site-top, .cta, .orbit-art, .hero::before { display: none; }
+  .hero, .road-section, .unlock-section, .risk { background: white; }
+  .hero-grid { min-height: 0; padding-block: 1.15rem; }
+  .lede, .risk p, th, select { color: var(--ink); background: white; }
+  section { padding-block: .9rem; } .card, .gate, details { break-inside: avoid; }
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to roadmap</a>
+<header class="site-top" id="top">
+  <div class="wrap top-row">
+    <a class="brand" href="#top"><span aria-hidden="true">✦</span> Escape Velocity</a>
+    <nav aria-label="On this page">
+      <a href="#urgency">Urgency</a><a href="#roadmap">Roadmap</a><a href="#transit">Transit</a><a href="#unlocks">Research</a><a href="#evidence">Sources</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+  <header class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow">Interstellar roadmap · November 2026</p>
+        <h1>Outrun the<br><span>supernova.</span></h1>
+        <p class="lede">Build the capability for humans to travel to another star, stop there, and sustain a community without Earth. Then establish a second independent extrasolar settlement.</p>
+        <a class="cta" href="#urgency">Explore the timeline <span aria-hidden="true">↓</span></a>
+      </div>
+      <div class="orbit-art" aria-hidden="true">
+        <span class="orbit" style="--diameter:36%"></span><span class="orbit" style="--diameter:53%"></span>
+        <span class="orbit" style="--diameter:70%"></span><span class="orbit" style="--diameter:87%"></span>
+        <span class="orbit" style="--diameter:100%"></span><span class="sun"></span><span class="trajectory"></span>
+      </div>
+    </div>
+  </header>
+
+  <section id="urgency">
+    <div class="wrap">
+      <div class="section-heading">
+        <p class="eyebrow">Urgency</p>
+        <h2>The engineering clock starts now.</h2>
+        <p>The Sun will become a red giant and eventually a white dwarf. The case for starting now rests on long lead times, years of evidence for each major advance, and near-term resilience we can build along the way.</p>
+      </div>
+      <div class="clocks">
+        <article class="card clock clock-a">
+          <h3>Capability</h3><strong>2026–2035</strong>
+          <p>First planning window. Measure closure, local repair, autonomous operations and transport. Preserve knowledge through leadership and funding changes.</p>
+        </article>
+        <article class="card clock clock-b">
+          <h3>Earth’s atmosphere</h3><strong>~1 billion yr</strong>
+          <p>One model gives 1.08 ± 0.14 billion years to reach 1% of today’s oxygen level. Plant and climate studies use different endpoints.</p>
+          <small><a href="https://www.nature.com/articles/s41561-021-00693-5">Oxygen model</a> · <a href="https://doi.org/10.1029/2025JD045586">2026 vegetation model</a></small>
+        </article>
+        <article class="card clock clock-c">
+          <h3>Solar evolution</h3><strong>~5 billion yr</strong>
+          <p>Order of magnitude for the Sun’s red giant stage. Earth’s physical survival through the later giant phases depends on the tidal and mass-loss model.</p>
+          <small><a href="https://science.nasa.gov/sun/facts/">NASA Sun facts</a> · <a href="https://arxiv.org/abs/2606.19575">2026 Earth orbit model</a></small>
+        </article>
+      </div>
+      <aside class="risk">
+        <h3>One explosion can affect several stars’ planets.</h3>
+        <p>Exceptional interacting supernovae could damage Earth-like biospheres at up to about <strong>160 light-years</strong> in one study. Moving 4.24 light-years changes the distance to any given source by at most 4.24 light-years. A sublight ship departing after the first light arrives is already behind that radiation front. Plan for independent, protected settlements in advance. Current evidence supplies no imminent stellar evacuation deadline. <a href="https://arxiv.org/abs/2210.11622">Supernova study</a></p>
+      </aside>
+    </div>
+  </section>
+
+  <section class="road-section" id="roadmap">
+    <div class="wrap">
+      <div class="section-heading">
+        <p class="eyebrow">Work backward from survival</p>
+        <h2>Six gates to a second star system.</h2>
+        <p>Success means people can survive, recover from failures, and sustain future generations without critical shipments or real-time help from Earth. Each gate requires evidence before its dependent work advances.</p>
+      </div>
+      <ol class="gates">
+        <li class="gate"><span class="mono gate-id">G1</span><p class="mono when">2026–2035</p><div class="gate-copy"><h3>Establish the evidence</h3><p>Replicate baseline measurements. Compare routes, habitat imports, failure recovery, braking and communications.</p></div></li>
+        <li class="gate"><span class="mono gate-id">G2</span><p class="mono when">2035–2060 · conditional</p><div class="gate-copy"><h3>Prove integrated systems near home</h3><p>Run multi-year habitat and repair trials. Demonstrate autonomous flight, navigation and data return.</p></div></li>
+        <li class="gate"><span class="mono gate-id">G3</span><p class="mono when">2060–2100 · illustrative</p><div class="gate-copy"><h3>Launch robotic reconnaissance</h3><p>Verify a flight profile and data link. Use actual route and target observations to decide whether a stopped mission proceeds.</p></div></li>
+        <li class="gate"><span class="mono gate-id">G4</span><p class="mono when">After G1–G3</p><div class="gate-copy"><h3>Stop a robotic seed</h3><p>Brake and capture a useful payload. Demonstrate local power, prospecting, construction and recovery before a crew commits.</p></div></li>
+        <li class="gate"><span class="mono gate-id">G5</span><p class="mono when">Undated</p><div class="gate-copy"><h3>Verify an independent human settlement</h3><p>Observe protected habitation, food and nutrient cycles, qualified local manufacturing and recovery during an interruption of Earth support.</p></div></li>
+        <li class="gate"><span class="mono gate-id">G6</span><p class="mono when">Undated</p><div class="gate-copy"><h3>Replicate in another extrasolar system</h3><p>Qualify a second independent community. Test for shared exposure, supply chains and failure modes across both sites.</p></div></li>
+      </ol>
+      <p class="case-note">The first three windows stage research and launch decisions. Later dates depend on propulsion, capture, human health and settlement gates that remain open.</p>
+    </div>
+  </section>
+
+  <section id="transit">
+    <div class="wrap">
+      <div class="section-heading">
+        <p class="eyebrow">Travel, braking and light-time</p>
+        <h2>What does one flight take?</h2>
+        <p>Compare ideal cruise time and the earliest possible signal back to Earth. At the far end of the trip, stopping a useful payload and keeping it operable are separate engineering requirements.</p>
+      </div>
+      <div class="calc-grid">
+        <form class="card calc-inputs" id="transit-controls">
+          <label for="destination">Destination</label>
+          <select id="destination" disabled>
+            <option value="4.24" selected>Proxima Centauri · 4.24 ly</option>
+            <option value="5.96">Barnard’s Star · 5.96 ly</option>
+            <option value="11">Ross 128 · about 11 ly</option>
+          </select>
+          <label for="speed">Cruise speed</label>
+          <select id="speed" aria-describedby="speed-note" disabled>
+            <option value="voyager">~17 km/s · Voyager scale</option>
+            <option value="0.001">0.001c · sensitivity</option>
+            <option value="0.01">0.01c · sensitivity</option>
+            <option value="0.03">0.03c · sensitivity</option>
+            <option value="0.05" selected>0.05c · sensitivity</option>
+            <option value="0.10">0.10c · sensitivity</option>
+            <option value="0.20">0.20c · Starshot concept</option>
+          </select>
+          <small id="speed-note">Sensitivity case. Capability at useful mass and with braking remains open.</small>
+          <noscript><p>The displayed figures use Proxima Centauri at 0.05c. Interactive recalculation requires JavaScript.</p></noscript>
+        </form>
+        <div class="card">
+          <dl class="metrics" aria-live="polite" aria-atomic="true">
+            <div><dt>Cruise time</dt><dd><span id="cruise-time">84.8</span><small>years</small></dd></div>
+            <div><dt>Earliest signal on Earth</dt><dd><span id="earth-time">89.0</span><small>years from launch</small></dd></div>
+            <div><dt>Cruise energy per tonne</dt><dd><span id="energy">31.3</span><small>TWh</small></dd></div>
+          </dl>
+          <figure class="chart" aria-hidden="true">
+            <div class="chart-row"><div class="bar-track"><span id="cruise-bar" style="width:94.2222%"></span></div></div>
+            <div class="chart-row"><div class="bar-track"><span id="earth-bar" style="width:98.9333%"></span></div></div>
+            <div class="mono axis"><span>Launch · 0</span><span id="axis-limit">90 yr</span></div>
+            <small><span style="color:var(--blue)">■ Cruise</span> &nbsp; <span style="color:var(--mint)">■ Earth receives arrival signal</span></small>
+          </figure>
+          <p class="calc-foot" id="signal-delay">At the destination, light takes 4.24 years one way and 8.48 years round trip.</p>
+        </div>
+      </div>
+      <p class="calc-foot">Cruise = distance ÷ speed. Here c is light speed and a light-year (ly) is the distance light travels in a year. The lower bound uses fixed distances and zero time to accelerate, brake, observe and transmit. Energy is the ideal payload kinetic energy in terawatt-hours, before actual power, efficiency, mass and braking requirements. <a href="https://science.nasa.gov/mission/voyager/voyager-1/">Voyager</a> · <a href="https://arxiv.org/abs/1805.01306">Starshot system model</a></p>
+
+      <h3 class="subheading">What happens when missions must wait for evidence?</h3>
+      <p class="case-note">Illustrative Proxima sequence. A 2070 flyby at 0.20c could return its first signal no earlier than 2095.4. Assume a 2110 stopped robotic launch becomes feasible, a 20-year local robotic trial, evidence sent to Earth and a one-year review before a crew departs. Add a 25-year crewed trial after arrival and wait for its results to reach Earth.</p>
+      <div class="table-wrap" style="margin-top:.85rem" role="region" aria-label="Proxima calendar scenarios" tabindex="0">
+        <table aria-label="Earliest conditional calendar years at Proxima">
+          <thead><tr><th scope="col">Seed and crew cruise</th><th scope="col">Seed arrives</th><th scope="col">Crew arrives</th><th scope="col">Crewed results on Earth</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">0.10c</th><td>2152.4</td><td>2220.0</td><td>2249.3</td></tr>
+            <tr><th scope="row">0.05c</th><td>2194.8</td><td>2304.8</td><td>2334.1</td></tr>
+            <tr><th scope="row">0.01c</th><td>2534.0</td><td>2983.2</td><td>3012.5</td></tr>
+            <tr><th scope="row">Gates stay open</th><td>Undated</td><td>Undated</td><td>Undated</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="calc-foot">Dates express the scenario math in decimal calendar years. Real propulsion and crew viability at the illustrated scales are unknown. Independence takes evidence beyond a fixed number of years.</p>
+
+      <h3 class="subheading">Nearby systems to observe</h3>
+      <div class="target-grid">
+        <article class="card"><h3>Proxima Centauri</h3><span class="mono distance">4.24 ly</span><p>The closest reference route. Proxima b has temperate irradiation around a flare-active star. Measure stellar activity, route conditions and accessible feedstocks.</p><small><a href="https://exoplanetarchive.ipac.caltech.edu/overview/Proxima">NASA archive</a> · <a href="https://arxiv.org/abs/2104.09519">Flare observations</a></small></article>
+        <article class="card"><h3>Barnard’s Star</h3><span class="mono distance">5.96 ly</span><p>Four reported short-period, sub-Earth-mass planets. Search farther out for orbital refuges and accessible resources.</p><small><a href="https://exoplanetarchive.ipac.caltech.edu/overview/GJ-699">NASA archive</a> · <a href="https://doi.org/10.1093/mnras/stag1207">System study</a></small></article>
+        <article class="card"><h3>Ross 128</h3><span class="mono distance">~11 ly</span><p>A relatively quiet red dwarf with a detected planet that receives potentially temperate irradiation. Longer range raises the travel and communications burden.</p><small><a href="https://www.eso.org/public/archives/releases/sciencepapers/eso1736/eso1736a.pdf">Discovery paper</a></small></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="unlock-section" id="unlocks">
+    <div class="wrap">
+      <div class="section-heading">
+        <p class="eyebrow">Research and funding</p>
+        <h2>Fund the tests that change a decision.</h2>
+        <p>Illustrative allocation of 100 early research units. In a hypothetical $10 million tranche, each unit represents $100,000. Real award sizes depend on proposals, partners and facilities.</p>
+      </div>
+      <div class="funding">
+        <article class="card fund"><strong class="mono">28%</strong><div><h3>Habitability and closure</h3><p>Measure air, water, food, nutrients, exposure and repair as one system. Expand after imports and recovery are quantified.</p></div></article>
+        <article class="card fund"><strong class="mono">22%</strong><div><h3>Propulsion and braking</h3><p>Compare a fast flyby with a captured payload. Advance designs whose measured flight and braking can scale together.</p></div></article>
+        <article class="card fund"><strong class="mono">17%</strong><div><h3>Local industry and power</h3><p>Go from feedstock to qualified spares. Measure output, energy, heat rejection and restart after failures.</p></div></article>
+        <article class="card fund"><strong class="mono">13%</strong><div><h3>Destinations and hazards</h3><p>Fund observations that would change target ranking, shielding, arrival or alternate-site decisions.</p></div></article>
+        <article class="card fund"><strong class="mono">12%</strong><div><h3>Autonomy and communications</h3><p>Test recovery through long delays and outages. Validate the link budget and data return.</p></div></article>
+        <article class="card fund"><strong class="mono">8%</strong><div><h3>Verification and resilience</h3><p>Independently reproduce critical measurements. Test shared dependencies and preserve evidence for future teams.</p></div></article>
+      </div>
+      <details>
+        <summary>From Star Trek capabilities to experiments</summary>
+        <p>Try rotation for effective gravity, passive shielding and refuge for exposure, and local manufacturing for replacement parts. Compare photon sails and nuclear or electric propulsion at the scale they can actually demonstrate. Fusion propulsion, faster-than-light travel and related concepts need decisive evidence at the relevant capability level. The roadmap can advance under known sublight physics.</p>
+      </details>
+      <details>
+        <summary>What today’s demonstrations establish</summary>
+        <ul>
+          <li>Voyager entered the interstellar medium and reached one light-day from Earth in November 2026. Proxima is 4.24 light-years away. <a href="https://www.nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/">NASA Voyager milestone</a></li>
+          <li>The ISS demonstrated recovery of about 98% of collected water with its brine processor. A settlement also needs air, food, nutrient cycling, spares and a sustained repair capability. <a href="https://www.nasa.gov/missions/station/iss-research/nasa-achieves-water-recovery-milestone-on-international-space-station/">NASA water recovery</a></li>
+          <li>MOXIE made 122 grams of oxygen from the Martian atmosphere across 16 runs. Continuous industrial production would require a separate scale and reliability demonstration. <a href="https://www.jpl.nasa.gov/news/nasas-oxygen-generating-experiment-moxie-completes-mars-mission/">JPL MOXIE results</a></li>
+          <li>NASA’s laser experiment reached 267 Mbps at about 31 million km. Light from Proxima travels about 40 trillion km to Earth. <a href="https://www.jpl.nasa.gov/missions/deep-space-optical-communications-dsoc/">JPL optical communications</a></li>
+        </ul>
+      </details>
+    </div>
+  </section>
+
+  <section id="evidence">
+    <div class="wrap">
+      <div class="section-heading">
+        <p class="eyebrow">Evidence baseline · 27 November 2026</p>
+        <h2>Sources and assumptions</h2>
+        <p>The roadmap uses measured baselines, published models and explicit scenarios. Revisit dates and rankings when new observations, tested payload limits or settlement evidence change a gate.</p>
+      </div>
+      <details open>
+        <summary>Selected primary sources</summary>
+        <ul class="sources-list">
+          <li><a href="https://science.nasa.gov/sun/facts/">NASA · Solar evolution</a></li>
+          <li><a href="https://www.nature.com/articles/s41561-021-00693-5">Ozaki and Reinhard · Future atmospheric oxygen</a></li>
+          <li><a href="https://doi.org/10.1029/2025JD045586">Haqq-Misra and Wolf · Vegetative biosphere</a></li>
+          <li><a href="https://arxiv.org/abs/2210.11622">Brunton et al. · X-ray luminous supernovae</a></li>
+          <li><a href="https://arxiv.org/abs/2504.04522">Munday et al. · Nearby long-horizon progenitor</a></li>
+          <li><a href="https://arxiv.org/abs/1805.01306">Parkin · Starshot system model</a></li>
+          <li><a href="https://arxiv.org/abs/1701.08803">Heller and Hippke · Concept for sail braking</a></li>
+          <li><a href="https://arxiv.org/abs/1608.05284">Hoang et al. · Interstellar dust and gas</a></li>
+          <li><a href="https://science.nasa.gov/astrophysics/programs/habitable-worlds-observatory/">NASA · Habitable Worlds Observatory research</a></li>
+          <li><a href="https://www.nasa.gov/missions/analog-field-testing/chapea/chapea-mission-2-crew-reflects-after-378-days-on-simulated-mars/">NASA · 378-day CHAPEA terrestrial analog</a></li>
+        </ul>
+      </details>
+    </div>
+  </section>
+</main>
+<footer class="wrap">
+  <p>Escape Velocity · Roadmap baseline, November 2026</p>
+  <p>For the companion research and repository map, start at README.md in the project folder.</p>
+</footer>
+<script>
+  const destinationControl = document.getElementById('destination');
+  const speedControl = document.getElementById('speed');
+  const speedOfLight = 299792458;
+  const decimal = new Intl.NumberFormat('en-US', { minimumFractionDigits: 1, maximumFractionDigits: 1 });
+  const signal = new Intl.NumberFormat('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  const whole = new Intl.NumberFormat('en-US');
+
+  function updateTransit() {
+    const distance = Number(destinationControl.value);
+    const selectedSpeed = speedControl.value;
+    const fraction = selectedSpeed === 'voyager' ? 17000 / speedOfLight : Number(selectedSpeed);
+    const cruise = distance / fraction;
+    const receipt = cruise + distance;
+    const scale = 10 ** (Math.ceil(Math.log10(receipt / 2)) - 1);
+    const axisLimit = Math.ceil(receipt / scale) * scale;
+    const restFactor = Math.sqrt(1 - fraction ** 2);
+    const gammaMinusOne = fraction ** 2 / (restFactor * (1 + restFactor));
+    const energy = 1000 * speedOfLight ** 2 * gammaMinusOne / 3.6e15;
+
+    document.getElementById('cruise-time').textContent = decimal.format(cruise);
+    document.getElementById('earth-time').textContent = decimal.format(receipt);
+    document.getElementById('energy').textContent = energy < 0.1 ? energy.toExponential(2) : decimal.format(energy);
+    document.getElementById('signal-delay').textContent = 'At the destination, light takes ' + signal.format(distance) + ' years one way and ' + signal.format(2 * distance) + ' years round trip.';
+    document.getElementById('cruise-bar').style.width = 100 * cruise / axisLimit + '%';
+    document.getElementById('earth-bar').style.width = 100 * receipt / axisLimit + '%';
+    document.getElementById('axis-limit').textContent = whole.format(axisLimit) + ' yr';
+
+    const speedNotes = {
+      voyager: 'Measured speed benchmark. The calculator applies it to a hypothetical stellar route.',
+      '0.20': 'Modeled gram-scale Starshot flyby. Stopping cargo or crew at this speed remains open.'
+    };
+    document.getElementById('speed-note').textContent = speedNotes[selectedSpeed] ||
+      'Sensitivity case. Capability at useful mass and with braking remains open.';
+  }
+
+  destinationControl.addEventListener('change', updateTransit);
+  speedControl.addEventListener('change', updateTransit);
+  updateTransit();
+  destinationControl.disabled = false;
+  speedControl.disabled = false;
+</script>
+</body>
+</html>
