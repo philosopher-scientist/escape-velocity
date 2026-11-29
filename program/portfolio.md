@@ -12,6 +12,8 @@ Prioritize experiments that change a major mission decision, reduce several rout
 | **8** | Independent verification, resilience and governance | Review schedule assumptions, reproduce evidence and test correlated hazards, evidence preservation and program succession. | Fund added validation or reliability study when it could change advancement, cancellation or independence claims. |
 | **100** | **Total** | | |
 
+The component schedule tests where earlier evidence would change a specific mission decision. Its funding analysis applies these six envelopes to the controlling experiments and identifies competing paths that cap the gain. [Critical paths and near-term purchases](../roadmap/schedule/README.md#where-to-put-the-next-research-dollar)
+
 ### Release by evidence
 
 | Checkpoint | Funding decision and required record |

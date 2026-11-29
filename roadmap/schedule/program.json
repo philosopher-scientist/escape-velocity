@@ -1,0 +1,660 @@
+{
+  "teams": {
+    "gao-cost": {
+      "org": "U.S. Government Accountability Office",
+      "project": "Published its 2020 Cost Estimating and Assessment Guide for traceable work breakdown, sensitivity and risk. The guide supplies methods, not an interstellar estimate.",
+      "year": 2020,
+      "status": "precedent",
+      "url": "https://www.gao.gov/assets/gao-20-195g.pdf"
+    },
+    "gao-leo": {
+      "org": "U.S. Government Accountability Office",
+      "project": "Audited the ISS-to-commercial-station transition in June 2026. It documents procurement and service gap decisions, not funding for a century-long mission.",
+      "year": 2026,
+      "status": "precedent",
+      "url": "https://www.gao.gov/products/gao-26-107805"
+    },
+    "nasa-ppc": {
+      "org": "NASA Office of the Chief Financial Officer",
+      "project": "Maintains program planning and control methods for cost, schedule, joint uncertainty and portfolio reviews. Existing practice has no interstellar program data.",
+      "year": 2026,
+      "status": "active",
+      "url": "https://www.nasa.gov/ocfo/ppc-corner/ppc-guidance-documents/"
+    },
+    "nasa-moon-base": {
+      "org": "NASA Moon Base programme and commercial partners",
+      "project": "November 2026 cargo and technology awards exercise requirements, institutional handoff and lunar market procurement. They are first-phase commitments, not completed site continuity.",
+      "year": 2026,
+      "status": "active",
+      "url": "https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-technology-science-projects/"
+    },
+    "iss-oig": {
+      "org": "NASA Office of Inspector General",
+      "project": "The 2024 sustaining-ISS assessment examined services, spares, logistics and risk through 2030. It is a dated audit of a supported programme.",
+      "year": 2024,
+      "status": "precedent",
+      "url": "https://oig.nasa.gov/wp-content/uploads/2024/09/ig-24-020.pdf"
+    },
+    "nist-chain": {
+      "org": "NIST National Cybersecurity Center of Excellence and supply-chain researchers",
+      "project": "Published 2026 NIST IR 8536 on manufacturing traceability. This framework does not itself qualify an independent aerospace sub-tier supplier.",
+      "year": 2026,
+      "status": "precedent",
+      "url": "https://csrc.nist.gov/News/2026/nccoe-releases-nist-ir-8536"
+    },
+    "nist-am": {
+      "org": "NIST Materials Measurement Science",
+      "project": "Active additive-manufacturing qualification develops accepted process, material and part evidence, not an installed independent spare line.",
+      "year": 2026,
+      "status": "active",
+      "url": "https://www.nist.gov/programs-projects/qualification-additive-manufacturing-materials-processes-and-parts"
+    },
+    "acq-data-rights": {
+      "org": "U.S. federal acquisition agencies",
+      "project": "The federal Rights in Data clause illustrates contractual control of technical data. Applicability and rights have to be negotiated for the actual parties and procurement.",
+      "year": 2026,
+      "status": "precedent",
+      "url": "https://www.acquisition.gov/far/52.227-14"
+    },
+    "wb-resilience": {
+      "org": "World Bank and Mexico's disaster risk institutions",
+      "project": "In October 2026 the World Bank approved a resilience operation with a contingent financing mechanism. It informs correlated-loss stress design, not underwriting across light-years.",
+      "year": 2026,
+      "status": "active",
+      "url": "https://www.worldbank.org/en/news/press-release/2026/10/21/world-bank-approves-us-500-million-to-strengthen-mexico-resilience-to-disasters"
+    },
+    "bis-recovery": {
+      "org": "CPMI and IOSCO at the Bank for International Settlements",
+      "project": "The recovery report sets out financial-infrastructure recovery and allocating uncovered losses. It is a terrestrial governance precedent.",
+      "year": 2017,
+      "status": "precedent",
+      "url": "https://www.bis.org/publications/recovery-financial-market-infrastructures-final-report"
+    },
+    "iga-precedent": {
+      "org": "ISS partner governments and space agencies",
+      "project": "The 1998 agreement distributes jurisdiction, authority and ownership on a partnered station. It has continuous terrestrial state and ground support.",
+      "year": 1998,
+      "status": "precedent",
+      "url": "https://www.jaxa.jp/library/space_law/chapter_4/4-2-2-16/index_e.html"
+    },
+    "unoosa-register": {
+      "org": "United Nations Office for Outer Space Affairs",
+      "project": "Current registration practice resources support notifications and roles for space objects. They do not authorize de facto extrasolar jurisdiction.",
+      "year": 2026,
+      "status": "active",
+      "url": "https://www.unoosa.org/oosa/en/spaceobjectregister/resources/index.html"
+    },
+    "cospar-policy": {
+      "org": "COSPAR Planetary Protection Panel",
+      "project": "Active panel published a revised policy in 2026 and maintains the technical process for covered missions. Site-specific authority in long isolation is unresolved.",
+      "year": 2026,
+      "status": "active",
+      "url": "https://cosparhq.cnes.fr/cospar-policy-on-planetary-protection/"
+    },
+    "wfp-innovation": {
+      "org": "World Food Programme Innovation Accelerator",
+      "project": "Published 2026 strategy and works on allocating assistance across changing terrestrial needs. Its operations depend on outside funding, replenishment and networks.",
+      "year": 2026,
+      "status": "active",
+      "url": "https://www.wfp.org/innovation"
+    },
+    "wfp-blocks": {
+      "org": "World Food Programme",
+      "project": "Building Blocks is an operating humanitarian-assistance coordination and settlement platform. Current use is neither offline autonomous exchange nor space evidence.",
+      "year": 2026,
+      "status": "active",
+      "url": "https://www.wfp.org/innovation"
+    },
+    "pds-nodes": {
+      "org": "NASA Planetary Data System",
+      "project": "An active multi-node preservation program uses PDS4 data and documentation standards. It does not transfer workshop skills or civil authority.",
+      "year": 2026,
+      "status": "active",
+      "url": "https://pds.nasa.gov/datastandards/documents/"
+    },
+    "unesco-memory": {
+      "org": "UNESCO Memory of the World Programme",
+      "project": "Maintains the International Register and documentary-heritage practice. The programme provides a terrestrial custody model rather than lawful interstellar consent.",
+      "year": 2025,
+      "status": "active",
+      "url": "https://www.unesco.org/en/memory-world/register"
+    },
+    "esa-concordia": {
+      "org": "ESA and Concordia polar-station operators",
+      "project": "The 2026 winter programme offers concrete isolation and duty-transfer practice. Successor teams receive Earth-produced tooling and instructions.",
+      "year": 2026,
+      "status": "active",
+      "url": "https://blogs.esa.int/concordia/2026/11/26/one-winter-five-experiments/"
+    },
+    "voyager-power": {
+      "org": "NASA and Jet Propulsion Laboratory Voyager operations",
+      "project": "Voyager continues to operate into late 2026 using reduced instrument loads and intervention from Earth. It offers measured small-vehicle aging, not crew-scale restart and supply.",
+      "year": 2026,
+      "status": "active",
+      "url": "https://www.jpl.nasa.gov/news/nasas-voyager-1-conserves-power-resolves-brief-communications-pause/"
+    },
+    "sr1-power": {
+      "org": "NASA and U.S. Department of Energy SR-1 Freedom team",
+      "project": "The November 2026 architecture milestone advances a near-term fission-electric interplanetary demonstrator. It is design progress with no relevant end-of-life flight measurement.",
+      "year": 2026,
+      "status": "active",
+      "url": "https://www.nasa.gov/general/nasa-locks-in-sr1-freedom-mission-architecture/"
+    },
+    "saffire-closed": {
+      "org": "NASA Glenn and spacecraft fire research collaborators",
+      "project": "The completed 2024 Saffire programme tested uncrewed cargo spacecraft. It supplies hazards and instrumentation evidence, not occupied automatic recovery.",
+      "year": 2024,
+      "status": "precedent",
+      "url": "https://www.nasa.gov/centers-and-facilities/glenn/flame-burns-out-on-nasas-long-running-spacecraft-fire-experiment/"
+    },
+    "nasa-toxicology": {
+      "org": "NASA Johnson Space Center spacecraft toxicology programme",
+      "project": "Supports NASA occupied-cabin air hazard analysis and technical review. It does not qualify independent compartment reentry or certify settlement exposure.",
+      "year": 2026,
+      "status": "active",
+      "url": "https://www.nasa.gov/directorates/esdmd/hhp/toxicology-analysis-of-spacecraft/"
+    },
+    "lss-ground": {
+      "org": "NASA Lunar-Mars Life Support Test Project",
+      "project": "A 91-day occupied ground test provided data on working reserves and integrated loops. It did not demonstrate long-duration replenishment after multiple emergencies.",
+      "year": 1998,
+      "status": "precedent",
+      "url": "https://saemobilus.sae.org/papers/biological-physical-chemical-life-support-systems-integration-results-lunar-mars-life-support-phase-iii-test-981708"
+    },
+    "starshot-model": {
+      "org": "Kevin Parkin and Breakthrough Starshot research",
+      "project": "Published a theoretical sail architecture benchmark for a light fast flyby. It does not supply heavy payload or stopped-arrival evidence.",
+      "year": 2018,
+      "status": "precedent",
+      "url": "https://arxiv.org/abs/1805.01306"
+    },
+    "photon-capture": {
+      "org": "René Heller and Michael Hippke",
+      "project": "Published a model of photon-assisted flyby and deceleration for very light sails. It neither qualifies crew transport nor demonstrates arrival.",
+      "year": 2017,
+      "status": "precedent",
+      "url": "https://arxiv.org/abs/1701.08803"
+    },
+    "dsoc": {
+      "org": "NASA Jet Propulsion Laboratory and Deep Space Optical Communications partners",
+      "project": "The completed laser communications technology demonstration returned test data at interplanetary distances. It did not receive real stellar encounter science.",
+      "year": 2025,
+      "status": "precedent",
+      "url": "https://www.jpl.nasa.gov/news/nasas-deep-space-communications-demo-exceeds-project-expectations/"
+    },
+    "dsn": {
+      "org": "NASA Jet Propulsion Laboratory Deep Space Network",
+      "project": "Added Goldstone Deep Space Station 23 in 2026 as part of active radio network operations. RF operations offer a facility-handoff precedent; they do not qualify a stellar optical downlink.",
+      "year": 2026,
+      "status": "active",
+      "url": "https://www.nasa.gov/technology/space-comms/deep-space-network/new-next-gen-dish-adds-muscle-to-nasas-deep-space-network/"
+    },
+    "moon-arch": {
+      "org": "NASA Exploration Systems Development Mission Directorate",
+      "project": "Maintains the Moon to Mars architecture decision process and inputs to flight and operating readiness. Human-flight requirements in this work do not establish a stellar trip.",
+      "year": 2026,
+      "status": "active",
+      "url": "https://www.nasa.gov/architecture-definition/"
+    }
+  },
+  "checks": {
+    "P01.1": {
+      "floor": [
+        2028,
+        2030,
+        2035
+      ],
+      "lag": 1,
+      "basis": "This can finish as a traceable independent estimate with current estimating methods. Allow a residual reconciliation and review cycle after all candidate architectures have common delivery definitions.",
+      "teams": [
+        "gao-cost",
+        "nasa-ppc"
+      ],
+      "match": "direct",
+      "research": "Fund one equivalent technical and procurement work breakdown for all alternatives with supplier-independent price and uncertainty review."
+    },
+    "P01.2": {
+      "floor": [
+        2029,
+        2032,
+        2037
+      ],
+      "lag": 1,
+      "basis": "Model committed obligations through delayed feedback after the technical estimate is stable. Validation needs time and supplier records through at least one correlated delay and cancellation scenario.",
+      "teams": [
+        "gao-leo",
+        "nasa-ppc"
+      ],
+      "match": "related",
+      "research": "Build independent scenarios with payroll, receiver access, assets on standby, correlated supply risks and decisions still possible after cancellation."
+    },
+    "P02.1": {
+      "floor": [
+        2029,
+        2033,
+        2041
+      ],
+      "lag": 0,
+      "basis": "Current Earth programmes permit an enforceability and custody exercise for real assets. The schedule depends mainly on cross-institution approvals and willingness to allocate access.",
+      "teams": [
+        "gao-leo",
+        "iss-oig"
+      ],
+      "match": "related",
+      "research": "Contract an actual successor-access rehearsal covering essential physical assets, licensed receiver access and verified authority after sponsor loss."
+    },
+    "P02.2": {
+      "floor": [
+        2030,
+        2035,
+        2044
+      ],
+      "lag": 0,
+      "basis": "A funded programme interruption simulation can establish a finite conditional draw window. Durable long-term funding and intergenerational commitments remain separate.",
+      "teams": [
+        "gao-leo",
+        "wb-resilience"
+      ],
+      "match": "related",
+      "research": "Stress audited operating balances with one sponsor gone and verify draw authority for an independently funded minimum service level."
+    },
+    "P02.3": {
+      "floor": [
+        2029,
+        2033,
+        2041
+      ],
+      "lag": 0,
+      "basis": "A known small program and putative successor can run complete minimum duty cycles early. Adding several institutions and protected operations lengthens the test.",
+      "teams": [
+        "esa-concordia",
+        "gao-leo"
+      ],
+      "match": "related",
+      "research": "Pay for staffed successor teams and a handover exercise with original managers unreachable; repeat it after a real reorganization where lawful."
+    },
+    "P03.1": {
+      "floor": [
+        2029,
+        2033,
+        2040
+      ],
+      "lag": 0,
+      "basis": "Existing procurement frameworks can support a high-risk supplier tree now. Lower-tier disclosure and available independent fixtures are the bottlenecks.",
+      "teams": [
+        "nist-chain",
+        "iss-oig"
+      ],
+      "match": "direct",
+      "research": "Prioritize components that interrupt multiple essential services and commission independently checked sub-tier, test-fixture and input maps."
+    },
+    "P03.2": {
+      "floor": [
+        2030,
+        2035,
+        2043
+      ],
+      "lag": 1,
+      "basis": "After provenance mapping, relief operators need recognized rights and a tested, accessible data package. Contract approvals dominate the slow case.",
+      "teams": [
+        "acq-data-rights",
+        "iss-oig"
+      ],
+      "match": "related",
+      "research": "Fund negotiated technical-data, diagnostics and fixture access for critical assets and witnessed exercise of an agreed manufacture or repair path."
+    },
+    "P03.3": {
+      "floor": [
+        2033,
+        2039,
+        2050
+      ],
+      "lag": 2,
+      "basis": "Qualification and installed duty evidence follow lower-tier tracing and supplier selection. A second catalog listing cannot accelerate life or independent replacement tests.",
+      "teams": [
+        "nist-am",
+        "nist-chain"
+      ],
+      "match": "direct",
+      "research": "Buy representative replacement lots and shared-cause challenge cases spanning sub-tier supply, tools and software. Declare finite cover if no genuine alternate qualifies."
+    },
+    "P03.4": {
+      "floor": [
+        2030,
+        2034,
+        2042
+      ],
+      "lag": 0,
+      "basis": "Representative tracked inventory and bench installation support a seeded defect exercise. Include several part classes and operating interfaces before generalizing.",
+      "teams": [
+        "nist-chain",
+        "nist-am"
+      ],
+      "match": "direct",
+      "research": "Fund installed-lot provenance and an independent quarantine/replacement drill that preserves essential service and checks whether any repaired unit is still affected."
+    },
+    "P04.1": {
+      "floor": [
+        2029,
+        2034,
+        2042
+      ],
+      "lag": 0,
+      "basis": "Disputed-loss scenarios and contract role tests can be run using current institutions. Binding allocation for a given mission needs separately authorized parties and reserves.",
+      "teams": [
+        "bis-recovery",
+        "wb-resilience"
+      ],
+      "match": "related",
+      "research": "Buy jointly reviewed scenario cases assigning uninsured risk, explicit cancellation authority and defined exposure after relevant term limits."
+    },
+    "P04.2": {
+      "floor": [
+        2031,
+        2036,
+        2045
+      ],
+      "lag": 1,
+      "basis": "A complete exercise follows agreement on who bears losses. Reconcile simultaneous demands, draw access and cancellation decisions with working controls.",
+      "teams": [
+        "wb-resilience",
+        "bis-recovery"
+      ],
+      "match": "related",
+      "research": "Exercise contingent funds with concurrent losses and delayed reimbursement. Validate which services can continue or wind down without drawing unsupported balances."
+    },
+    "P05.1": {
+      "floor": [
+        2029,
+        2034,
+        2044
+      ],
+      "lag": 0,
+      "basis": "Earth-side scenarios and provisional site agreements are feasible before flight. Durable binding interstellar jurisdiction depends on actual states, institutions and recognition.",
+      "teams": [
+        "iga-precedent",
+        "unoosa-register"
+      ],
+      "match": "related",
+      "research": "Fund independent policy and legal review of roles around registration, mission asset control, emergency authority and transition after sponsor change."
+    },
+    "P05.2": {
+      "floor": [
+        2031,
+        2037,
+        2047
+      ],
+      "lag": 1,
+      "basis": "After applicable role agreements, use a delayed-command decision rehearsal before contact. Site-specific orders and evidence remain conditional on the actual mission.",
+      "teams": [
+        "cospar-policy",
+        "nasa-moon-base"
+      ],
+      "match": "related",
+      "research": "Test a standing hold under delayed consultation, custody of environment evidence and a transparent, independently reviewed permission to resume."
+    },
+    "P06.1": {
+      "floor": [
+        2029,
+        2034,
+        2043
+      ],
+      "lag": 0,
+      "basis": "Basic physical inventory trials can be completed early. The reference estimate allows observed consumption, reserves, labor variation and third-party audit in an isolated analog.",
+      "teams": [
+        "wfp-innovation"
+      ],
+      "match": "related",
+      "research": "Pilot a single audited model tying real stock availability, expiration, capacity and commitments to observed results through a staged shortage."
+    },
+    "P06.2": {
+      "floor": [
+        2030,
+        2036,
+        2045
+      ],
+      "lag": 1,
+      "basis": "After a working physical ledger, an independent mock review can verify whether an upheld appeal really changes allocations. Institutions and protected minimums require local legitimacy.",
+      "teams": [
+        "wfp-innovation",
+        "iga-precedent"
+      ],
+      "match": "related",
+      "research": "Co-design service minima and appeals with accessible civilian participation, and exercise a real simulated override under constrained stock and staffing."
+    },
+    "P06.3": {
+      "floor": [
+        2029,
+        2034,
+        2042
+      ],
+      "lag": 0,
+      "basis": "Conditional ground qualification for an offline exchange or credit option. Existing humanitarian execution does not establish disconnected operation or describe an obligatory financial system.",
+      "teams": [
+        "wfp-blocks"
+      ],
+      "match": "related",
+      "research": "Test two genuinely disconnected settlement authorities restoring agreed records under contested and duplicate cases, using synthetic identities and approved data handling."
+    },
+    "P07.1": {
+      "floor": [
+        2028,
+        2032,
+        2040
+      ],
+      "lag": 0,
+      "basis": "With named custodians, an offline archive access and retention exercise fits a short interval. Preserving authority over actual generations remains unproven.",
+      "teams": [
+        "pds-nodes",
+        "unesco-memory"
+      ],
+      "match": "direct",
+      "research": "Arrange actual parallel custody and access agreements and fund a no-original-institution audit of reference material ownership and provenance."
+    },
+    "P07.2": {
+      "floor": [
+        2030,
+        2036,
+        2046
+      ],
+      "lag": 0,
+      "basis": "Two independent groups can run a physical learning-transfer test once equipment, reference results and teachers are available. Practice and qualified manufacturing fixtures dominate the reference case.",
+      "teams": [
+        "esa-concordia",
+        "pds-nodes"
+      ],
+      "match": "related",
+      "research": "Fund blind reconstruction and a second-generation teaching transfer of a critical maintenance process with missing original staff and substitute tooling."
+    },
+    "P07.3": {
+      "floor": [
+        2029,
+        2034,
+        2044
+      ],
+      "lag": 0,
+      "basis": "The prototype is terrestrial cultural stewardship and continuity with synthetic or authorized material. Actual independent continuity across generations needs separate evidence.",
+      "teams": [
+        "unesco-memory"
+      ],
+      "match": "direct",
+      "research": "Support consent-aware deposit and independent successor access, corrections and portability for representative cultural and civic collections."
+    },
+    "P08.1": {
+      "floor": [
+        2045,
+        2060,
+        2090
+      ],
+      "lag": 0,
+      "basis": "Estimate is conditional on choosing a credible source early and proving an end-of-life prototype configuration at declared test loads. Mission-length aging and true crew-scale stellar capability remain open.",
+      "teams": [
+        "voyager-power",
+        "sr1-power"
+      ],
+      "match": "direct",
+      "research": "Fund loaded integrated conversion and storage endurance apparatus, independent ordinary versus accelerated aging, and explicit withheld reserve-load cases."
+    },
+    "P08.2": {
+      "floor": [
+        2040,
+        2055,
+        2085
+      ],
+      "lag": 0,
+      "basis": "A representative isolated dark-start test can finish before full-duration evidence if the operating configuration is available. Load coordination and acceptable independent power paths drive the spread.",
+      "teams": [
+        "sr1-power",
+        "voyager-power"
+      ],
+      "match": "related",
+      "research": "Develop independent restart energy and controls and repeat fault-isolating load recovery for habitation and navigation together under externally witnessed venue conditions."
+    },
+    "P09.1": {
+      "floor": [
+        2031,
+        2036,
+        2048
+      ],
+      "lag": 0,
+      "basis": "Unoccupied fire and chamber data constrain an early integrated safe ground analog. Test isolation and refuge continuity at realistic equipment load.",
+      "teams": [
+        "saffire-closed",
+        "nasa-toxicology"
+      ],
+      "match": "related",
+      "research": "Buy an integrated civil safety exercise with inert indicators, independent refuge and measured reserves through loaded fault scenarios."
+    },
+    "P09.2": {
+      "floor": [
+        2033,
+        2040,
+        2054
+      ],
+      "lag": 1,
+      "basis": "After working containment and qualified independent measurements, complete a reoccupation exercise with more than one possible latent exposure case. The bound applies to the proof facility.",
+      "teams": [
+        "nasa-toxicology",
+        "saffire-closed"
+      ],
+      "match": "related",
+      "research": "Separate recovery operators from reoccupation authority and fund a blinded rejection/approval test with reviewable release limits and physical measurements."
+    },
+    "P09.3": {
+      "floor": [
+        2035,
+        2044,
+        2059
+      ],
+      "lag": 0,
+      "basis": "Repeat recovery of a bounded test facility can finish without observing stellar operations. Renewal of critical consumables and physically separate emergency stocks determine delay.",
+      "teams": [
+        "lss-ground",
+        "nasa-moon-base"
+      ],
+      "match": "related",
+      "research": "Require two independently evidenced recovery cycles, tracking actual stock use and replenishment. Invest in alternate qualified supplies or certify limits on repetitions."
+    },
+    "P10.1": {
+      "floor": null,
+      "lag": 0,
+      "basis": "No defensible date for a positive installed heavy-payload route under both acceleration and braking constraints. After credible vehicle and arrival inputs exist, an independently reviewed comparable ledger could take 1–3 years.",
+      "teams": [
+        "starshot-model",
+        "photon-capture"
+      ],
+      "match": "related",
+      "research": "Fund independently reproducible delivery and installed mass, life and multiphase budgets for a civil candidate. Stop pursuing cases whose margins cannot close."
+    },
+    "P10.2": {
+      "floor": null,
+      "lag": 1,
+      "basis": "A precursor can provide regime-limited measurements, but a date is unsupported for evidence that heavy transport actually scales. After an independently instrumented representative precursor finishes, allow roughly 1–4 years for validation and the decision about further flight data.",
+      "teams": [
+        "nasa-moon-base",
+        "sr1-power"
+      ],
+      "match": "related",
+      "research": "Fund credible measured subsystem coupling, multiple safe regime-specific precursors and an independent disposition of extrapolation errors and excluded ranges."
+    },
+    "P10.3": {
+      "floor": null,
+      "lag": 1,
+      "basis": "A crew burden requires credible capture, in-system crew tests and representative installed margins. Allow at least one crew-equivalent qualification cycle plus 1–3 years of independent review once relevant evidence exists.",
+      "teams": [
+        "moon-arch"
+      ],
+      "match": "related",
+      "research": "Develop jointly measured crew burden, refuge, thermal and medical limits. Treat a cargo performance demonstration as a different load case."
+    },
+    "P11.1": {
+      "floor": null,
+      "lag": 0,
+      "basis": "Actual encounter and receipt are undated. As a geometry example, 4.24 light-years at 0.20c implies 21.2 years cruise and 4.24 years signal travel. That is a lower bound of 25.44 years after launch before acquisition, transfer and validation.",
+      "teams": [
+        "dsoc",
+        "starshot-model"
+      ],
+      "match": "related",
+      "research": "Fund precursor reliability, transparent calibration and delivery of a minimum science product. Do not mistake an interplanetary communications demonstration for a stellar observation."
+    },
+    "P11.2": {
+      "floor": [
+        2031,
+        2037,
+        2050
+      ],
+      "lag": 1,
+      "basis": "A technical and institutional alternate-facility exercise can occur on Earth with compatible test optics. Assign and verify custody first, then allow a campaign to actually receive, decode and release the required test data.",
+      "teams": [
+        "dsn",
+        "dsoc"
+      ],
+      "match": "related",
+      "research": "Fund physically independent receiving opportunities, compatible receivers and repeated real decoding and custody transfer at representative signal and timing limits."
+    },
+    "P11.3": {
+      "floor": null,
+      "lag": 1,
+      "basis": "Requires an actual stellar science product. After validated data receipt, allow 1–3 years for independent inference and a seed commitment review. Low signal or conflicting measurements can require a longer series or no commitment.",
+      "teams": [
+        "pds-nodes",
+        "dsoc"
+      ],
+      "match": "related",
+      "research": "Define a seed decision margin and minimum science before launch, then fund independent reconstruction and an explicit hold when observations cannot distinguish options."
+    },
+    "P12.1": {
+      "floor": null,
+      "lag": 1,
+      "basis": "Only meaningful after independently received site commissioning results. Allow roughly 1–3 years to adjudicate current evidence after receipt, contingent on aging, verified production or refuge assumptions, and updated observations.",
+      "teams": [
+        "nasa-moon-base",
+        "moon-arch"
+      ],
+      "match": "related",
+      "research": "Demonstrate independent Mars-class or lunar readiness certificate rejection on incomplete and stale telemetry. Buy actual site observation and validation before any stellar passenger decision."
+    },
+    "P12.2": {
+      "floor": null,
+      "lag": 1,
+      "basis": "The actual crew release depends on qualified heavy crew transport, hazard evidence and an operable destination. A rehearsal can run earlier; reserve 1–3 years of independent review and updated decisions before a qualified departure if conditions support it.",
+      "teams": [
+        "moon-arch"
+      ],
+      "match": "related",
+      "research": "Protect a separate passenger release authority with enforceable hold power, site-specific health evidence, accessible recovery and cargo/crew case separation. Treat remaining developmental gaps as independent constraints."
+    },
+    "P12.3": {
+      "floor": null,
+      "lag": 0,
+      "basis": "Actual extrasolar occupancy and local authorizing institutions are undated. At least one complete local service cycle after transfer is needed to distinguish ongoing civic and utility operation from installation alone.",
+      "teams": [
+        "iga-precedent",
+        "nasa-moon-base"
+      ],
+      "match": "related",
+      "research": "Rehearse remote-to-resident handover in safer settings, including lawful delegated operations, accessible civil remedies and independent local control after Earth-contact loss."
+    }
+  }
+}

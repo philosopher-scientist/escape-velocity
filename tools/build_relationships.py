@@ -5,6 +5,7 @@ import json
 from pathlib import Path
 import sys
 
+from critical_paths import attach
 from component_audit import audit_panel, read_audit
 from timeline_data import CATALOG, ROOT, VOLUMES, read_catalog, require
 
@@ -66,15 +67,17 @@ def build():
     records = read_catalog()
     relations = read_relations(records)
     audit = read_audit(records)
-    payload = {"volumes": VOLUMES, "records": list(records.values()), "relations": relations,
+    schedule = attach(records, audit)
+    payload = {"scheduleCards": audit.schedule, "volumes": VOLUMES, "records": list(records.values()), "relations": relations,
                "blockers": list(audit.components.values()), "reviews": audit.reviews,
                "sourceLabels": audit.citations}
     raw = json.dumps(payload, ensure_ascii=False, separators=(",", ":")).replace("<", r"\u003c")
     page = (HERE / "relationship.html.in").read_text()
     replacements = {
-        "STYLE": (HERE / "relationship.css").read_text(),
+        "SCHEDULE": schedule,
+        "STYLE": (HERE / "relationship.css").read_text() + (HERE / "schedule.css").read_text(),
         "MAP_JS": (HERE / "relationship-map.js").read_text(),
-        "APP_JS": (HERE / "relationship.js").read_text(),
+        "APP_JS": (HERE / "schedule.js").read_text() + (HERE / "relationship.js").read_text(),
         "PAYLOAD": raw,
         "COUNT": str(len(records)),
         "PREREQUISITES": str(sum(len(row["prerequisites"]) for row in records.values())),

@@ -222,6 +222,14 @@
         const gutterX = rail + 3 * typesInOrder.indexOf(type);
         const joinY = y + 5 + index * 4;
         const line = makeEdge(`M${port} ${y + 1} V${joinY} H${gutterX} V${targetY} H${targetX}`, type, 1.7, .86);
+        if (document.getElementById("kind").value === "schedule") {
+          const k = card.dataset.rmTarget, center = hub.dataset.rmFocused;
+          if (window.scheduleView.drivingLink(k,center) || window.scheduleView.drivingLink(center,k)) {
+            line.setAttribute("stroke","#ebc385");
+            line.setAttribute("stroke-width","3");
+            line.dataset.driving = "true";
+          }
+        }
         if (types[type].directed) {
           line.setAttribute(direction === "incoming" ? "marker-start" : "marker-end", `url(#${id}-${type})`);
         }
@@ -276,6 +284,7 @@
         page += by;
         renderCards();
         updatePager();
+        window.scheduleView.refreshMarks();
         if (control.disabled) fallback.focus();
       }
       previous.addEventListener("click", () => changePage(-1, previous, next));

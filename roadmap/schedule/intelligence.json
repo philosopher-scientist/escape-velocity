@@ -1,0 +1,673 @@
+{
+  "teams": {
+    "aegis": {
+      "org": "NASA JPL AEGIS autonomous instrument operations",
+      "project": "Reported four years of autonomous science target selection on Mars and extension plans. Strong local-system precedent without fast encounter, sparse downlink or complete discarded-observation audit.",
+      "year": 2022,
+      "status": "precedent",
+      "url": "https://ntrs.nasa.gov/citations/20220001538"
+    },
+    "apl": {
+      "org": "Johns Hopkins Applied Physics Laboratory-led Interstellar Probe study",
+      "project": "Published a conventional outer-heliosphere mission, power and communications design around 7 AU per year in the representative trajectory. A concept study with no committed flight or stellar capture.",
+      "year": 2023,
+      "status": "precedent",
+      "url": "https://link.springer.com/article/10.1007/s11214-022-00943-x"
+    },
+    "armadas": {
+      "org": "NASA Automated Reconfigurable Mission Adaptive Digital Assembly Systems",
+      "project": "Reported ground work on robot-assembled modular structures. It does not establish space-qualified multi-provider utility interfaces or full integrated commissioning.",
+      "year": 2025,
+      "status": "precedent",
+      "url": "https://ntrs.nasa.gov/citations/20250002322"
+    },
+    "bennu": {
+      "org": "NASA Goddard OSIRIS-REx Bennu mission",
+      "project": "Used orbital and close-up survey data to qualify a sampling site and returned material. Site sampling did not verify permanent extraction yield or crew refuge.",
+      "year": 2023,
+      "status": "precedent",
+      "url": "https://science.nasa.gov/mission/osiris-rex/in-depth/"
+    },
+    "chandra": {
+      "org": "Chandra and multi-mission X-ray supernova study",
+      "project": "Estimated X-ray atmospheric risk from published observations of selected nearby supernovae. It did not evaluate moving settlement pairs or prove a universal hazard range.",
+      "year": 2023,
+      "status": "precedent",
+      "url": "https://arxiv.org/abs/2210.11622"
+    },
+    "dsac": {
+      "org": "NASA JPL Deep Space Atomic Clock demonstrator",
+      "project": "Flew a precision clock and analyzed stability in Earth orbit. It does not qualify cruise-length clock outages or drift in a far terminal environment.",
+      "year": 2021,
+      "status": "precedent",
+      "url": "https://www.jpl.nasa.gov/missions/deep-space-atomic-clock-dsac/"
+    },
+    "dsnet": {
+      "org": "NASA JPL Deep Space Network",
+      "project": "Operates and publicly reports activity across its ground system. Routine operational handoffs do not prove authority succession after lost institutions or independent reconstruction over light-years.",
+      "year": 2026,
+      "status": "active",
+      "url": "https://www.jpl.nasa.gov/deep-space-network-now/"
+    },
+    "dsoc": {
+      "org": "NASA JPL Deep Space Optical Communications",
+      "project": "Completed optical uplink and downlink flight trials. Peak rate and greatest range were separate tests at Solar System distances, well short of a stellar photon budget.",
+      "year": 2025,
+      "status": "precedent",
+      "url": "https://www.jpl.nasa.gov/news/nasas-deep-space-communications-demo-exceeds-project-expectations/"
+    },
+    "firefly": {
+      "org": "Firefly Aerospace Blue Ghost Mission 1",
+      "project": "Reported orbit-to-Moon landing and surface payload operations on the completed first mission. This is a low-gravity uncrewed delivery precedent with no simulated degraded descent recovery claim.",
+      "year": 2025,
+      "status": "precedent",
+      "url": "https://fireflyspace.com/news/blue-ghost-mission-1-live-updates/"
+    },
+    "gaia-dpac": {
+      "org": "ESA and Gaia Data Processing and Analysis Consortium",
+      "project": "Announced the December 2 Data Release 4 rollout after spacecraft observing ended in 2025. Active work is processing and publication, rather than new spacecraft observations.",
+      "year": 2026,
+      "status": "active",
+      "url": "https://www.esa.int/media/about-us/directorates/science/watch-live-gaia-s-biggest-data-release-yet"
+    },
+    "gasel": {
+      "org": "Gaia Data Release 3 selection-function investigators",
+      "project": "Published empirical completeness inference from Gaia DR3. It does not complete the mission's local progenitor or site-pair hazard inventory.",
+      "year": 2023,
+      "status": "precedent",
+      "url": "https://arxiv.org/abs/2208.09335"
+    },
+    "hpsc": {
+      "org": "NASA JPL and Microchip High Performance Spaceflight Computing",
+      "project": "Reported thermal, vibration and radiation testing of next-generation chips. Project qualification does not cover all aging mechanisms or mission recovery on dissimilar hardware.",
+      "year": 2025,
+      "status": "active",
+      "url": "https://www.jpl.nasa.gov/news/hello-universe-nasas-next-gen-space-processor-undergoes-testing/"
+    },
+    "hwo": {
+      "org": "NASA Habitable Worlds Observatory technology maturation",
+      "project": "Organizes technology maturation toward a proposed direct-imaging observatory. It has no flight atmosphere sample and does not establish a mission launch date.",
+      "year": 2026,
+      "status": "active",
+      "url": "https://science.nasa.gov/astrophysics/programs/physics-of-the-cosmos/community/hwo-uv-vis-technology-maturation-study/"
+    },
+    "imap": {
+      "org": "NASA IMAP and University of Colorado Boulder IDEX",
+      "project": "Operational spacecraft released science observations including from the Interstellar Dust Experiment. Its near-Earth measurements do not sample an unfiltered stellar route.",
+      "year": 2026,
+      "status": "active",
+      "url": "https://science.nasa.gov/blogs/imap/2026/08/07/nasas-imap-mission-releases-new-data-from-7-science-instruments/"
+    },
+    "iss-service": {
+      "org": "NASA ISS robotic module replacement",
+      "project": "Completed robotic electrical unit replacement, restoring station power. The worksite had known fixtures and Earth support.",
+      "year": 2019,
+      "status": "precedent",
+      "url": "https://www.nasa.gov/blogs/spacestation/2019/05/02/robotics-work-successful-station-returned-to-full-power/"
+    },
+    "local-model": {
+      "org": "NASA Models and Simulations Technical Standard team",
+      "project": "Issued a credibility standard covering sensitivity, uncertainty and verification evidence. A standard is qualification precedent rather than a project that solves any civil interstellar model.",
+      "year": 2024,
+      "status": "precedent",
+      "url": "https://standards.nasa.gov/node/263"
+    },
+    "mars-custody": {
+      "org": "NASA Perseverance and Johnson curation teams",
+      "project": "Publishes sample records and accounts for in-mission witness tube controls. The Mars procedure does not authorize irreversible work on an extrasolar destination.",
+      "year": 2026,
+      "status": "active",
+      "url": "https://science.nasa.gov/mission/mars-2020-perseverance/mars-rock-samples/"
+    },
+    "nepp": {
+      "org": "NASA Goddard Electronic Parts and Packaging radiation testing",
+      "project": "Published a compendium of current radiation-effects tests on electronic devices. It does not establish ordinary-aging equivalence or system-level common-cause failure coverage.",
+      "year": 2026,
+      "status": "active",
+      "url": "https://ntrs.nasa.gov/api/citations/20260005927/downloads/2026-Ryder-NSREC-DWposter_RevB.pdf"
+    },
+    "nh": {
+      "org": "New Horizons astrometry investigators",
+      "project": "Reconstructed spatial position using spacecraft images and Gaia, using 2020 observations at 47 AU; accuracy about 0.44 AU in the study geometry. Ground analysis did not qualify closed-loop terminal navigation.",
+      "year": 2025,
+      "status": "precedent",
+      "url": "https://arxiv.org/abs/2506.21666"
+    },
+    "nist-resilience": {
+      "org": "NIST institutional resilience and recovery researchers",
+      "project": "Published an October 2026 assessment of institution-level measurement methods. It offers indicators and gaps, not a paired service-loss experiment at two independent settlements.",
+      "year": 2026,
+      "status": "precedent",
+      "url": "https://nvlpubs.nist.gov/nistpubs/TechnicalNotes/NIST.TN.2390.pdf"
+    },
+    "nom4d": {
+      "org": "Caltech and DARPA NOM4D flight experiment",
+      "project": "In-orbit Caltech payload automatically assembled a truss from parts. Parts were launched together; separate launches, interoperable suppliers and services were outside the demo.",
+      "year": 2026,
+      "status": "precedent",
+      "url": "https://www.darpa.mil/news/2026/nom4d-program-demonstrates-automated-in-space-assembly"
+    },
+    "pds": {
+      "org": "NASA Planetary Data System archive",
+      "project": "Continued releasing datasets to a documented 2026 archive schedule. Supported ongoing services have different constraints from an archive recovered with all original vendors and decoders gone.",
+      "year": 2026,
+      "status": "active",
+      "url": "https://pds.nasa.gov/datasearch/subscription-service/data-release-calendar.shtml"
+    },
+    "perseverance-nav": {
+      "org": "NASA JPL Mars Global Localization",
+      "project": "Used onboard imagery and orbital maps for independent rover localization in operational drives. It requires existing reference maps and is a surface, not stellar-celestial, test.",
+      "year": 2026,
+      "status": "active",
+      "url": "https://www.nasa.gov/missions/mars-2020-perseverance/perseverance-rover/nasas-perseverance-now-autonomously-pinpoints-its-location-on-mars/"
+    },
+    "proxima": {
+      "org": "Anglada-Escudé et al. and ESO Proxima campaign",
+      "project": "Reported radial velocities and stellar activity assessment supporting the Proxima b orbital candidate. It did not detect an atmosphere or quantify long-duration habitat safety.",
+      "year": 2016,
+      "status": "precedent",
+      "url": "https://arxiv.org/abs/1609.03449"
+    },
+    "starling": {
+      "org": "NASA Ames Distributed Spacecraft Autonomy on Starling",
+      "project": "Reported extended mission demonstrations of distributed autonomy on four orbital spacecraft. It did not verify a scarce-power interstellar recovery or industrial worksite.",
+      "year": 2026,
+      "status": "precedent",
+      "url": "https://ntrs.nasa.gov/citations/20260005696"
+    },
+    "starshot": {
+      "org": "Breakthrough Starshot system study",
+      "project": "Published conditional fast nanocraft, Solar System precursor and ground cases. System projections do not qualify the flight, range or cargo mass.",
+      "year": 2018,
+      "status": "precedent",
+      "url": "https://arxiv.org/abs/1805.01306"
+    },
+    "ulysses": {
+      "org": "ESA and NASA Ulysses dust investigators",
+      "project": "Published grain distribution from Ulysses impact observations and their modeled selection effects. Grains sensed inside the Solar System are a filtered sample.",
+      "year": 2015,
+      "status": "precedent",
+      "url": "https://arxiv.org/abs/1510.06180"
+    }
+  },
+  "checks": {
+    "A01.1": {
+      "floor": [
+        2028,
+        2030,
+        2034
+      ],
+      "lag": 0,
+      "basis": "The analysis can start from DR3 and the announced DR4 processing stream. Matching the study's local source classes and hidden populations needs independent re-analysis after the archive product is available.",
+      "teams": [
+        "gaia-dpac",
+        "gasel"
+      ],
+      "match": "direct",
+      "research": "Fund a versioned local sample and an alternate completeness estimate, with public independent reproduction and explicit classes missing from each release."
+    },
+    "A01.2": {
+      "floor": [
+        2029,
+        2033,
+        2039
+      ],
+      "lag": 2,
+      "basis": "Stellar-motion catalogs and single-event risk research already support prototyping. An additional model team must validate alternative hazard and missing-source scenarios after catalog assurance.",
+      "teams": [
+        "gaia-dpac",
+        "chandra"
+      ],
+      "match": "related",
+      "research": "Build a reproducible paired-site exposure ensemble and commission independent replication using different radiation models and censored star populations."
+    },
+    "A02.1": {
+      "floor": [
+        2029,
+        2034,
+        2041
+      ],
+      "lag": 0,
+      "basis": "Existing radial-velocity and technology development programs provide a start. A multiseason blind calibration and independent data reduction take telescope time and more than one observing geometry.",
+      "teams": [
+        "proxima",
+        "hwo"
+      ],
+      "match": "direct",
+      "research": "Buy coordinated observing time and a blinded injection set with unsolved stellar-activity cases, preserving clean independent reduction and detection limits."
+    },
+    "A02.2": {
+      "floor": [
+        2031,
+        2036,
+        2045
+      ],
+      "lag": 2,
+      "basis": "Close candidates can be sampled repeatedly; irradiation bounds need additional quiet and active epochs and independent instruments. Some targets will not yield needed precision and should move to a separate decision.",
+      "teams": [
+        "proxima",
+        "hwo"
+      ],
+      "match": "direct",
+      "research": "Fund multiple epochs, activity monitoring and independent fit teams. Carry wide orbit and radiation bounds forward to route selection instead of inferring an atmosphere."
+    },
+    "A02.3": {
+      "floor": [
+        2038,
+        2049,
+        2067
+      ],
+      "lag": 4,
+      "basis": "Retrieval against false cases is possible in synthetic and selected observable analogues earlier than an independently measured candidate spectrum. Candidate-specific evidence may require new instrument sensitivity, stable allocation and observing geometry.",
+      "teams": [
+        "hwo",
+        "proxima"
+      ],
+      "match": "related",
+      "research": "Fund validated retrieval pipelines, spectrum uncertainty conventions and complementary instrument maturation, with prespecified criteria for an inconclusive comparison."
+    },
+    "A03.1": {
+      "floor": [
+        2042,
+        2058,
+        2081
+      ],
+      "lag": 3,
+      "basis": "The Earth and heliosphere samples permit early censored inference, but rare tail and route decisions require the outer-region observations from F02.2. Additional exposure or unbounded tails can prevent clearance altogether.",
+      "teams": [
+        "ulysses",
+        "imap",
+        "apl"
+      ],
+      "match": "related",
+      "research": "Buy detector coverage and data sharing on independent trajectories, compare rare-tail fits and publish an explicit exclusion where shielding cannot be verified."
+    },
+    "A04.1": {
+      "floor": [
+        2030,
+        2036,
+        2046
+      ],
+      "lag": 0,
+      "basis": "Mechanism testing can start early. Natural and accelerated exposure groups must age concurrently and independently for several years. An observed mechanism mismatch can rule out much earlier clearance.",
+      "teams": [
+        "nepp",
+        "local-model"
+      ],
+      "match": "related",
+      "research": "Maintain archived ordinary-aging cohorts alongside facility stress campaigns and budget blinded failure review rather than extrapolating from a short test."
+    },
+    "A04.2": {
+      "floor": [
+        2034,
+        2040,
+        2053
+      ],
+      "lag": 3,
+      "basis": "The statistical validation follows measured mechanisms and uses withheld combinations and restoration exercises. More retirement and replacement cycles drive delay in common-cause cases.",
+      "teams": [
+        "local-model",
+        "nist-resilience"
+      ],
+      "match": "related",
+      "research": "Fund an interlaboratory failure and repair data protocol and score coverage in blind coupled cases with more than one unit/provider."
+    },
+    "A05.1": {
+      "floor": [
+        2039,
+        2052,
+        2072
+      ],
+      "lag": 2,
+      "basis": "Model implementations can mature in parallel, but joint feasibility needs accepted uncertainty and route data. Independent reproduction and deliberately infeasible cases add a separate postinput review cycle.",
+      "teams": [
+        "apl",
+        "starshot",
+        "local-model"
+      ],
+      "match": "related",
+      "research": "Publish a common reference mission and independent solver challenge with correlation and negative reserve cases explicitly included."
+    },
+    "A05.2": {
+      "floor": [
+        2040,
+        2054,
+        2075
+      ],
+      "lag": 1,
+      "basis": "Value-of-information ranking can be templated early. It needs a reviewed feasibility boundary and a new blinded input before the chosen experiment can be justified independently.",
+      "teams": [
+        "local-model",
+        "starshot"
+      ],
+      "match": "related",
+      "research": "Fund costed alternative experiments and an open funding memo that records how sample results would reverse, weaken or leave unchanged a decision."
+    },
+    "A06.1": {
+      "floor": [
+        2033,
+        2040,
+        2052
+      ],
+      "lag": 3,
+      "basis": "Current processors and parts are tested under selected stresses. Installed flight functions need aging, radiation, fault and power cases together after the relevant aging mechanism is accepted.",
+      "teams": [
+        "hpsc",
+        "nepp"
+      ],
+      "match": "related",
+      "research": "Pay for diverse compute candidates, matched ordinary/exposure cohorts and an instrumented whole-mode test with retained measurements rather than chip ratings alone."
+    },
+    "A06.2": {
+      "floor": [
+        2035,
+        2044,
+        2056
+      ],
+      "lag": 2,
+      "basis": "State handling can be prototyped before final compute selection. Two unlike spare environments and held-back checkpoints need an independent validation cycle after the installed hardware qualifies.",
+      "teams": [
+        "hpsc",
+        "starling"
+      ],
+      "match": "related",
+      "research": "Fund portable reference states and a dissimilar-spare trial that measures boot, validation, rollback and minimum recovery power without immediate ground contact."
+    },
+    "A07.1": {
+      "floor": [
+        2034,
+        2040,
+        2051
+      ],
+      "lag": 2,
+      "basis": "DSAC provides Earth-orbit stability evidence. Qualification after representative dormant loads and interruption requires integrated flight-like timing, comparison references and a drift-validation run.",
+      "teams": [
+        "dsac",
+        "nh"
+      ],
+      "match": "related",
+      "research": "Buy traceable timing comparators and reasonably long interruption tests in common with navigation and receiver teams."
+    },
+    "A07.2": {
+      "floor": [
+        2036,
+        2044,
+        2057
+      ],
+      "lag": 2,
+      "basis": "Existing reference stars and navigation data can support early replays. A qualifying test must follow both clock and compute recovery evidence, then cover transitions in instruments and truth geometry.",
+      "teams": [
+        "nh",
+        "dsac",
+        "gaia-dpac"
+      ],
+      "match": "related",
+      "research": "Maintain independently reconstructed tracks and withheld sensor intervals. Qualify an explicit reject-and-hold output before using the estimator in a terminal decision."
+    },
+    "A08.1": {
+      "floor": [
+        2036,
+        2043,
+        2056
+      ],
+      "lag": 2,
+      "basis": "Software and hardware simulation can begin early. Independently enforced constraints need verified processors, instrumented interactions and repeat approved safe-state tests before flight credit.",
+      "teams": [
+        "starling",
+        "perseverance-nav",
+        "local-model"
+      ],
+      "match": "related",
+      "research": "Fund safety monitors and laboratory qualification that is organizationally independent of the planner, with measured hazard-response timing."
+    },
+    "A08.2": {
+      "floor": [
+        2039,
+        2048,
+        2064
+      ],
+      "lag": 3,
+      "basis": "Trial cases can be assembled early, but compound fault coverage needs prior service margins, validated fault/aging behavior and a common hardware bench. Multiple blinded cases drive the residual time.",
+      "teams": [
+        "starling",
+        "local-model"
+      ],
+      "match": "related",
+      "research": "Set up a shared benign fault lab for withheld anomaly combinations, real time/energy/reserve accounting and independent adjudication."
+    },
+    "A09.1": {
+      "floor": [
+        2039,
+        2049,
+        2065
+      ],
+      "lag": 4,
+      "basis": "DSOC flight evidence is available at Solar System distances. A new integrated civil terminal trial and independent receiver season must use accepted navigation and background calibration, with open extrapolation limits.",
+      "teams": [
+        "dsoc",
+        "dsnet"
+      ],
+      "match": "related",
+      "research": "Buy receiver time, independent background and availability measurements and a civil terminal trial whose data support realistic propagation, drift and aperture constraints."
+    },
+    "A09.2": {
+      "floor": [
+        2042,
+        2053,
+        2071
+      ],
+      "lag": 3,
+      "basis": "A sparse-count assembly trial can start before full terminal evidence. Qualification after A09.1 needs a blind held-back science product and more than one independent reception opportunity.",
+      "teams": [
+        "dsoc",
+        "pds"
+      ],
+      "match": "related",
+      "research": "Fund separate receiver teams and frozen science packages for end-to-end blind low-count recovery with useful errors, not packet-only totals."
+    },
+    "A10.1": {
+      "floor": [
+        2036,
+        2045,
+        2058
+      ],
+      "lag": 2,
+      "basis": "Mars local-autonomy work lowers some risk, but time-compressed encounter tests impose scarce acquisition and contact. Flight-like timing and independent science scoring need a dedicated campaign after compute and autonomy boundaries.",
+      "teams": [
+        "aegis",
+        "perseverance-nav"
+      ],
+      "match": "related",
+      "research": "Create calibrated encounter fixtures and independently scored minimum-science packages, then obtain a flight-like rehearsal before a fast precursor."
+    },
+    "A10.2": {
+      "floor": [
+        2038,
+        2048,
+        2062
+      ],
+      "lag": 2,
+      "basis": "The unknown-observation and bias tests build on a working minimum-coverage selection. A distinct ground-truth and unfiltered comparison must survive independent peer assessment.",
+      "teams": [
+        "aegis",
+        "pds"
+      ],
+      "match": "related",
+      "research": "Pay for blinded science and statistics teams, retaining controlled reference data and interpretation logs for both selected and excluded observations."
+    },
+    "A11.1": {
+      "floor": [
+        2029,
+        2034,
+        2043
+      ],
+      "lag": 0,
+      "basis": "Current practical archive standards make a frozen-volume recovery possible before the longer mission. Independent decoder replacement, unit recovery and loss of original support still require multiple team handoffs.",
+      "teams": [
+        "pds"
+      ],
+      "match": "related",
+      "research": "Fund an offline PDS-style archive handoff, with independent decoding, retained calibration, expected outputs and exercises across software generations."
+    },
+    "A11.2": {
+      "floor": [
+        2032,
+        2038,
+        2049
+      ],
+      "lag": 2,
+      "basis": "Supported DSN handoffs are routine, but an independent authority and receiver without original operator or decoder needs a planned service cutover and recorded inability to rely on the original site.",
+      "teams": [
+        "dsnet",
+        "pds"
+      ],
+      "match": "related",
+      "research": "Sponsor a second receiving group and a parallel mission-authority handoff protocol, then exercise loss of the original ground function."
+    },
+    "A12.1": {
+      "floor": [
+        2039,
+        2049,
+        2064
+      ],
+      "lag": 3,
+      "basis": "Archive and state-recovery work can start in parallel. Qualification needs independent migration after the reference hardware and build tools are removed, requiring separate replacement and verification cycles.",
+      "teams": [
+        "hpsc",
+        "pds",
+        "local-model"
+      ],
+      "match": "related",
+      "research": "Fund portability of the build, reference vectors and toolchain with dissimilar parts. Have a separate local owner qualify the replacement against frozen expected outputs."
+    },
+    "A12.2": {
+      "floor": [
+        2041,
+        2053,
+        2069
+      ],
+      "lag": 2,
+      "basis": "Once a credible successor build exists, a standalone interruption and local rollback test must exercise genuine service, energy and storage constraints. Correlated failures can add a second campaign.",
+      "teams": [
+        "local-model",
+        "starling"
+      ],
+      "match": "related",
+      "research": "Fund a detachable test range that can lose the new release and still restore a previously qualified service using only site-local evidence."
+    },
+    "A13.1": {
+      "floor": [
+        2043,
+        2055,
+        2073
+      ],
+      "lag": 4,
+      "basis": "Small robotic and distributed prototypes have groundwork. The worksite needs independently qualified sensing, inventory and interchangeable electronics plus several real work order and resource cycles.",
+      "teams": [
+        "armadas",
+        "nom4d",
+        "starling"
+      ],
+      "match": "related",
+      "research": "Fund an open mixed-robot worksite with versioned physical state, audited inventory and realistic power limits rather than only algorithm rehearsals."
+    },
+    "A13.2": {
+      "floor": [
+        2047,
+        2060,
+        2080
+      ],
+      "lag": 4,
+      "basis": "A distributed repair trial follows a coherent shared site model and recoverable software. Physical tooling, communication loss and spares make it more than a multi-agent simulation.",
+      "teams": [
+        "armadas",
+        "nom4d",
+        "iss-service"
+      ],
+      "match": "related",
+      "research": "Buy a second dissimilar robotic team, instrument a blind failed-unit restoration and include the full measured tool, time, power and spares bills."
+    },
+    "A14.1": {
+      "floor": [
+        2044,
+        2057,
+        2075
+      ],
+      "lag": 3,
+      "basis": "Planetary survey and sampling demonstrate some methods, but a real analog with independent blind mapping, alternate access and robotic worksite evidence needs several field seasons after upstream trials.",
+      "teams": [
+        "bennu",
+        "firefly",
+        "perseverance-nav"
+      ],
+      "match": "related",
+      "research": "Commission paired remote/ground-truth analog sites, including an independently withheld map and an observable approved alternate route."
+    },
+    "A14.2": {
+      "floor": null,
+      "lag": 0,
+      "basis": "The exact test needs useful operations and physical access at the actual destination or an earlier qualifying site scout. Allow at least the declared environmental observation interval after that required access. Proxima telemetry adds about 4.24 years before Earth can assess it.",
+      "teams": [],
+      "match": "none",
+      "research": "Fund blind site survey and yield/refuge method validation now. Defer resource-dependent crews until physical observations at the actual site close the extraction and refuge bounds."
+    },
+    "A15.1": {
+      "floor": [
+        2035,
+        2045,
+        2061
+      ],
+      "lag": 3,
+      "basis": "Independent interpretations can be evaluated on controls and observational analogs first. A detection at any real site remains undated. Several independently reduced cases and unresolved competing hypotheses extend the campaign.",
+      "teams": [
+        "hwo",
+        "mars-custody"
+      ],
+      "match": "related",
+      "research": "Fund public ambiguity and contamination-control benchmark data with independent remote-sensing and planetary custody review."
+    },
+    "A15.2": {
+      "floor": [
+        2038,
+        2049,
+        2068
+      ],
+      "lag": 3,
+      "basis": "Witness tube and chain-of-custody history covers only parts of the test. An explicit stand-off drill and independent mission authority must follow a repeatable interpretation procedure.",
+      "teams": [
+        "mars-custody",
+        "hwo"
+      ],
+      "match": "related",
+      "research": "Build independent environmental custody into a robotic science program and run a blinded case that prohibits irreversible intervention when the required evidence stays ambiguous."
+    },
+    "A16.1": {
+      "floor": [
+        2045,
+        2058,
+        2079
+      ],
+      "lag": 3,
+      "basis": "Primary network and catalog tools support early methods. An actual paired analog needs operating logs and two inventories detailed enough to expose shared dependencies and qualify an independent audit.",
+      "teams": [
+        "nist-resilience",
+        "gaia-dpac",
+        "chandra"
+      ],
+      "match": "related",
+      "research": "Fund two independent analog-site supply bills and a common-mode review that can trace operation, tools, formats, vendors and stellar exposure to evidence."
+    },
+    "A16.2": {
+      "floor": [
+        2050,
+        2066,
+        2091
+      ],
+      "lag": 5,
+      "basis": "A paired analog exercise requires independently staffed sites running stable services, then comparable outages and measured restoration without mutual resource assistance. Funding and separate worksite capacity drive most delay.",
+      "teams": [],
+      "match": "none",
+      "research": "Fund two separate site operators and multi-service outages with a common test protocol, independent observations and no shared recovery team. Keep actual extrasolar replication undated."
+    }
+  }
+}

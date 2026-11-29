@@ -11,7 +11,7 @@
 .wishbone-legend li { display: flex; align-items: center; gap: .4rem; color: var(--ink); font-size: .8rem; }
 .wishbone-legend li::before { content: ""; width: .56rem; height: .56rem; border-radius: 50%; background: var(--workstream); flex: none; }
 
-.wishbone-era { margin-top: .8rem; padding: .85rem clamp(.7rem, 2vw, 1.25rem) 1rem; background: color-mix(in srgb, var(--panel) 80%, var(--bg)); border: 1px solid var(--atlas-stroke); border-radius: .72rem; }
+.wishbone-era { overflow: clip; margin-top: .8rem; padding: .85rem clamp(.7rem, 2vw, 1.25rem) 1rem; background: color-mix(in srgb, var(--panel) 80%, var(--bg)); border: 1px solid var(--atlas-stroke); border-radius: .72rem; }
 .wishbone-era h4 { display: flex; flex-wrap: wrap; align-items: baseline; gap: .2rem .65rem; margin: 0 0 .4rem; color: var(--gold); font: 650 1.15rem/1.35 ui-monospace, monospace; }
 .wishbone-era h4 span { color: var(--muted); font: .76rem/1.35 system-ui, sans-serif; }
 .wishbone-chart { position: relative; }

@@ -1,0 +1,24 @@
+.schedule{box-sizing:border-box;min-width:0;margin:1.5rem 0;padding:clamp(.9rem,2vw,1.6rem);border:1px solid #3c535f;border-top:3px solid #8de1ca;border-radius:.85rem;background:#101d2c;color:#edf3fa;overflow-wrap:anywhere}
+.schedule [hidden]{display:none!important}
+.schedule h2,.schedule h3,.schedule h4,.clearance-card h4{color:#eff5fb;line-height:1.2;margin:.15em 0 .5em}
+.schedule h2{font-size:clamp(1.6rem,3vw,2.2rem)}
+.schedule h3{font-size:1.2rem}.schedule h4,.clearance-card h4{font-size:1rem}
+.schedule p,.clearance-card dd{color:#c2cfdc;line-height:1.5;margin:.55rem 0}
+.schedule a,.clearance-card a{color:#a6e4df}.schedule a:hover,.clearance-card a:hover{text-decoration:underline}
+.schedule-controls{display:grid;grid-template-columns:minmax(0,3fr) minmax(8rem,1fr);gap:.75rem;margin:1.15rem 0}
+.schedule-controls>div{min-width:0}.schedule-controls label{min-width:0;color:#bdccd8;font-size:.86rem}
+.schedule select{width:100%;min-width:0;display:block;margin:.35rem 0;background:#0b1522;color:#edf3fa;font:inherit;border:1px solid #50657b;border-radius:.4rem;padding:.5rem}
+.schedule-result-head{display:flex;align-items:center;flex-wrap:wrap;gap:.5rem 1rem;border-top:1px solid #35485e;padding-top:.85rem}
+.schedule-result-head strong{font:650 1.9rem/1.15 ui-monospace,monospace;color:#a6eed4}
+.schedule-flow,.schedule-money{list-style:none;display:grid;gap:.45rem;margin:.65rem 0;padding:0}
+.schedule-flow li,.schedule-money li{padding:.6rem .8rem;background:#142438;border-left:2px solid #6fbaac}
+.schedule-money li{border-color:#d0aa74}.schedule-flow small,.schedule-money small{display:block;color:#bbcad8}
+.schedule-flow .sched-date{color:#a6eed4;font-family:ui-monospace,monospace;margin-right:.6rem}
+.schedule details{margin:.8rem 0}.schedule summary{cursor:pointer;font-weight:650;color:#deecee}
+.schedule .schedule-method{padding-top:.8rem;border-top:1px solid #35485e}
+.clearance-card{margin:.7rem 0;padding:.7rem .85rem;border-left:2px solid #77b9b0;background:#122033;overflow-wrap:anywhere}
+.clearance-card dl{display:block;margin:0}.clearance-card dt{margin-top:.65rem;color:#e1eaf0;font-weight:650}.clearance-card dd{margin:.2rem 0 .55rem}.clearance-card ul{padding-left:1.2rem}
+.component-time{display:block;font-size:.72rem;color:#a8c9c4}.schedule-role{color:#ffe0a2;font-weight:640}
+.sched-critical{outline:1px solid #ebc385!important;outline-offset:1px}.schedule .audit-ref{font:inherit}
+@media(max-width:540px){.schedule-controls{grid-template-columns:minmax(0,1fr)}}
+.schedule .schedule-title{font-size:clamp(1.1rem,2.4vw,1.55rem);color:#b1f0dc}.schedule-lead{max-width:70ch}

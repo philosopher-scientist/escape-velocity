@@ -1,0 +1,883 @@
+{
+  "teams": {
+    "acs": {
+      "org": "NASA Advanced Composite Solar Sail System flight",
+      "project": "Published results from the 2024 sail deployment and mission operations. The solar-sail flight did not demonstrate a large externally driven sail lot or suitable target braking.",
+      "year": 2026,
+      "status": "precedent",
+      "url": "https://ntrs.nasa.gov/citations/20260000942"
+    },
+    "aegis": {
+      "org": "NASA JPL AEGIS autonomous instrument operations",
+      "project": "Reported four years of autonomous science target selection on Mars and extension plans. Strong local-system precedent without fast encounter, sparse downlink or complete discarded-observation audit.",
+      "year": 2022,
+      "status": "precedent",
+      "url": "https://ntrs.nasa.gov/citations/20220001538"
+    },
+    "apl": {
+      "org": "Johns Hopkins Applied Physics Laboratory-led Interstellar Probe study",
+      "project": "Published a conventional outer-heliosphere mission, power and communications design around 7 AU per year in the representative trajectory. A concept study with no committed flight or stellar capture.",
+      "year": 2023,
+      "status": "precedent",
+      "url": "https://link.springer.com/article/10.1007/s11214-022-00943-x"
+    },
+    "apollo": {
+      "org": "NASA Apollo lunar module operations",
+      "project": "Demonstrated crewed lunar ascent, rendezvous and transfer. Reported heritage does not address long dormancy, different gravity or independent orbital medical refuge.",
+      "year": 1969,
+      "status": "precedent",
+      "url": "https://www.nasa.gov/history/apollos-lunar-module-bridged-technological-leap-to-the-moon/"
+    },
+    "armadas": {
+      "org": "NASA Automated Reconfigurable Mission Adaptive Digital Assembly Systems",
+      "project": "Reported ground work on robot-assembled modular structures. It does not establish space-qualified multi-provider utility interfaces or full integrated commissioning.",
+      "year": 2025,
+      "status": "precedent",
+      "url": "https://ntrs.nasa.gov/citations/20250002322"
+    },
+    "artemis-rad": {
+      "org": "DLR, NASA and Artemis I dosimetry investigators",
+      "project": "Published measured radiation and shielding observations from Orion's 2022 lunar flight. It does not reproduce cumulative interstellar material or dust exposure.",
+      "year": 2024,
+      "status": "precedent",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11446838/"
+    },
+    "artemis2": {
+      "org": "NASA Artemis II Orion mission and assessment",
+      "project": "Completed the crewed lunar test and recovered vehicle and crew evidence. Duration, supplies, ground support and emergency options differ from a decades-long mission.",
+      "year": 2026,
+      "status": "precedent",
+      "url": "https://www.nasa.gov/missions/nasa-on-track-for-future-missions-with-initial-artemis-ii-assessments/"
+    },
+    "caltech-sail": {
+      "org": "Caltech nanophotonic lightsail investigators",
+      "project": "Measured radiation pressure and heating on laboratory membrane prototypes. The result does not establish a flight release envelope, production yield or integrated acceleration.",
+      "year": 2025,
+      "status": "precedent",
+      "url": "https://authors.library.caltech.edu/records/05n2a-0wd28"
+    },
+    "chapea": {
+      "org": "NASA Johnson CHAPEA Mission 2",
+      "project": "Completed a 378-day simulated Mars habitat mission. Ground health, workload and stores observations do not certify space radiation, flight care or a real ascent.",
+      "year": 2026,
+      "status": "precedent",
+      "url": "https://www.nasa.gov/centers-and-facilities/johnson/chapea-mission-2-crew-reflects-after-378-days-on-simulated-mars/"
+    },
+    "dawn": {
+      "org": "NASA JPL Dawn mission",
+      "project": "Flight ion propulsion supplied sustained useful thrust on planetary missions. Its installed architecture does not establish the proposed higher-power cargo duty and restart envelope.",
+      "year": 2018,
+      "status": "precedent",
+      "url": "https://science.nasa.gov/mission/dawn/technology/ion-propulsion/"
+    },
+    "doe-fusion": {
+      "org": "US Department of Energy Office of Fusion",
+      "project": "Released a finalized civilian fusion roadmap in June 2026, including pilot-plant development priorities. Roadmap expectations are program goals and do not establish net output or propulsion.",
+      "year": 2026,
+      "status": "active",
+      "url": "https://www.energy.gov/articles/energy-department-releases-finalized-fusion-science-and-technology-roadmap-accelerate"
+    },
+    "dsoc": {
+      "org": "NASA JPL Deep Space Optical Communications",
+      "project": "Completed optical uplink and downlink flight trials. Peak rate and greatest range were separate tests at Solar System distances, well short of a stellar photon budget.",
+      "year": 2025,
+      "status": "precedent",
+      "url": "https://www.jpl.nasa.gov/news/nasas-deep-space-communications-demo-exceeds-project-expectations/"
+    },
+    "firefly": {
+      "org": "Firefly Aerospace Blue Ghost Mission 1",
+      "project": "Reported orbit-to-Moon landing and surface payload operations on the completed first mission. This is a low-gravity uncrewed delivery precedent with no simulated degraded descent recovery claim.",
+      "year": 2025,
+      "status": "precedent",
+      "url": "https://fireflyspace.com/news/blue-ghost-mission-1-live-updates/"
+    },
+    "gros": {
+      "org": "Goethe University Frankfurt magnetic-sail modeling",
+      "project": "Published a numerical scaling study of momentum exchange in dilute media. The paper does not report a calibrated facility or flight measurement.",
+      "year": 2017,
+      "status": "precedent",
+      "url": "https://arxiv.org/abs/1707.02801"
+    },
+    "hls": {
+      "org": "NASA Human Landing System and Blue Origin",
+      "project": "Completed thermal-vacuum chamber work on the uncrewed Blue Moon Mark 1 demonstrator. The article describes a path to lunar lander and future crew return; the tested article did not demonstrate human return.",
+      "year": 2026,
+      "status": "active",
+      "url": "https://www.nasa.gov/missions/artemis/blue-origin-moon-lander-completes-testing-at-nasa-vacuum-chamber/"
+    },
+    "ikaros": {
+      "org": "JAXA IKAROS solar sail",
+      "project": "Measured solar photon acceleration and confirmed navigation effects on a flight sail. This is positive thrust, not proof of a bound arrival.",
+      "year": 2010,
+      "status": "precedent",
+      "url": "https://www.jaxa.jp/press/2010/07/20100709_ikaros_e.html"
+    },
+    "imap": {
+      "org": "NASA IMAP and University of Colorado Boulder IDEX",
+      "project": "Operational spacecraft released science observations including from the Interstellar Dust Experiment. Its near-Earth measurements do not sample an unfiltered stellar route.",
+      "year": 2026,
+      "status": "active",
+      "url": "https://science.nasa.gov/blogs/imap/2026/08/07/nasas-imap-mission-releases-new-data-from-7-science-instruments/"
+    },
+    "iss-cargo": {
+      "org": "NASA ISS Program and Commercial Resupply Services",
+      "project": "NASA documented a November 2026 planned commercial ISS supply mission within its operating cargo program. A supported low-orbit station is a logistics analogue with regular Earth access.",
+      "year": 2026,
+      "status": "active",
+      "url": "https://www.nasa.gov/news-release/nasa-sets-coverage-for-northrop-grumman-crs-25-launch-prelaunch/"
+    },
+    "iss-service": {
+      "org": "NASA ISS robotic module replacement",
+      "project": "Completed robotic electrical unit replacement, restoring station power. The worksite had known fixtures and Earth support.",
+      "year": 2019,
+      "status": "precedent",
+      "url": "https://www.nasa.gov/blogs/spacestation/2019/05/02/robotics-work-successful-station-returned-to-full-power/"
+    },
+    "juno": {
+      "org": "NASA JPL Juno orbit insertion",
+      "project": "Completed independently tracked robotic capture at Jupiter after a long cruise. The nominal historical insertion does not exercise the proposed cargo fault and safe fallback case.",
+      "year": 2016,
+      "status": "precedent",
+      "url": "https://www.nasa.gov/news-release/nasas-juno-spacecraft-in-orbit-around-mighty-jupiter/"
+    },
+    "marvl": {
+      "org": "NASA Langley MARVL thermal team",
+      "project": "Reported modular radiator and fluid-interface design work and development evidence for in-space assembled heat rejection. The reported work does not establish full capture-vehicle duty or on-orbit service lifetime.",
+      "year": 2026,
+      "status": "precedent",
+      "url": "https://ntrs.nasa.gov/api/citations/20260002836/downloads/ICES_Paper-MARVL_FINAL_v2.pdf"
+    },
+    "nerva": {
+      "org": "NASA and US Atomic Energy Commission Rover and NERVA",
+      "project": "Historical ground campaigns reported restart and endurance experience for a civil transportation option. They do not qualify a current flight unit after storage and operations under modern rules.",
+      "year": 1969,
+      "status": "precedent",
+      "url": "https://ntrs.nasa.gov/citations/20170012321"
+    },
+    "nh": {
+      "org": "New Horizons astrometry investigators",
+      "project": "Reconstructed spatial position using spacecraft images and Gaia, using 2020 observations at 47 AU; accuracy about 0.44 AU in the study geometry. Ground analysis did not qualify closed-loop terminal navigation.",
+      "year": 2025,
+      "status": "precedent",
+      "url": "https://arxiv.org/abs/2506.21666"
+    },
+    "nif": {
+      "org": "Lawrence Livermore National Laboratory NIF",
+      "project": "Reported repeated target ignition experiments and target-level energy gain. FY2025 experiments do not demonstrate full-boundary useful power or availability.",
+      "year": 2025,
+      "status": "precedent",
+      "url": "https://annual.llnl.gov/fy-2025/national-ignition-facility-2025"
+    },
+    "nom4d": {
+      "org": "Caltech and DARPA NOM4D flight experiment",
+      "project": "In-orbit Caltech payload automatically assembled a truss from parts. Parts were launched together; separate launches, interoperable suppliers and services were outside the demo.",
+      "year": 2026,
+      "status": "precedent",
+      "url": "https://www.darpa.mil/news/2026/nom4d-program-demonstrates-automated-in-space-assembly"
+    },
+    "pds": {
+      "org": "NASA Planetary Data System archive",
+      "project": "Continued releasing datasets to a documented 2026 archive schedule. Supported ongoing services have different constraints from an archive recovered with all original vendors and decoders gone.",
+      "year": 2026,
+      "status": "active",
+      "url": "https://pds.nasa.gov/datasearch/subscription-service/data-release-calendar.shtml"
+    },
+    "perseverance-nav": {
+      "org": "NASA JPL Mars Global Localization",
+      "project": "Used onboard imagery and orbital maps for independent rover localization in operational drives. It requires existing reference maps and is a surface, not stellar-celestial, test.",
+      "year": 2026,
+      "status": "active",
+      "url": "https://www.nasa.gov/missions/mars-2020-perseverance/perseverance-rover/nasas-perseverance-now-autonomously-pinpoints-its-location-on-mars/"
+    },
+    "rrm3": {
+      "org": "NASA Goddard Robotic Refueling Mission 3",
+      "project": "Reported four months of liquid methane storage without boil-off before a venting event. Cryogenic connection tasks and storage did not demonstrate recurring vehicle-to-vehicle transfer.",
+      "year": 2019,
+      "status": "precedent",
+      "url": "https://www.nasa.gov/isam/robotic-refueling-mission-3/"
+    },
+    "sr1": {
+      "org": "NASA, DOE and SR-1 Freedom teams",
+      "project": "NASA completed a design review for a late-2028 target, including a planned flight fission-electric demonstration before solar-powered cruise. Review completion is not flight qualification.",
+      "year": 2026,
+      "status": "active",
+      "url": "https://www.nasa.gov/general/nasa-locks-in-sr1-freedom-mission-architecture/"
+    },
+    "starling": {
+      "org": "NASA Ames Distributed Spacecraft Autonomy on Starling",
+      "project": "Reported extended mission demonstrations of distributed autonomy on four orbital spacecraft. It did not verify a scarce-power interstellar recovery or industrial worksite.",
+      "year": 2026,
+      "status": "precedent",
+      "url": "https://ntrs.nasa.gov/citations/20260005696"
+    },
+    "starshot": {
+      "org": "Breakthrough Starshot system study",
+      "project": "Published conditional fast nanocraft, Solar System precursor and ground cases. System projections do not qualify the flight, range or cargo mass.",
+      "year": 2018,
+      "status": "precedent",
+      "url": "https://arxiv.org/abs/1805.01306"
+    },
+    "ulysses": {
+      "org": "ESA and NASA Ulysses dust investigators",
+      "project": "Published grain distribution from Ulysses impact observations and their modeled selection effects. Grains sensed inside the Solar System are a filtered sample.",
+      "year": 2015,
+      "status": "precedent",
+      "url": "https://arxiv.org/abs/1510.06180"
+    },
+    "voyager": {
+      "org": "NASA JPL Voyager spacecraft and Deep Space Network",
+      "project": "Maintains two aging outbound missions and tracks power, telemetry and science. Earth supports operational diagnosis and onboard replacement is unavailable.",
+      "year": 2026,
+      "status": "active",
+      "url": "https://science.nasa.gov/mission/voyager/voyager-1/"
+    }
+  },
+  "checks": {
+    "F01.1": {
+      "floor": [
+        2028,
+        2030,
+        2033
+      ],
+      "lag": 0,
+      "basis": "Independent analysts can turn existing mission definitions into a shared acceptance fixture in one review cycle. Baseline study data are available, with slow cases allowing two rounds of reconciliation.",
+      "teams": [
+        "apl",
+        "starshot"
+      ],
+      "match": "related",
+      "research": "Fund a public delivery data dictionary and two deliberately different model implementations with a blind comparison of cargo, flyers and commissioned endpoints."
+    },
+    "F01.2": {
+      "floor": [
+        2029,
+        2032,
+        2036
+      ],
+      "lag": 1,
+      "basis": "Power and fleet budgets can be prototyped in parallel, then need one accepted comparison and reserve-loss challenge after the payload definition. Alternate source and trajectory cases widen the slow scenario.",
+      "teams": [
+        "apl",
+        "starshot"
+      ],
+      "match": "related",
+      "research": "Pay for a second model and independent red-team reviews of overdrawn energy, late-life spares and stopping reserves."
+    },
+    "F02.1": {
+      "floor": [
+        2029,
+        2032,
+        2037
+      ],
+      "lag": 0,
+      "basis": "Ulysses and operational IMAP are available as references. Matching new instruments and validating low-count selection across two facilities requires design, calibration and data-release cycles.",
+      "teams": [
+        "imap",
+        "ulysses"
+      ],
+      "match": "related",
+      "research": "Support cross-facility detector calibrations, shared reference samples and an open uncertainty and censoring product usable by mission planners."
+    },
+    "F02.2": {
+      "floor": [
+        2042,
+        2055,
+        2076
+      ],
+      "lag": 16,
+      "basis": "An APL-led concept estimates nearly 12 years from launch to the termination shock and another 4–9 through the heliosheath. For an outbound campaign with instruments accepted at F02.1, reserve at least 16 years from calibration to usable exterior measurements. This scenario assumes prompt launch in the fastest case. Earlier archival or inner-system releases can improve models while exterior qualification stays open.",
+      "teams": [
+        "ulysses",
+        "imap",
+        "apl"
+      ],
+      "match": "related",
+      "research": "Buy early outer-region instrument accommodation and map the required sequence of observation distances. Preserve partial-route release as an explicit fallback."
+    },
+    "F03.1": {
+      "floor": [
+        2035,
+        2043,
+        2055
+      ],
+      "lag": 3,
+      "basis": "Existing coupons and flight dosimetry support designs, not the exact mixed route stress. Two material acceptance cycles and independent testing follow the route-exposure envelope. More uncertain tails require more cases or a slower qualified route.",
+      "teams": [
+        "artemis-rad",
+        "ulysses"
+      ],
+      "match": "related",
+      "research": "Reserve independently scored materials aging and shield coupon campaigns. Investigate representative detection and acceptance limits before buying large panels."
+    },
+    "F03.2": {
+      "floor": [
+        2039,
+        2049,
+        2062
+      ],
+      "lag": 3,
+      "basis": "Protected-service tests need a vehicle section, usable thermal and access interfaces, and postdamage retests after material data stabilize. Integrating a stacked failure and rebuilding the article drive the slow case.",
+      "teams": [
+        "artemis-rad",
+        "iss-service"
+      ],
+      "match": "related",
+      "research": "Fund a deliberately damaged subsystem analog with instrumented service continuity, replaceable sections, inaccessible-fault cases and audited spare use."
+    },
+    "F04.1": {
+      "floor": [
+        2030,
+        2036,
+        2045
+      ],
+      "lag": 2,
+      "basis": "Existing observations can validate pieces. A representative sensor suite must fly, or replay independently reconstructed truth, before flight deviations can count. Two years of integrated tracking follow a frozen mission definition.",
+      "teams": [
+        "nh",
+        "starling"
+      ],
+      "match": "related",
+      "research": "Invest in reusable reference tracks, instrument cross-calibration and flight opportunities where navigation can run with ground fixes withheld."
+    },
+    "F04.2": {
+      "floor": [
+        2034,
+        2041,
+        2053
+      ],
+      "lag": 3,
+      "basis": "Flight-like terminal geometry and a safe alternative require separate integration and observed fault cases after cruise navigation exists. An approved test trajectory is a long-lead input.",
+      "teams": [
+        "starling",
+        "juno",
+        "perseverance-nav"
+      ],
+      "match": "related",
+      "research": "Book a civil uncrewed approach demonstration with independent tracking and planned missed-observation or safe-hold cases."
+    },
+    "F05.1": {
+      "floor": [
+        2030,
+        2037,
+        2046
+      ],
+      "lag": 2,
+      "basis": "MARVL gives subsystem inputs. A common test needs installed pumps, radiation or thermal balance, representative loads and fully accounted power, with a rework loop after system mass is fixed.",
+      "teams": [
+        "marvl",
+        "sr1"
+      ],
+      "match": "related",
+      "research": "Fund a shared calorimetry bench and full installed heat, mass and parasitic power reporting against multiple candidate power architectures."
+    },
+    "F05.2": {
+      "floor": [
+        2033,
+        2041,
+        2051
+      ],
+      "lag": 3,
+      "basis": "A second test follows verified nominal operation. Isolation, component replacement and recommissioning need physical tooling and a representative circulation loop.",
+      "teams": [
+        "marvl",
+        "iss-service"
+      ],
+      "match": "related",
+      "research": "Prototype replacement access and containment with interchangeable parts and observe service availability during and after a prescribed fault."
+    },
+    "F06.1": {
+      "floor": [
+        2029,
+        2034,
+        2042
+      ],
+      "lag": 0,
+      "basis": "Comparable interfaces can be designed and tested on Earth now. Two independently supplied prototypes and structural plus utility testing require multiple vendor and qualification rounds.",
+      "teams": [
+        "armadas",
+        "nom4d"
+      ],
+      "match": "related",
+      "research": "Support an open interface competition using independently built modules, load acceptance fixtures and intentionally incompatible test pieces."
+    },
+    "F06.2": {
+      "floor": [
+        2031,
+        2038,
+        2047
+      ],
+      "lag": 2,
+      "basis": "Ground vibration and receiving procedures are available; flight hardware and a launch opportunity are needed to qualify handover and reject a degraded article.",
+      "teams": [
+        "iss-cargo",
+        "nom4d"
+      ],
+      "match": "related",
+      "research": "Buy payload flight slots for paired baseline and benign degraded receiving cases, preserving pre-flight records and postflight inspection evidence."
+    },
+    "F06.3": {
+      "floor": [
+        2035,
+        2043,
+        2057
+      ],
+      "lag": 4,
+      "basis": "Automatic assembly from one launch lowers the robotics risk, but independent deliveries, operational utilities, repair and subsequent acceptance impose a distinct campaign after receiving checks.",
+      "teams": [
+        "nom4d",
+        "armadas",
+        "iss-cargo"
+      ],
+      "match": "related",
+      "research": "Fund a modular transfer and commissioning flight with at least two launches, a substituted module and dissimilar utility connections."
+    },
+    "F06.4": {
+      "floor": [
+        2030,
+        2035,
+        2042
+      ],
+      "lag": 1,
+      "basis": "A manifest stress test can use existing cargo logistics and analog inventories long before the full vehicle is built. One reconciliation cycle follows agreed module interfaces.",
+      "teams": [
+        "iss-cargo"
+      ],
+      "match": "related",
+      "research": "Run a two-provider campaign replay with delayed freight, forced rejection and reserve consumption measured by independently managed receiving operations."
+    },
+    "F07.1": {
+      "floor": [
+        2031,
+        2037,
+        2047
+      ],
+      "lag": 2,
+      "basis": "Existing storage precedent lowers early risk. A launch-scale storage article must confirm actual inventory over holds and interruptions, including repeat runs and long stowage.",
+      "teams": [
+        "rrm3"
+      ],
+      "match": "related",
+      "research": "Fund an orbital fluid inventory test with independent mass metrology, interruption recovery and measured residual usable stock."
+    },
+    "F07.2": {
+      "floor": [
+        2036,
+        2044,
+        2058
+      ],
+      "lag": 4,
+      "basis": "Two independently metered handoffs, compatible interfaces, mission delays and restart require multiple opportunities after stable storage is shown. A single tank-internal test would clear only part of it.",
+      "teams": [
+        "rrm3",
+        "hls"
+      ],
+      "match": "related",
+      "research": "Purchase a common-platform open interface test and schedule repeated civil transfers with different receiving vehicles, delay and measurable loss accounting."
+    },
+    "F08.1": {
+      "floor": [
+        2032,
+        2038,
+        2047
+      ],
+      "lag": 2,
+      "basis": "The power and thermal budget is installed-system evidence. Dawn and SR-1 help sequence qualification, with high-power and mission-specific heat accounting following available thermal interfaces.",
+      "teams": [
+        "dawn",
+        "sr1",
+        "marvl"
+      ],
+      "match": "related",
+      "research": "Fund a reference electrical cargo module with public installed mass, parasitic consumption, derating and independent trajectory inputs."
+    },
+    "F08.2": {
+      "floor": [
+        2037,
+        2045,
+        2059
+      ],
+      "lag": 4,
+      "basis": "A design review permits hardware work but cannot replace sustained duty, dormancy and restart with a reference cargo. Flight integration, launch and observed duty form distinct cycles.",
+      "teams": [
+        "dawn",
+        "sr1"
+      ],
+      "match": "related",
+      "research": "Fund staged cargo flights that measure operating lifetime, usable reserve and restart without relying on a separate planetary mission."
+    },
+    "F09.1": {
+      "floor": [
+        2036,
+        2047,
+        2067
+      ],
+      "lag": 2,
+      "basis": "Track and timestamp reconciliation can start on archived data and be applied to precursor observations when acquired. An independent receiving team and a delayed archive release add review after navigation and network evidence.",
+      "teams": [
+        "nh",
+        "voyager",
+        "apl"
+      ],
+      "match": "related",
+      "research": "Fund time-tagged science and trajectory custody as a reusable data product with an alternate ground receiver and blinded delayed reconstruction."
+    },
+    "F10.1": {
+      "floor": [
+        2031,
+        2038,
+        2050
+      ],
+      "lag": 2,
+      "basis": "Current membrane coupons and solar sail deployment support development, but independent manufacturing lots, property mapping and defect yield require several pilot process iterations.",
+      "teams": [
+        "caltech-sail",
+        "acs",
+        "ikaros"
+      ],
+      "match": "related",
+      "research": "Co-fund two independent material pilot lots and shared handling and optical metrology, with auditable yield rather than best-sample results."
+    },
+    "F10.2": {
+      "floor": [
+        2034,
+        2042,
+        2055
+      ],
+      "lag": 3,
+      "basis": "Stable lots can move into full hardware, but attachment and deployment make a separate vehicle-integration and qualification loop. The slow case includes a redesign and repeated vacuum service test.",
+      "teams": [
+        "acs",
+        "ikaros",
+        "caltech-sail"
+      ],
+      "match": "related",
+      "research": "Fund a full representative sail and inert payload assembly with shared qualification criteria and logged installed failure modes."
+    },
+    "F11.1": {
+      "floor": [
+        2035,
+        2043,
+        2056
+      ],
+      "lag": 1,
+      "basis": "A benign civil dry run can follow stable navigation and integrated sail geometry quickly. It still needs independent safety acceptance and repeat permission, which is the uncertain scheduling interface.",
+      "teams": [],
+      "match": "none",
+      "research": "Support an independent non-energized range-readiness exercise with public acceptance criteria for invalid health flags, hold and return to a benign state."
+    },
+    "F12.1": {
+      "floor": [
+        2039,
+        2048,
+        2063
+      ],
+      "lag": 2,
+      "basis": "A timing-realistic rehearsal can precede high-speed flight. Sensor characterization, geometry variation and independent scoring require multiple encounters on a representative testbed after the navigation and observation constraints exist.",
+      "teams": [
+        "starshot",
+        "aegis"
+      ],
+      "match": "related",
+      "research": "Fund blind selectable encounter datasets and a flight-like simulated observation chain with calibrated held-back truth and a realistic acquisition window."
+    },
+    "F12.2": {
+      "floor": [
+        2045,
+        2055,
+        2072
+      ],
+      "lag": 3,
+      "basis": "After encounter and receiver qualification, one coupled campaign is needed to verify reconstructable products under weak and intermittent communications. The slow case includes a repeat flight-like link run or observatory availability gap.",
+      "teams": [
+        "dsoc",
+        "pds"
+      ],
+      "match": "related",
+      "research": "Fund independent receiver and archive participation in a complete instrument-to-data-product experiment with credible time, energy and interruption limits."
+    },
+    "F13.1": {
+      "floor": [
+        2040,
+        2051,
+        2068
+      ],
+      "lag": 4,
+      "basis": "A benign Solar System sail trial can measure useful deceleration and control once sail and operating approval close. It needs a dedicated uncrewed trajectory, instrument qualification and repeat passes. It does not set a date for real stellar capture.",
+      "teams": [
+        "ikaros",
+        "acs"
+      ],
+      "match": "related",
+      "research": "Invest in safe uncrewed deceleration validation and independent tracking at scales suitable for civil observation; require error bars and no assumed destination force."
+    },
+    "F13.2": {
+      "floor": [
+        2047,
+        2063,
+        2088
+      ],
+      "lag": 6,
+      "basis": "A Solar System bound-state analogue needs independently tracked capture after useful sail deceleration has been measured. Target-scale stopping with a real star remains a separate unproven architecture.",
+      "teams": [
+        "ikaros",
+        "juno"
+      ],
+      "match": "related",
+      "research": "Stage an approved bound-orbit capture experiment and require positive margins with degraded observations and any auxiliary stop assistance charged to the vehicle."
+    },
+    "F14.1": {
+      "floor": [
+        2037,
+        2052,
+        2075
+      ],
+      "lag": 3,
+      "basis": "Repeatable benign facility measurements might precede a flight, but only modeling is mapped at route-relevant conditions. A slow case allows new metrology and unsuccessful preliminary experiments.",
+      "teams": [
+        "gros"
+      ],
+      "match": "related",
+      "research": "Fund a falsifiable non-operational civil measurement and independent replication. Retire the braking option if the measured effect doesn't justify further test infrastructure."
+    },
+    "F15.1": {
+      "floor": [
+        2036,
+        2049,
+        2075
+      ],
+      "lag": 0,
+      "basis": "DOE programs are pursuing civil pilot-plant-relevant science, and NIF target-level gain is observed. Full-boundary positive useful output is a conditional outcome after multiple integrated civil plant attempts. The slow year is a scenario, not a guarantee.",
+      "teams": [
+        "doe-fusion",
+        "nif"
+      ],
+      "match": "related",
+      "research": "Fund transparent third-party civil system energy accounting and independent measurement as a milestone, with parallel transport paths unaffected by a nonpositive result."
+    },
+    "F15.2": {
+      "floor": [
+        2041,
+        2056,
+        2085
+      ],
+      "lag": 5,
+      "basis": "A post-net-output campaign has to accumulate operating context, recurring maintenance and recovery evidence. These intervals cannot all be tested before a complete system is available.",
+      "teams": [
+        "doe-fusion",
+        "nif"
+      ],
+      "match": "related",
+      "research": "Fund multi-cycle operation records and independently audited maintenance, availability and recoverable output, using consistent boundaries across civilian pilots."
+    },
+    "F16.1": {
+      "floor": null,
+      "lag": 2,
+      "basis": "There is no defensible calendar for a measured installed civil fusion transport advantage. Once qualifying power, thermal and thrust inputs exist, allow roughly one to three years for an independent payload comparison and rejection decision.",
+      "teams": [
+        "doe-fusion",
+        "sr1"
+      ],
+      "match": "related",
+      "research": "Buy comparable, public mission budgets and define independent decision rules now; only fund flight architecture after evidence changes the installed outcome."
+    },
+    "F16.2": {
+      "floor": null,
+      "lag": 7,
+      "basis": "No mapped program has demonstrated civil flight fusion propulsion or a repeatable full delivery-and-stop advantage. Even after a favorable installed trade, an authorized uncrewed vehicle would need a new qualification, launch and test campaign measured in years.",
+      "teams": [],
+      "match": "none",
+      "research": "Keep the baseline independent of this option and tie any flight investment to an audited advantage and demonstrated civil system-level duty."
+    },
+    "F17.1": {
+      "floor": [
+        2036,
+        2047,
+        2069
+      ],
+      "lag": 4,
+      "basis": "Ground restart precedent is historical. A renewed civil test would face modern qualification and storage/assurance work; measured restart credit applies only to the actual environments tested.",
+      "teams": [
+        "nerva",
+        "rrm3"
+      ],
+      "match": "related",
+      "research": "Fund an independent system trade and an authorized storage-and-restart evidence campaign only where its civil mission benefit survives the comparison."
+    },
+    "F18.1": {
+      "floor": [
+        2039,
+        2048,
+        2065
+      ],
+      "lag": 3,
+      "basis": "Use flight heritage for power scarcity but verify autonomous service without timely ground fixes. A full retained-service trial follows the accepted heat rejection and compound-fault boundaries.",
+      "teams": [
+        "voyager",
+        "starling"
+      ],
+      "match": "related",
+      "research": "Fund an instrumented low-energy long-gap trial with sparse diagnostic windows and genuinely measured essential service restoration."
+    },
+    "F18.2": {
+      "floor": [
+        2043,
+        2053,
+        2070
+      ],
+      "lag": 3,
+      "basis": "Physical repair and real reserve reconciliation need an aging cohort, dissimilar spare validation and a fault trial after power-limited operation is established.",
+      "teams": [
+        "voyager",
+        "iss-service"
+      ],
+      "match": "related",
+      "research": "Fund aging of selected spare lots and local-only maintenance rehearsals with the carried tools and an independent inventory ledger."
+    },
+    "F18.3": {
+      "floor": [
+        2045,
+        2056,
+        2075
+      ],
+      "lag": 3,
+      "basis": "Existing robotic replacement helps with worksite interfaces. Transport-scale access, protected egress or qualified robotics and recovery with a failed tool require a representative installation and independent safety sign-off.",
+      "teams": [
+        "iss-service",
+        "nom4d"
+      ],
+      "match": "direct",
+      "research": "Fund a common worksite with modular access, failed-tool and blocked-path cases. Prefer proven isolation if no repair route can be qualified."
+    },
+    "F19.1": {
+      "floor": [
+        2044,
+        2058,
+        2083
+      ],
+      "lag": 5,
+      "basis": "A representative local capture test can precede an actual extrasolar stop. Launch, staged terminal qualification and independent replay of a deliberate degraded approach all follow safe navigation and service tests.",
+      "teams": [
+        "juno",
+        "starling"
+      ],
+      "match": "related",
+      "research": "Fund an uncrewed local test with benign failure scenarios, independent trajectory determination and a verified alternative, measuring precisely what scales to cargo."
+    },
+    "F19.2": {
+      "floor": [
+        2049,
+        2063,
+        2089
+      ],
+      "lag": 3,
+      "basis": "After a capture benchmark, a distinct trial must demonstrate ongoing startup and inventory custody through a delayed-contact interval. Fully integrated orbital cargo can cut assembly lead time.",
+      "teams": [
+        "juno",
+        "nom4d",
+        "iss-cargo"
+      ],
+      "match": "related",
+      "research": "Fund a representative powered cargo payload with local postcapture operation and independent custody checks. Credit separate assembly and offload only where used."
+    },
+    "F19.3": {
+      "floor": [
+        2048,
+        2064,
+        2090
+      ],
+      "lag": 4,
+      "basis": "Lunar analogue deliveries exist. A separate representative mass class, landing geometry and an approved degraded safe branch need uncrewed flight windows after access and capture evidence.",
+      "teams": [
+        "firefly",
+        "hls"
+      ],
+      "match": "direct",
+      "research": "Buy an instrumented inert cargo landing project that reports arrival condition, safety decision evidence and independently verified custody."
+    },
+    "F20.1": {
+      "floor": [
+        2059,
+        2075,
+        2105
+      ],
+      "lag": 5,
+      "basis": "A short crewed lunar mission and year-long ground analog lower distinct risks. Applying habitat, clinical and vehicle repair outputs to an integrated crewed operating cycle still needs human-rated assurance and multiple planned test intervals.",
+      "teams": [
+        "artemis2",
+        "chapea",
+        "iss-cargo"
+      ],
+      "match": "related",
+      "research": "Fund integrated long-duration habitation/vehicle care trials and independently reconcile crew duties, exposure, spares and deferred Earth support against the route."
+    },
+    "F20.2": {
+      "floor": [
+        2063,
+        2081,
+        2113
+      ],
+      "lag": 4,
+      "basis": "Crew refuge and cargo/vehicle recovery need separate independently authorized trials after installing the actual systems and verifying normal crew work. No inference that in-system rescue availability transfers across stars.",
+      "teams": [
+        "artemis2",
+        "iss-service"
+      ],
+      "match": "related",
+      "research": "Qualify real travel paths to a safe refuge and staff it with care, reserves and access equipment through approved simulated outages."
+    },
+    "F20.3": {
+      "floor": [
+        2061,
+        2079,
+        2111
+      ],
+      "lag": 3,
+      "basis": "The stores trial can run in parallel with refuge once staffing and vehicle configuration are established. Need a representative stock-loss interval and successor inventory reconciliation; staged replenishment is conditional.",
+      "teams": [
+        "chapea",
+        "iss-cargo"
+      ],
+      "match": "related",
+      "research": "Fund a delay challenge with individually tracked expiry and inventory, accessibility audits and independent validation of qualified substitutions."
+    },
+    "F20.4": {
+      "floor": [
+        2068,
+        2087,
+        2122
+      ],
+      "lag": 5,
+      "basis": "Lunar ascent and rendezvous heritage is a baseline. The exact refuge and end-of-dormancy recovery test at a new mission mass and environment needs separate design, launch and certification cycles.",
+      "teams": [
+        "apollo",
+        "hls"
+      ],
+      "match": "related",
+      "research": "Fund an approved uncrewed dormancy and return test and independent rendezvous/refuge readiness review. Keep orbital or surface modes that don't assume the unproven return."
+    },
+    "F21.1": {
+      "floor": null,
+      "lag": 2,
+      "basis": "Actual dispatch awaits selected capture technology, prior route or target science and an approved site and flight-readiness review. Reserve one to three years from the last accepted inputs for this review; no enabling transit date is established.",
+      "teams": [],
+      "match": "none",
+      "research": "Specify the evidence contract for dispatch now, fund independent review capacity, and keep orbital stand-off as an explicit fallback."
+    },
+    "F21.2": {
+      "floor": null,
+      "lag": 0,
+      "basis": "If a selected route eventually departs, first local evidence is bounded by travel D/v plus capture, checkout and a declared evaluation period. Proxima at hypothetical constant 0.05c takes about 84.8 years cruise alone; no mass-qualified route or actual departure date exists.",
+      "teams": [],
+      "match": "none",
+      "research": "Fund precursor-scale commissioning and capture tests now; defer real cargo unless stopped, protected and useful operation can be traced to validated analogous evidence."
+    },
+    "F21.3": {
+      "floor": null,
+      "lag": 0,
+      "basis": "Only after onboard F21.2 evidence may Earth independently recover the actual records. Proxima imposes about 4.24 years of additional one-way light time before decoding or receiver delays. This is event-relative and is not a clearance year.",
+      "teams": [],
+      "match": "none",
+      "research": "Fund independent receiving paths and a reference evidence package sized for scientifically meaningful recovery, with long-term institutional custody and late-decoding rehearsals."
+    }
+  }
+}

@@ -6,16 +6,17 @@
 <nav aria-label="Roadmap"><a href="https://philosopher-scientist.github.io/escape-velocity/unlock-timeline-v2.html">Timeline v2 ↗</a><a href="https://github.com/philosopher-scientist/escape-velocity/tree/main/roadmap/unlocks">Research ↗</a></nav></div></header>
 <main class="frame" id="workspace"><div class="intro"><h1>Innovation <em>graph</em></h1><p>Find an innovation to trace its prerequisites, see what it unlocks, and follow its connections across sectors.</p>
 <div class="stats"><span><b>{{COUNT}}</b> mission gates</span><span><b>{{BLOCKERS}}</b> component checks</span><span><b>{{PREREQUISITES}}</b> gate prerequisites</span><span><b>{{HYPOTHESES}}</b> research hypotheses</span></div></div>
+{{SCHEDULE}}
 <noscript><style>.interactive{display:none}</style><h2>Innovation connections</h2><p>Prerequisite links lead to each innovation’s research entry below.</p>{{STATIC_INDEX}}</noscript>
 <div class="workbench interactive">
 <aside class="directory" aria-labelledby="dir-title"><div class="directory-head"><h2 id="dir-title">Innovation index</h2><label for="search">Search innovations</label><input type="search" id="search" placeholder="Name, ID or sector" autocomplete="off"><label for="sector">Workstream</label><select id="sector"><option value="">All workstreams</option></select>
 <label class="audit-toggle"><input type="checkbox" id="components"> Include component checks</label><p id="dir-count" class="caption" role="status"></p></div><div id="innovation-list" aria-label="Innovations"></div></aside>
 <section class="panel" id="panel" aria-labelledby="selected-title">
-<div class="panel-tools"><button type="button" id="overview">Sector overview</button><button type="button" id="browse">Browse index</button><label for="kind">Show links <select id="kind"><option value="all">All relationships</option><option value="scope">Component scope</option><option value="prerequisite">Prerequisites</option><option value="influence">Influences</option><option value="tradeoff">Trade-offs</option><option value="alternative">Alternatives</option></select></label></div>
+<div class="panel-tools"><button type="button" id="overview">Sector overview</button><button type="button" id="browse">Browse index</button><label for="kind">Show links <select id="kind"><option value="all">All relationships</option><option value="schedule">Reference schedule inputs</option><option value="scope">Component scope</option><option value="prerequisite">Prerequisites</option><option value="influence">Influences</option><option value="tradeoff">Trade-offs</option><option value="alternative">Alternatives</option></select></label></div>
 <div class="selection"><p id="identity" class="identity"></p><h2 id="selected-title" tabindex="-1">Workstream connections</h2><p id="description"></p></div>
 <div id="map"></div>
 <div id="inspection" hidden>
-<section class="link-group" id="audit-inspection"><h3>Component audit</h3><p id="audit-review"></p><div id="audit-links"></div></section>
+<div id="schedule-inspection"></div><section class="link-group" id="audit-inspection"><h3>Component audit</h3><p id="audit-review"></p><div id="audit-links"></div></section>
 <div class="pair"><section class="link-group"><h3>Depends on</h3><div id="upstream"></div></section><section class="link-group"><h3>Unlocks</h3><div id="downstream"></div></section></div>
 <section class="link-group"><h3>Other relationships</h3><p class="caption">Research hypotheses describe possible influences, trade-offs and alternative approaches.</p><div id="related"></div></section>
 <section class="link-group"><h3>Across workstreams</h3><div id="cross-sector"></div></section>

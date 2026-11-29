@@ -6,6 +6,8 @@
 
 **[Explore the innovation relationship graph](https://philosopher-scientist.github.io/escape-velocity/relationship-graph.html).** Select any innovation to see its prerequisites, the later advances that need it and its connections to other workstreams. Select **Include component checks** to inspect the producing team, receiving operator, failure consequence and proposed acceptance test. The overview includes the register’s 234 gate prerequisite links and 30 research hypotheses about influences, trade-offs and alternatives. [Download the standalone graph](https://github.com/philosopher-scientist/escape-velocity/raw/refs/heads/main/relationship-graph.html)
 
+**[Trace the critical paths](https://philosopher-scientist.github.io/escape-velocity/unlock-timeline-v2.html#critical-paths).** Both portable views let you choose a mission outcome or component, compare three clearance scenarios, and see where earlier research changes the finish. Each component includes its proposed experiment and documented organizations. [Read the schedule and funding analysis](roadmap/schedule/README.md) · [All 251 clearance estimates](roadmap/schedule/clearance.md)
+
 The [original visual roadmap](https://philosopher-scientist.github.io/escape-velocity/) introduces the urgency, the travel-time arithmetic and the case for funding early experiments. Each of the three HTML files works independently offline.
 
 | Path | What it contains |
@@ -27,6 +29,8 @@ Both views read the five Markdown registers under `roadmap/unlocks/`. The timeli
 ```sh
 python3 -B tools/timeline_data.py
 python3 -B tools/component_audit.py --write
+python3 -B tools/critical_paths.py --write
+python3 -B tools/check_critical_paths.py
 python3 -B tools/build_timeline.py
 python3 -B tools/build_timeline.py --check
 python3 -B tools/build_relationships.py

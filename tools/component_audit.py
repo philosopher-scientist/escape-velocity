@@ -19,6 +19,8 @@ class Audit:
     by_parent: dict
     names: dict
     citations: dict
+    schedule: dict = None
+    clearance: dict = None
 
 
 def read_audit(records):
@@ -85,7 +87,7 @@ def audit_panel(key, audit):
         parts.append(f'<details class="audit-component" id="{cid}"><summary>{cid} · {escape(item["title"])}</summary>'
                      f'<dl>{info}<dt>Interface prerequisites</dt><dd>{prerequisites}</dd>'
                      f'<dt>Applies to</dt><dd>{parents}</dd><dt>Evidence behind the proposal</dt><dd>{sources}</dd></dl>'
-                     f'<p><a href="https://philosopher-scientist.github.io/escape-velocity/relationship-graph.html#{cid}">'
+                     f'{audit.schedule[cid] if audit.schedule else ""}<p><a href="https://philosopher-scientist.github.io/escape-velocity/relationship-graph.html#{cid}">'
                      'Open this component in the relationship graph ↗</a></p></details>')
     count = len(parts)
     suffix = f' · {count} component checks' if count != 1 else ' · 1 component check'

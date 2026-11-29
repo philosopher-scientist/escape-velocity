@@ -1,5 +1,5 @@
 (() => {
-  const {records, relations, volumes, blockers, reviews, sourceLabels} = JSON.parse(document.getElementById('dataset').textContent);
+  const {records, relations, volumes, blockers, reviews, sourceLabels, scheduleCards} = JSON.parse(document.getElementById('dataset').textContent);
   const el = id => document.getElementById(id);
   const byId = new Map(records.map(r => [r.key, r]));
   const scopes = [];
@@ -17,6 +17,11 @@
   const allRecords = [...records, ...components];
   const children = new Map(allRecords.map(r => [r.key, []]));
   for (const r of allRecords) for (const pred of r.prerequisites) children.get(pred).push(r.key);
+
+  const scheduleNodes = window.scheduleView.nodes;
+  const scheduleRecords = allRecords.map(r=>({...r,prerequisites:scheduleNodes[r.key].deps}));
+  const scheduledChildren = new Map(allRecords.map(r=>[r.key,[]]));
+  for (const r of scheduleRecords) for (const p of r.prerequisites) scheduledChildren.get(p).push(r.key);
 
   function withComponents() { return el('components').checked; }
   function visibleRecords() { return withComponents() ? allRecords : records; }
@@ -76,6 +81,16 @@
   }
 
   function showAudit(r) {
+    const timing = el('schedule-inspection');
+    timing.innerHTML = scheduleCards[r.key] || '';
+    if (!r.audit) {
+      const role = node('p','','schedule-role');
+      role.dataset.scheduleRole = r.key;
+      timing.append(role);
+    }
+    const jump = node('a','Compare critical paths and funding ↑');
+    jump.href = '#critical-paths';
+    timing.append(jump);
     const box = el('audit-links');
     box.replaceChildren();
     if (r.audit) {
@@ -107,9 +122,12 @@
   }
 
   function showInspection(r, kind) {
-    const hard = kind === 'all' || kind === 'prerequisite';
-    const up = hard ? r.prerequisites.map(key => ({key,label:'Required by ' + r.key})) : [];
-    const down = hard ? children.get(r.key).filter(key => withComponents() || !byId.get(key).audit).map(key => ({key,label:'Requires ' + r.key})) : [];
+    const scheduled = kind === 'schedule';
+    const hard = scheduled || kind === 'all' || kind === 'prerequisite';
+    const inputs = scheduled ? scheduleNodes[r.key].deps : r.prerequisites;
+    const outputs = (scheduled ? scheduledChildren : children).get(r.key);
+    const up = hard ? inputs.map(key => ({key,label:'Required by ' + r.key})) : [];
+    const down = hard ? outputs.filter(key => withComponents() || !byId.get(key).audit).map(key => ({key,label:'Requires ' + r.key})) : [];
     const other = [];
     for (const edge of relations) {
       if ((edge.from !== r.key && edge.to !== r.key) || (kind !== 'all' && edge.type !== kind)) continue;
@@ -167,10 +185,15 @@
     el('description').textContent = r?.audit ? 'If this check fails · ' + r.audit.failure : (r?.Advance || '');
     el('inspection').hidden = !r;
     if (r) showInspection(r,kind);
-    window.drawRelationshipMap({host:el('map'),records:visibleRecords(),relations:withComponents() ? [...relations,...scopes] : relations,volumes,selected,kind,onSelect:openRecord,onSector:focusIndex});
+    const scheduled = kind === 'schedule';
+    window.drawRelationshipMap({host:el('map'),records:scheduled ? scheduleRecords : visibleRecords(),
+      relations:scheduled ? [] : (withComponents() ? [...relations,...scopes] : relations),
+      volumes,selected,kind:scheduled ? 'prerequisite' : kind,onSelect:openRecord,onSector:focusIndex});
+    window.scheduleView.refreshMarks();
   }
 
   function selectFromHash(moveFocus) {
+    if (location.hash === '#critical-paths' && moveFocus) return;
     const hash = location.hash.slice(1).toUpperCase();
     const key = byId.has(hash) ? hash : null;
     if (key !== selected) el('research').open = false;
@@ -197,12 +220,12 @@
   el('search').addEventListener('input',showIndex);
   el('sector').addEventListener('change',showIndex);
   el('kind').addEventListener('change',() => {
-    if (el('kind').value === 'scope') el('components').checked = true;
+    if (['scope','schedule'].includes(el('kind').value)) el('components').checked = true;
     showIndex();
     showPanel();
   });
   el('components').addEventListener('change',() => {
-    if (!withComponents() && el('kind').value === 'scope') el('kind').value = 'all';
+    if (!withComponents() && ['scope','schedule'].includes(el('kind').value)) el('kind').value = 'all';
     showIndex();
     const item = byId.get(selected)?.audit;
     if (!withComponents() && item) openRecord(item.parents[0]);
@@ -214,9 +237,15 @@
     const a = event.target.closest('a[data-key]');
     if (a && !event.metaKey && !event.ctrlKey && !event.shiftKey && !event.altKey && event.button === 0) {
       event.preventDefault();
+      if(a.closest('#critical-paths')) {
+        el('kind').value = 'schedule';
+        el('components').checked = true;
+        showIndex();
+      }
       openRecord(a.dataset.key);
     }
   });
+  document.addEventListener('schedule-change',()=>{if(el('kind').value==='schedule') showPanel()});
   window.addEventListener('hashchange',()=>selectFromHash(true));
   showIndex();
   selectFromHash(byId.has(location.hash.slice(1).toUpperCase()));

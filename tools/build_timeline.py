@@ -5,6 +5,7 @@ from itertools import groupby
 from pathlib import Path
 import sys
 
+from critical_paths import attach
 from component_audit import audit_panel, read_audit, ref
 from timeline_data import ROOT, VOLUMES, read_catalog, read_milestones
 
@@ -47,7 +48,7 @@ def render_branch(row, audit):
     components = audit.by_parent[key]
     branch_detail = ""
     if components:
-        links = "".join(f'<li>{ref(cid, audit)}</li>' for cid in components)
+        links = "".join(f'<li>{ref(cid, audit)}<small class="component-time" data-clearance-key="{cid}">Reference clearance · {audit.clearance[cid]}</small></li>' for cid in components)
         branch_detail = f'<ul class="component-branches" aria-label="Component checks for {key}">{links}</ul>'
     priority = ' data-milestone="true"' if key in MILESTONE_BRANCHES else ""
     return (f'<li class="wishbone-branch" data-volume="{row["volume"]}" data-year="{year}"{priority}>'
@@ -131,11 +132,12 @@ def replace_once(page, old, new):
 def build():
     records = read_catalog()
     audit = read_audit(records)
+    schedule = attach(records, audit)
     milestones = read_milestones(records)
     page = (ROOT / "index.html").read_text()
     body = (HERE / "timeline-section.html.in").read_text()
     for key, value in {
-        "COUNT": str(len(records)), "COMPONENT_COUNT": str(len(audit.components)), "MILESTONES": render_milestones(milestones, records),
+        "SCHEDULE": schedule, "COUNT": str(len(records)), "COMPONENT_COUNT": str(len(audit.components)), "MILESTONES": render_milestones(milestones, records),
         "WISHBONE": render_wishbone(records, audit), "CATALOG": render_catalog(records, audit),
         "LEGEND": "".join(f'<li data-volume="{v}">{name}</li>' for v, name in VOLUMES.items()),
         "OPTIONS": "".join(f'<option value="{v}">{name}</option>' for v, name in VOLUMES.items())
@@ -143,7 +145,7 @@ def build():
         body = replace_once(body, "{{" + key + "}}", value)
     for old, new in (
         ("<title>Escape Velocity · Outrun the Supernova</title>", "<title>Interstellar unlock timeline · Escape Velocity</title>"),
-        ("</style>", (HERE / "timeline.css").read_text() + "\n" + (HERE / "wishbone.css").read_text() + "\n</style>"),
+        ("</style>", (HERE / "timeline.css").read_text() + "\n" + (HERE / "wishbone.css").read_text() + (HERE / "schedule.css").read_text() + "\n</style>"),
         ('<a href="#urgency">Urgency</a>', '<a href="#atlas">Timeline</a><a href="#urgency">Urgency</a>'),
         ('<p class="eyebrow">Interstellar roadmap · November 2026</p>', '<p class="eyebrow">Escape Velocity · Research atlas / v2</p>'),
         ('<h1>Outrun the<br><span>supernova.</span></h1>', '<h1>Interstellar<br><span>unlock timeline.</span></h1>'),
@@ -152,7 +154,7 @@ def build():
         ('class="cta" href="#urgency">Explore the timeline', 'class="cta" href="#atlas">Explore the timeline'),
         ('  <section id="urgency">', body + '\n  <section id="urgency">'),
         ('</body>', '<script>\n{\n' + (HERE / "wishbone.js").read_text() + "\n" +
-                    (HERE / "timeline.js").read_text() + '\n}\n</script>\n</body>'),
+                    (HERE / "timeline.js").read_text() + (HERE / "schedule.js").read_text() + '\n}\n</script>\n</body>'),
         ('Escape Velocity · Roadmap baseline, November 2026', 'Escape Velocity · Unlock timeline · 29 November 2026 · MIT-0'),
     ):
         page = replace_once(page, old, new)

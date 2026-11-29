@@ -1,0 +1,1057 @@
+{
+  "teams": {
+    "iss-eclss": {
+      "org": "NASA Johnson Space Center and ISS partners",
+      "project": "The ISS exploration ECLSS demonstration campaign integrates air, water and monitoring upgrades. The resupplied platform cannot establish permanent habitat closure.",
+      "year": 2026,
+      "status": "active",
+      "url": "https://ntrs.nasa.gov/citations/20260005871"
+    },
+    "iss-water": {
+      "org": "NASA and ISS US segment operations",
+      "project": "Demonstrated 98% recovery of water collected by the tested ISS process. It did not certify all end-user distribution paths or long isolation.",
+      "year": 2023,
+      "status": "precedent",
+      "url": "https://www.nasa.gov/missions/station/nasa-achieves-water-recovery-milestone-on-international-space-station/"
+    },
+    "orion-toilet": {
+      "org": "NASA's Artemis II flight and ground teams",
+      "project": "Recovered Orion toilet operation with Earth assistance in flight. The small crew case does not demonstrate sanitation service with disconnected waste handling.",
+      "year": 2026,
+      "status": "precedent",
+      "url": "https://www.nasa.gov/blogs/missions/2026/04/02/artemis-ii-flight-update-crew-and-ground-teams-successfully-troubleshoot-orions-toilet/"
+    },
+    "tcps": {
+      "org": "NASA Ames and Sierra Space",
+      "project": "The Trash Compaction Processing System project documented mixed-load and flight-demonstration development for water recovery and volume reduction. No independently sustained full waste system is established.",
+      "year": 2026,
+      "status": "active",
+      "url": "https://www.nasa.gov/ames/space-biosciences/bioengineering-branch/the-trash-compaction-processing-system/"
+    },
+    "melissa": {
+      "org": "ESA MELiSSA and Universitat Autònoma de Barcelona",
+      "project": "The MELiSSA Pilot Plant integrates and measures regenerative-loop compartments under terrestrial conditions. It is a research pilot, not a self-supporting occupied settlement.",
+      "year": 2026,
+      "status": "active",
+      "url": "https://webs.uab.cat/melissapilotplant/en/the-melissa-pilot-plant/"
+    },
+    "ars-seed": {
+      "org": "USDA Agricultural Research Service",
+      "project": "An active 2026–2030 National Laboratory for Genetic Resources Preservation project researches germplasm conservation under Earth conditions. It provides no destination-specific seed survival assurance.",
+      "year": 2026,
+      "status": "active",
+      "url": "https://www.ars.usda.gov/research/project?accnNo=449594"
+    },
+    "nasa-food": {
+      "org": "NASA Johnson Space Center Space Food Systems",
+      "project": "NASA's Space Food Systems research addresses requirements, safety, processing and shelf life for vehicle food. Current use assumes Earth-supported supply.",
+      "year": 2026,
+      "status": "active",
+      "url": "https://www.nasa.gov/directorates/esdmd/hhp/space-food-systems/"
+    },
+    "mars-to-table": {
+      "org": "NASA and the Mars to Table challenge teams",
+      "project": "The September 2026 challenge selected complete menu and food-system concepts. Awards did not qualify resulting systems across a growing year or for local replenishment.",
+      "year": 2026,
+      "status": "precedent",
+      "url": "https://www.nasa.gov/prizes-challenges-and-crowdsourcing/marstotable/"
+    },
+    "laundry-iss": {
+      "org": "NASA and Procter & Gamble",
+      "project": "The clothing-cleaning study investigated garment and laundry behavior for future missions. It did not install a sustained habitat laundry or re-manufacturing chain.",
+      "year": 2022,
+      "status": "precedent",
+      "url": "https://ntrs.nasa.gov/citations/20220006013"
+    },
+    "nasa-logistics": {
+      "org": "NASA Johnson and Ames exploration logistics teams",
+      "project": "The 2026 exploration technology catalog tracks waste, laundry and clothing logistics options. It does not qualify manufacture of finished textiles from local feed.",
+      "year": 2026,
+      "status": "active",
+      "url": "https://www.nasa.gov/wp-content/uploads/2026/06/space-logistics-nasa-tech-catalog-final-20260610-v2-508complaint-signed.pdf"
+    },
+    "saffire": {
+      "org": "NASA Glenn and the Saffire team",
+      "project": "The completed Saffire campaign measured fire phenomena aboard uncrewed cargo spacecraft. It did not qualify occupied refuge transitions or safe reoccupation.",
+      "year": 2024,
+      "status": "precedent",
+      "url": "https://www.nasa.gov/centers-and-facilities/glenn/flame-burns-out-on-nasas-long-running-spacecraft-fire-experiment/"
+    },
+    "artemis-egress": {
+      "org": "NASA Artemis II and maritime recovery partners",
+      "project": "Trained and executed Earth-supported crew access and recovery for Artemis II. This was a short lunar mission with external recovery assets.",
+      "year": 2026,
+      "status": "precedent",
+      "url": "https://www.nasa.gov/blogs/missions/2026/04/10/artemis-ii-flight-day-10-re-entry-live-updates/"
+    },
+    "artemis-thermal": {
+      "org": "NASA Orion thermal team",
+      "project": "The Artemis II thermal mission-performance report documents an occupied short-duration flight. It is a basis for loads and observations, not isolation of a settlement thermal branch.",
+      "year": 2026,
+      "status": "precedent",
+      "url": "https://ntrs.nasa.gov/citations/20260007602"
+    },
+    "artemis-dosimetry": {
+      "org": "NASA Orion radiation team and international instrument partners",
+      "project": "Artemis I recorded radiation at instrumented locations and shielding differences on a lunar trajectory. The measurements cannot be transferred unchanged to a stellar cruise.",
+      "year": 2024,
+      "status": "precedent",
+      "url": "https://www.nasa.gov/missions/artemis/artemis-1/artemis-i-radiation-measurements-validate-orion-safety-for-astronauts/"
+    },
+    "nasa-rad": {
+      "org": "NASA Space Radiation Analysis Group",
+      "project": "Monitored and forecast radiation in support of Artemis II and crew protection. The program does not establish lifetime mixed-age limits or another star's environment.",
+      "year": 2026,
+      "status": "active",
+      "url": "https://science.nasa.gov/missions/artemis/artemis-2/to-protect-artemis-ii-astronauts-nasa-experts-keep-eyes-on-sun/"
+    },
+    "ag-bresa": {
+      "org": "DLR, ESA and NASA artificial gravity research",
+      "project": "The AGBRESA trial studied short-arm centrifugation during 60-day bed rest. It is evidence about selected adult outcomes, not an occupied rotating habitat or pregnancy.",
+      "year": 2021,
+      "status": "precedent",
+      "url": "https://elib.dlr.de/143574/"
+    },
+    "chapea": {
+      "org": "NASA Johnson Space Center CHAPEA",
+      "project": "Mission 2 completed a 378-day, four-person Mars analog with communication delay and ground assistance. It was not no-resupply closure or care for a mixed-age population.",
+      "year": 2026,
+      "status": "precedent",
+      "url": "https://www.nasa.gov/missions/analog-field-testing/chapea/chapea-mission-2-crew-reflects-after-378-days-on-simulated-mars/"
+    },
+    "closed-habitat": {
+      "org": "NASA Lunar-Mars Life Support Test Project",
+      "project": "The closed habitat ground program included an occupied 91-day test and integrated material-balance experience. It does not establish multi-year closure.",
+      "year": 1998,
+      "status": "precedent",
+      "url": "https://saemobilus.sae.org/papers/biological-physical-chemical-life-support-systems-integration-results-lunar-mars-life-support-phase-iii-test-981708"
+    },
+    "amo": {
+      "org": "NASA Human Research Program and NASA Ames",
+      "project": "2026 exploration research reports decision-support work for Earth-independent medical operations, not autonomous care approval, a sufficient clinic or evidence of first patient use.",
+      "year": 2026,
+      "status": "active",
+      "url": "https://ntrs.nasa.gov/citations/20260001797"
+    },
+    "bas-medicine": {
+      "org": "British Antarctic Survey Medical Unit",
+      "project": "The 2026 deployment guidance supports Antarctica operations with remote clinical provisioning, staff and established outside oversight. Earth-level environments and support differ from stellar isolation.",
+      "year": 2026,
+      "status": "active",
+      "url": "https://www.bas.ac.uk/wp-content/uploads/2026/04/BASMU-2-deployment-information-and-guidance-April-2026.pdf"
+    },
+    "nhs-resilience": {
+      "org": "Sheffield Health University Partnership NHS Foundation Trust",
+      "project": "The 2026 NHS emergency preparedness, resilience and response annual report documents exercised terrestrial healthcare continuity. Resupply and support from other organisations are normally available.",
+      "year": 2026,
+      "status": "active",
+      "url": "https://www.sheffieldpartnership.nhs.uk/sites/default/files/2026-09/23%20Public%20BoD%20Sept%202026%20Emergency%20Preparedness%20Resilience%20Response%20%28EPRR%29%20Annual%20report%20F.pdf"
+    },
+    "nist-calibration": {
+      "org": "National Institute of Standards and Technology",
+      "project": "NIST maintains sensor calibration services and reference traceability. Existing Earth reference chains do not show how a disconnected clinic maintains every device.",
+      "year": 2026,
+      "status": "active",
+      "url": "https://www.nist.gov/pml/sensor-science/temperature-humidity/thermometry-calibration-services"
+    },
+    "who-mnch": {
+      "org": "World Health Organization",
+      "project": "WHO's 2026 maternal, newborn, child and adolescent advisory program reviews terrestrial quality and implementation. It offers simulator requirements and comparative care evidence, not flight safety.",
+      "year": 2026,
+      "status": "active",
+      "url": "https://www.who.int/publications/i/item/9789240125940"
+    },
+    "who-age": {
+      "org": "World Health Organization",
+      "project": "ICOPE practice guidance supports person-centred assessment and integrated primary care for older people. Quality evidence applies to terrestrial care conditions.",
+      "year": 2025,
+      "status": "active",
+      "url": "https://www.who.int/publications/b/71300"
+    },
+    "nasa-pharma": {
+      "org": "NASA Office of the Chief Health and Medical Officer",
+      "project": "NASA's pharmaceutical-care brief documents pharmacy, storage and quality challenges for flight medicines. It does not validate long interstellar shelf life or a locally renewable formulary.",
+      "year": 2026,
+      "status": "active",
+      "url": "https://www.nasa.gov/wp-content/uploads/2026/01/ochmo-mtb-012-pharmaceutical-care.pdf"
+    },
+    "nasa-twins": {
+      "org": "NASA and Twins Study investigators",
+      "project": "The 2019 year-long adult astronaut comparison documented selected physiological changes. It does not cover decades, children or pregnancy.",
+      "year": 2019,
+      "status": "precedent",
+      "url": "https://www.nasa.gov/humans-in-space/nasas-twins-study-results-published-in-science-journal/"
+    },
+    "nasa-sleep": {
+      "org": "NASA Human Research Program",
+      "project": "Tests fatigue, sleep and performance risks and countermeasures in analogs and in flight. Available findings do not qualify a long-lived mixed workforce without outside staffing.",
+      "year": 2025,
+      "status": "active",
+      "url": "https://www.nasa.gov/reference/risk-from-inadequate-sleep-and-irregular-schedules/"
+    },
+    "concordia": {
+      "org": "ESA, French Polar Institute and Italian Antarctic programme",
+      "project": "Concordia's 2026 isolated winter provided longitudinal crew and medical research and opportunities to study handover. Strong Earth institutions and outside replacement remain.",
+      "year": 2026,
+      "status": "active",
+      "url": "https://blogs.esa.int/concordia/2026/11/26/one-winter-five-experiments/"
+    },
+    "unicef-safeguard": {
+      "org": "UNICEF",
+      "project": "The 2025 organization safeguarding policy establishes practical reporting and accountability obligations for its programs. It is not field evidence for an independently governed space community.",
+      "year": 2025,
+      "status": "precedent",
+      "url": "https://www.unicef.org/media/171641/file/UNICEF_Policy_on_%20Safeguarding_June%202025.pdf.pdf"
+    },
+    "learning-passport": {
+      "org": "UNICEF Nigeria and TECNO",
+      "project": "The Learning Passport partnership reported 2026 deployment of blended and offline learning. It depends on terrestrial support for teachers, devices and servicing.",
+      "year": 2026,
+      "status": "active",
+      "url": "https://www.unicef.org/nigeria/press-releases/tecno-and-unicef-release-second-year-results-partnership-learning-passport-now"
+    },
+    "unicef-registry": {
+      "org": "UNICEF Innocenti",
+      "project": "Published practical cases and evidence on maintaining birth-registration services during climate-induced disasters. The cases have terrestrial authority and backup options.",
+      "year": 2026,
+      "status": "precedent",
+      "url": "https://www.unicef.org/innocenti/reports/securing-and-adapting-birth-registration-systems-response-climate-change-induced-disasters"
+    },
+    "iss-iga": {
+      "org": "International Space Station partner governments",
+      "project": "The 1998 ISS agreement allocates partner authority and jurisdiction. Earth remains available, and the agreement does not define rights for an independent settlement.",
+      "year": 1998,
+      "status": "precedent",
+      "url": "https://www.jaxa.jp/library/space_law/chapter_4/4-2-2-16/index_e.html"
+    },
+    "cospar": {
+      "org": "COSPAR Panel on Planetary Protection",
+      "project": "Publishes and maintains 2026 guidance for covered missions. Policy and scientific assessments do not prove a habitat boundary or certify an extrasolar site.",
+      "year": 2026,
+      "status": "active",
+      "url": "https://cosparhq.cnes.fr/cospar-policy-on-planetary-protection/"
+    },
+    "moon-site": {
+      "org": "NASA Moon Base teams and lunar delivery partners",
+      "project": "November 2026 awards seek lunar surface delivery, mobility and environmental knowledge. These are selected pathfinders and analog evidence for first-site work.",
+      "year": 2026,
+      "status": "active",
+      "url": "https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-technology-science-projects/"
+    },
+    "mo-xie": {
+      "org": "NASA JPL and MIT MOXIE team",
+      "project": "MOXIE produced 122 grams of oxygen in 16 Mars runs. The completed demonstration did not serve a crew or maintain long-term buffer refill.",
+      "year": 2023,
+      "status": "precedent",
+      "url": "https://www.jpl.nasa.gov/news/nasas-oxygen-generating-experiment-moxie-completes-mars-mission/"
+    },
+    "metzger": {
+      "org": "Philip Metzger and collaborators",
+      "project": "Published an industrial bootstrapping scenario for near-Earth and lunar resources. It is a modeling precedent, not an operating factory or dispatch capability.",
+      "year": 2016,
+      "status": "precedent",
+      "url": "https://arxiv.org/abs/1612.03238"
+    },
+    "mit-network": {
+      "org": "MIT space logistics researchers",
+      "project": "Published a lifecycle optimization method for time-expanded space logistics networks. The model does not show exported material without draining an actual community.",
+      "year": 2015,
+      "status": "precedent",
+      "url": "https://dspace.mit.edu/entities/publication/b96ef855-5036-4e68-9c59-58b2aefb9a01"
+    },
+    "nasa-crew-records": {
+      "org": "NASA Office of the Chief Health and Medical Officer",
+      "project": "NASA's crew health records program describes how medical records are preserved and protected for current crew. The documented controls do not establish independent record custody during interstellar care.",
+      "year": 2026,
+      "status": "active",
+      "url": "https://www.nasa.gov/reference/7-0-crew-health-records/"
+    }
+  },
+  "checks": {
+    "H01.1": {
+      "floor": [
+        2029,
+        2032,
+        2038
+      ],
+      "lag": 0,
+      "basis": "Existing ISS gas monitors and compact chamber hardware support a first installed calibration and fault campaign. Repeated drift and trace-contaminant testing produce the reference and slow finish cases.",
+      "teams": [
+        "iss-eclss"
+      ],
+      "match": "direct",
+      "research": "Fund an independent reference chain, blinded drift challenges and a second sensor path whose calibration can survive a supply outage."
+    },
+    "H01.2": {
+      "floor": [
+        2031,
+        2035,
+        2043
+      ],
+      "lag": 0,
+      "basis": "Allow time to assemble separately regulated occupied zones, rehearse loaded outages and repeat checks at unequal occupancy. Flight qualification of the final installation is separate.",
+      "teams": [
+        "iss-eclss"
+      ],
+      "match": "related",
+      "research": "Build a multi-compartment air rig and deliberately isolate distribution, power and sensing interfaces while accounting for actual reserve draw."
+    },
+    "H01.3": {
+      "floor": [
+        2030,
+        2035,
+        2044
+      ],
+      "lag": 0,
+      "basis": "ISS infrastructure gives a direct component starting point. Serviceable removal under peak demand needs loaded duty cycles and wear of the installed treatment design.",
+      "teams": [
+        "iss-eclss"
+      ],
+      "match": "direct",
+      "research": "Buy parallel removal-train trials and qualify replacement media, parts and independent capacity measurements under agreed demands."
+    },
+    "H01.4": {
+      "floor": [
+        2033,
+        2039,
+        2049
+      ],
+      "lag": 1,
+      "basis": "Gas-generation prototypes and buffering are feasible in early analogs. Reserve exhaustion and refill follow qualified end-use supply, with a residual integrated restart campaign.",
+      "teams": [
+        "iss-eclss",
+        "mo-xie"
+      ],
+      "match": "related",
+      "research": "Fund an outage and refill test using one accepted gas source and independently accessible makeup, leaving local atmospheric extraction optional."
+    },
+    "H02.1": {
+      "floor": [
+        2029,
+        2033,
+        2039
+      ],
+      "lag": 0,
+      "basis": "A potable-water analog can start with existing instruments. The relevant test is downstream failure inside occupied plumbing after upstream quality release.",
+      "teams": [
+        "iss-water",
+        "iss-eclss"
+      ],
+      "match": "related",
+      "research": "Build representative distal draw points. Use safe surrogates and independent observers for sampling, isolation and release under a failed distribution path."
+    },
+    "H02.2": {
+      "floor": [
+        2031,
+        2035,
+        2043
+      ],
+      "lag": 0,
+      "basis": "Reserve storage is established, while loaded restarts need independent fixtures, assisted access and a realistic reserve draw. Test on Earth before expanding the environment.",
+      "teams": [
+        "iss-water",
+        "artemis-egress"
+      ],
+      "match": "related",
+      "research": "Test staged reserve pull and accessible delivery after treatment, distribution or power branch loss and publish audited real usable volume."
+    },
+    "H02.3": {
+      "floor": [
+        2032,
+        2037,
+        2046
+      ],
+      "lag": 0,
+      "basis": "Existing testbeds shorten first hardware procurement. Independent end-of-life checks require installed duty exposure, service access and recovery testing under new parts.",
+      "teams": [
+        "iss-eclss",
+        "iss-water"
+      ],
+      "match": "direct",
+      "research": "Identify non-obvious life-limited items and qualify alternate supplies or stocks by timed local repair and restoration of measured throughput."
+    },
+    "H03.1": {
+      "floor": [
+        2029,
+        2034,
+        2042
+      ],
+      "lag": 0,
+      "basis": "Current flight troubleshooting and a history of compact fixtures support a backed-up hygiene analog. Several safe loaded duty cases are needed beyond a small crew flight.",
+      "teams": [
+        "orion-toilet",
+        "tcps"
+      ],
+      "match": "related",
+      "research": "Prototype accessible standalone collection and reserve storage, then verify occupancy, handling and accounting during a downstream processing outage."
+    },
+    "H03.2": {
+      "floor": [
+        2032,
+        2037,
+        2048
+      ],
+      "lag": 0,
+      "basis": "Mixed waste processing is in development. Independent quality and destination acceptance across variable loads dominate the evaluation time.",
+      "teams": [
+        "tcps"
+      ],
+      "match": "direct",
+      "research": "Track outgoing lots and reject storage by class, and buy qualified recovery only where use and non-harmful containment can be demonstrated."
+    },
+    "H04.1": {
+      "floor": [
+        2034,
+        2041,
+        2054
+      ],
+      "lag": 0,
+      "basis": "Three repeated representative staple cycles and independent reconciliation add serial observation time. Strong sensitivity to nursery scale, built environment and independent assays.",
+      "teams": [
+        "melissa"
+      ],
+      "match": "direct",
+      "research": "Support multi-compartment reproduction of element and salt ledgers, blind missing-input checks and a maintained inventory for limiting nutrients."
+    },
+    "H04.2": {
+      "floor": [
+        2030,
+        2036,
+        2045
+      ],
+      "lag": 0,
+      "basis": "Earth seed storage methods transfer to candidate testbeds. Representative aging, at least one germination validation, and independently stored lots set the minimum qualification time.",
+      "teams": [
+        "ars-seed",
+        "melissa"
+      ],
+      "match": "related",
+      "research": "Fund viability tests over the proposed storage conditions, tracked seed refresh, and a seed reserve that remains sufficient after loss of either facility."
+    },
+    "H05.1": {
+      "floor": [
+        2033,
+        2040,
+        2051
+      ],
+      "lag": 0,
+      "basis": "Food safety and formulation experience make a menu-basket analog feasible. Reproducing edible yield, preparation and use across diets and multiple seasons takes longer.",
+      "teams": [
+        "nasa-food",
+        "mars-to-table"
+      ],
+      "match": "direct",
+      "research": "Run accessible full menus with measured consumption and water, thermal and labor needs, and separate the performance of candidate staple systems from short crop display."
+    },
+    "H05.2": {
+      "floor": [
+        2034,
+        2041,
+        2053
+      ],
+      "lag": 0,
+      "basis": "Real storage aging, independent lot release and working preparation after a lost utility are evidence that models and menu competitions cannot provide.",
+      "teams": [
+        "nasa-food",
+        "mars-to-table"
+      ],
+      "match": "direct",
+      "research": "Invest in routine lot acceptance and real-time aging, then test accessible reserve dishes that can be prepared on independent utility paths."
+    },
+    "H06.1": {
+      "floor": [
+        2032,
+        2038,
+        2050
+      ],
+      "lag": 0,
+      "basis": "The ISS study and current trade studies inform components. The schedule includes a year-equivalent textile duty load and hygienic water-loop integration.",
+      "teams": [
+        "laundry-iss",
+        "nasa-logistics"
+      ],
+      "match": "direct",
+      "research": "Build a loaded candidate laundry with measured maintenance and output quality. Verify off-spec discharge isolation and total service cost beside extra garment stock."
+    },
+    "H06.2": {
+      "floor": [
+        2034,
+        2042,
+        2055
+      ],
+      "lag": 0,
+      "basis": "Clothing logistics and reclamation need distinct evidence from cleaning. Repeated production from specified materials and user/quality release drive the window.",
+      "teams": [
+        "nasa-logistics",
+        "laundry-iss"
+      ],
+      "match": "related",
+      "research": "Contract repair and remanufacture pilots for representative apparel, bed linen and filtration fabrics with separate durability and inspection criteria."
+    },
+    "H07.1": {
+      "floor": [
+        2032,
+        2038,
+        2049
+      ],
+      "lag": 0,
+      "basis": "Pressure and smoke barriers have qualified short flight examples, but repeated segmented repair and witnessed leak acceptance require an integrated article and dust or thermal-cycle cases.",
+      "teams": [
+        "saffire",
+        "iss-eclss"
+      ],
+      "match": "related",
+      "research": "Purchase an accessible pressure-module demonstrator with independently inspectable boundaries, operating interface standards and locally replaceable service parts."
+    },
+    "H07.2": {
+      "floor": [
+        2029,
+        2033,
+        2041
+      ],
+      "lag": 0,
+      "basis": "A ground mockup can qualify signs, routes, controls and assistive access ahead of vehicle qualification. A larger set of occupancy and visibility cases slows integration.",
+      "teams": [
+        "artemis-egress"
+      ],
+      "match": "related",
+      "research": "Co-design physical mockups with disability and evacuation experts and verify access under safe low-visibility and blocked-route simulations."
+    },
+    "H08.1": {
+      "floor": [
+        2032,
+        2037,
+        2047
+      ],
+      "lag": 0,
+      "basis": "Short-duration thermal hardware is mature. Loaded occupied-side service branches require fixture integration and outage tests using peak clinic, refrigeration and refuge loads.",
+      "teams": [
+        "artemis-thermal",
+        "iss-eclss"
+      ],
+      "match": "related",
+      "research": "Fund independent load shedding and temperature measurement at each occupied service point while external heat rejection remains a separately qualified input."
+    },
+    "H08.2": {
+      "floor": [
+        2030,
+        2034,
+        2042
+      ],
+      "lag": 0,
+      "basis": "Condensation diagnostics derive from occupied cabin and HVAC experience. The test has to reproduce moisture pulses and maintenance access at actual vulnerable surfaces.",
+      "teams": [
+        "artemis-thermal",
+        "iss-eclss"
+      ],
+      "match": "direct",
+      "research": "Instrument behind panels and other moisture-sensitive interfaces in integrated habitat trials with safe humidity loads and tested removal/access."
+    },
+    "H09.1": {
+      "floor": [
+        2030,
+        2036,
+        2046
+      ],
+      "lag": 0,
+      "basis": "A calibrated route-class exposure and shelter measurement campaign can qualify the test configuration. The radiation environment of a specific interstellar corridor still needs route data.",
+      "teams": [
+        "artemis-dosimetry",
+        "nasa-rad"
+      ],
+      "match": "direct",
+      "research": "Fund colocated benchmark detectors, independent model comparisons and positioned measurements with explicit resolution and environmental limits."
+    },
+    "H09.2": {
+      "floor": [
+        2033,
+        2041,
+        2055
+      ],
+      "lag": 2,
+      "basis": "After exposure records arrive, independent adult risk review and occupied shelter access and capacity testing take another campaign. The dates apply to an adult prototype case.",
+      "teams": [
+        "artemis-dosimetry",
+        "nasa-rad"
+      ],
+      "match": "related",
+      "research": "Validate usable refuge capacity, survival utilities and time-to-shelter alongside measured exposure, and leave untested populations and conditions explicitly outside the claim."
+    },
+    "H10.1": {
+      "floor": [
+        2037,
+        2048,
+        2068
+      ],
+      "lag": 0,
+      "basis": "A representative occupied rotating structure needs new mechanical integration and safe human-factors verification beyond a terrestrial centrifuge. The floor qualifies geometry and interfaces only.",
+      "teams": [
+        "ag-bresa"
+      ],
+      "match": "related",
+      "research": "Buy early unoccupied mechanical and component tests followed by independently overseen adult functional analogs. Compare with surface-gravity site options."
+    },
+    "H11.1": {
+      "floor": [
+        2032,
+        2038,
+        2048
+      ],
+      "lag": 0,
+      "basis": "Published 91-day tests and current monitoring programmes give a path to a traceable ground ledger. Interoperable measurement and discrepancy detection precede long running demonstrations.",
+      "teams": [
+        "closed-habitat",
+        "iss-eclss"
+      ],
+      "match": "direct",
+      "research": "Create public measurement boundaries and independent instrumentation teams, including tracked emergency stocks and withdrawal logs."
+    },
+    "H11.2": {
+      "floor": [
+        2039,
+        2047,
+        2062
+      ],
+      "lag": 0,
+      "basis": "An integrated ground article must pass individual and interacting fault cases at the declared load. Mature electrolyzers and water systems do not determine recovery of coupled loops.",
+      "teams": [
+        "closed-habitat",
+        "iss-eclss"
+      ],
+      "match": "related",
+      "research": "Fund repeated safe cross-loop fault insertion and independent reserve accounting. Avoid scheduling an inhabited flight as the first compound-fault experiment."
+    },
+    "H12.1": {
+      "floor": [
+        2031,
+        2035,
+        2043
+      ],
+      "lag": 0,
+      "basis": "Blinded clinical simulations and current decision-support programs make a prototype diagnostic workflow credible. Assessment includes calibration, ambiguous results, reduced staffing and the boundary for care.",
+      "teams": [
+        "amo",
+        "bas-medicine"
+      ],
+      "match": "direct",
+      "research": "Build independent physician and allied-health assessment of varied nonprocedural simulator cases. Qualify when a diagnostic output can be relied on and how uncertainty is shown."
+    },
+    "H12.2": {
+      "floor": [
+        2030,
+        2034,
+        2042
+      ],
+      "lag": 0,
+      "basis": "Earth-independent support can be assessed in existing simulation centers. A representative team needs repeated blind drills with degraded staffing and timed available alternatives.",
+      "teams": [
+        "amo",
+        "nhs-resilience",
+        "bas-medicine"
+      ],
+      "match": "direct",
+      "research": "Fund supervised simulations across several service mixes and adoption of an explicitly limited local stabilization-to-refuge workflow."
+    },
+    "H12.3": {
+      "floor": [
+        2033,
+        2040,
+        2051
+      ],
+      "lag": 0,
+      "basis": "This is continuity of simulated chronic and rehabilitation services, with representative handovers and care needs across prolonged follow-up. It does not qualify long-term population physiology.",
+      "teams": [
+        "bas-medicine",
+        "who-age"
+      ],
+      "match": "related",
+      "research": "Include long-stay remote analogs, repeat visits and respite coverage in the clinical service research rather than measuring acute events alone."
+    },
+    "H12.4": {
+      "floor": [
+        2030,
+        2035,
+        2044
+      ],
+      "lag": 0,
+      "basis": "Terrestrial service continuity provides proven exercise methods. A habitat simulation still needs a separate clean pathway, supply independence and reoccupation assurance.",
+      "teams": [
+        "nhs-resilience",
+        "iss-eclss"
+      ],
+      "match": "related",
+      "research": "Fund clinic/habitat joint continuity exercises with inert indicators and approved clearance. Track service loss and staffing instead of testing biological agents."
+    },
+    "H12.5": {
+      "floor": [
+        2028,
+        2032,
+        2038
+      ],
+      "lag": 0,
+      "basis": "A synthetic records test can start early with existing program rules. Repeat custody, authorizations, privacy and correction tests under offline service loss and successor access.",
+      "teams": [
+        "nasa-crew-records",
+        "amo"
+      ],
+      "match": "related",
+      "research": "Qualify independently runnable records, recovery from a missing custodian, and minimum necessary access through observed clinic workflows."
+    },
+    "H12.6": {
+      "floor": [
+        2031,
+        2036,
+        2047
+      ],
+      "lag": 1,
+      "basis": "Fit-for-purpose service tests can build on current calibration standards. Allow residual clinic acceptance after independent reference evidence, then test replacement inventory and time bounds.",
+      "teams": [
+        "nist-calibration",
+        "amo"
+      ],
+      "match": "related",
+      "research": "Design reliable interfaces and fixtures with biomedical manufacturers, and verify a representative local repair reproduces clinically accepted performance before use."
+    },
+    "H12.7": {
+      "floor": [
+        2032,
+        2038,
+        2047
+      ],
+      "lag": 0,
+      "basis": "Clinical simulation and mature terrestrial standards justify a simulation window. This check assesses service readiness and equipment fit, not pregnancy or developmental safety in space.",
+      "teams": [
+        "who-mnch",
+        "nhs-resilience"
+      ],
+      "match": "related",
+      "research": "Support independently designed maternal and pediatric simulations, equipment fit, dependent consent, backup roles and explicit escalation or unsupported cases."
+    },
+    "H13.1": {
+      "floor": [
+        2031,
+        2036,
+        2047
+      ],
+      "lag": 0,
+      "basis": "Terrestrial dentistry and polar clinic logistics support a bounded simulator. NASA lists a historical dental research gap as closed, yet an independently operating dental service still needs staffing, supply and instrument-loss tests.",
+      "teams": [
+        "bas-medicine"
+      ],
+      "match": "related",
+      "research": "Acquire a remote-care readiness exercise, oral-health coverage and suppliers separate from the main clinic inventory, with accepted training and replenish-or-defer decisions."
+    },
+    "H14.1": {
+      "floor": [
+        2033,
+        2038,
+        2052
+      ],
+      "lag": 0,
+      "basis": "Real-time aging and storage-excursion evidence are calendar constraints for selected products. Dates are for a limited formulary at an explicit tested storage horizon.",
+      "teams": [
+        "nasa-pharma"
+      ],
+      "match": "direct",
+      "research": "Fund an independent product quality and retained-sample program. Test actual shipment and cooling excursions and maintain lot-specific release evidence."
+    },
+    "H14.2": {
+      "floor": [
+        2033,
+        2039,
+        2053
+      ],
+      "lag": 0,
+      "basis": "Clinical supply coverage depends on the sampled service mix and independently accepted substitutes. The date applies to a bounded trial, not a renewable pharmacy across generations.",
+      "teams": [
+        "nasa-pharma",
+        "nhs-resilience"
+      ],
+      "match": "related",
+      "research": "Measure clinical demand and reserve use under disrupted delivery. Prequalify necessary alternatives and declare when there is no safe substitute."
+    },
+    "H14.3": {
+      "floor": [
+        2031,
+        2036,
+        2048
+      ],
+      "lag": 0,
+      "basis": "Earth hospital service and equipment providers establish accepted readiness measures. A disconnected clinic needs verified turnaround, local operating limits and redundant consumables.",
+      "teams": [
+        "nhs-resilience",
+        "bas-medicine"
+      ],
+      "match": "related",
+      "research": "Buy approved reusable-instrument service assessment, local quality verification and load-testing of clean supply inventory, with appropriate clinical oversight."
+    },
+    "H15.1": {
+      "floor": [
+        2030,
+        2035,
+        2045
+      ],
+      "lag": 0,
+      "basis": "Adult care and community service models support ground roster tests. Replication across disability, dependent and surge needs is essential before wider claims.",
+      "teams": [
+        "who-age",
+        "nhs-resilience"
+      ],
+      "match": "related",
+      "research": "Fund co-designed role duplication and caregiver rest/absence simulations linked to maintenance and power staffing so combined demand is counted once."
+    },
+    "H15.2": {
+      "floor": [
+        2029,
+        2033,
+        2041
+      ],
+      "lag": 0,
+      "basis": "Civil child protection policy already exists on Earth. Claims here are independent access and response in a representative tabletop or analog under loss of the normal supervisor.",
+      "teams": [
+        "unicef-safeguard"
+      ],
+      "match": "related",
+      "research": "Independently exercise accessible reporting, consent, retaliation safeguards and immediate access to support, including an alternative authority."
+    },
+    "H16.1": {
+      "floor": null,
+      "lag": 0,
+      "basis": "No defensible completion date for pregnancy safety in the actual habitat, even if H09–H12 mature. A site-specific ethics and clinical evidence review can be scoped in 1–3 years after a sufficiently defined environment and suitable evidence are available.",
+      "teams": [],
+      "match": "none",
+      "research": "Fund lawful synthesis of existing evidence, physical monitoring and an independent rights-led decision boundary. Keep unresolved risks tied to the actual habitat rather than commissioning human exposure."
+    },
+    "H16.2": {
+      "floor": null,
+      "lag": 0,
+      "basis": "Pediatric clearance needs defensible evidence at the required life stages and durations in the target habitat. A 1–3 year evidence-integration effort is possible after pertinent data are available, with no forecast for obtaining those data.",
+      "teams": [],
+      "match": "none",
+      "research": "Fund independent gap review and appropriate comparative measurement beyond adults. Protect participation and preserve a no-go for unsupported developmental claims."
+    },
+    "H16.3": {
+      "floor": null,
+      "lag": 0,
+      "basis": "Aging effects are a decades-scale question. A short-duration adult comparator cannot predict healthy function over a lifespan. Revisit qualification after relevant long-duration evidence accumulates.",
+      "teams": [
+        "nasa-twins",
+        "who-age"
+      ],
+      "match": "related",
+      "research": "Support long-term lawful health observation where relevant, standards for uncertainty, and capacity simulation that acknowledges unsupported lifetime endpoints."
+    },
+    "H17.1": {
+      "floor": [
+        2029,
+        2034,
+        2043
+      ],
+      "lag": 0,
+      "basis": "Existing sleep and lighting work supports a reported shift-rotation test. Multiple groups and long duty cycles are needed to separate effects of schedule, light, workload and noise.",
+      "teams": [
+        "nasa-sleep",
+        "chapea"
+      ],
+      "match": "direct",
+      "research": "Reproduce testing across representative teams and unexpected safe drills, with verified rest access and measurement of operational and welfare outcomes."
+    },
+    "H17.2": {
+      "floor": [
+        2030,
+        2036,
+        2046
+      ],
+      "lag": 0,
+      "basis": "Polar and long-duration analogs identify needs under actual isolation. The test requires voluntary assessment of whether private support works when usual clinical or civic staffing is disrupted.",
+      "teams": [
+        "concordia",
+        "chapea"
+      ],
+      "match": "related",
+      "research": "Invest in confidential peer, specialist and bereavement support paths that remain available without a sponsor or ordinary supervisor."
+    },
+    "H18.1": {
+      "floor": [
+        2029,
+        2035,
+        2045
+      ],
+      "lag": 0,
+      "basis": "Station and polar crew handover already inform the process. The independent local-certification claim needs two complete taught and evaluated successor cycles.",
+      "teams": [
+        "concordia",
+        "bas-medicine"
+      ],
+      "match": "related",
+      "research": "Build a representative local apprenticeship and recertification program. Remove original instructors from a blind repeat and verify actual performance."
+    },
+    "H18.2": {
+      "floor": [
+        2028,
+        2033,
+        2042
+      ],
+      "lag": 0,
+      "basis": "Offline terrestrial learning deployments make an education continuity experiment plausible. Staffing, accessibility, age-based services and outage restoration are the additions.",
+      "teams": [
+        "learning-passport"
+      ],
+      "match": "direct",
+      "research": "Fund learner and teacher exercises during network and instructor loss, alongside independent accessibility and safeguarding review."
+    },
+    "H20.1": {
+      "floor": [
+        2029,
+        2034,
+        2045
+      ],
+      "lag": 0,
+      "basis": "A studied civil charter and adverse-decision exercises can be completed before flight hardware. Enforceable authority depends on the participating institutions and actual place.",
+      "teams": [
+        "iss-iga",
+        "unicef-safeguard"
+      ],
+      "match": "related",
+      "research": "Fund independent resident and rights review of an accessible grievance process and verify that upheld remedies change real simulated service outcomes."
+    },
+    "H20.2": {
+      "floor": [
+        2028,
+        2032,
+        2039
+      ],
+      "lag": 0,
+      "basis": "Civil continuity and multinational crew precedents support a tabletop phase. Repeat the authority and expiry exercises with different reviewers and loss of ordinary communications.",
+      "teams": [
+        "iss-iga",
+        "nhs-resilience"
+      ],
+      "match": "related",
+      "research": "Write a limited time-bound authority handoff with outside communications unavailable and exhibit auditable return to ordinary civilian governance."
+    },
+    "H20.3": {
+      "floor": [
+        2030,
+        2034,
+        2044
+      ],
+      "lag": 0,
+      "basis": "Existing terrestrial emergency civil registration provides a workable analog. Independent identity authority and an outage-resilient local records service are open.",
+      "teams": [
+        "unicef-registry"
+      ],
+      "match": "related",
+      "research": "Test bounded registration, verification and correction after loss of custodian and network. Keep personal information synthetic until there is lawful oversight."
+    },
+    "H20.4": {
+      "floor": [
+        2029,
+        2033,
+        2043
+      ],
+      "lag": 0,
+      "basis": "Computational and rights tests can run with synthetic cases. The hard case is valid aggregate decisions, usable appeals and separation from sensitive individual histories.",
+      "teams": [
+        "nasa-crew-records",
+        "unicef-registry"
+      ],
+      "match": "related",
+      "research": "Support joint model, care and privacy evaluation with blind requests and an external rights unit. Require reproducible aggregates and auditable denials."
+    },
+    "H21.1": {
+      "floor": [
+        2038,
+        2047,
+        2064
+      ],
+      "lag": 0,
+      "basis": "A full refuge load with independent services requires a larger installed habitat and meaningful residence load. Earth-rescue testing supports a prototype only.",
+      "teams": [
+        "artemis-egress",
+        "iss-eclss"
+      ],
+      "match": "related",
+      "research": "Build and sustain a separate refuge under full declared loads while explicitly severing each shared service, and meter endurance through a simulated recovery interval."
+    },
+    "H21.2": {
+      "floor": [
+        2032,
+        2039,
+        2051
+      ],
+      "lag": 1,
+      "basis": "Allow serial dispatch trials after accessible module interfaces pass. Safe Earth analog route selection can precede dynamically deployed infrastructure.",
+      "teams": [
+        "artemis-egress"
+      ],
+      "match": "related",
+      "research": "Develop evacuation accountability, alternative routes and mobility support through repeated timed drills, including loss of first route and independent evaluation."
+    },
+    "H22.1": {
+      "floor": [
+        2030,
+        2036,
+        2046
+      ],
+      "lag": 0,
+      "basis": "A terrestrial or Solar System analog can deliver a reproducible baseline and protected inventory. An actual distant boundary depends on arrival and its own observations.",
+      "teams": [
+        "cospar",
+        "moon-site"
+      ],
+      "match": "related",
+      "research": "Use independent remote sensing and commissioned site survey to agree on measurable boundaries, exclusion conditions and evidence gaps before contact."
+    },
+    "H22.2": {
+      "floor": [
+        2033,
+        2039,
+        2051
+      ],
+      "lag": 1,
+      "basis": "After a validated analog boundary, allow a series of independently witnessed containment exercises. The estimate applies to inert, degraded ground or in-system testing.",
+      "teams": [
+        "cospar",
+        "tcps"
+      ],
+      "match": "related",
+      "research": "Buy monitoring coverage across occupancy and off-nominal evacuation and independently verify detection, decision authority and evidence before reopening."
+    },
+    "H23.1": {
+      "floor": [
+        2059,
+        2080,
+        2124
+      ],
+      "lag": 0,
+      "basis": "Applies to a decade-class Earth or Solar System demonstrator only. Start at least ten years before claiming whole-trial observations, and verify expiry, wear and material replacement on top of initial stocks.",
+      "teams": [
+        "closed-habitat",
+        "iss-eclss",
+        "moon-site"
+      ],
+      "match": "related",
+      "research": "Fund a long-lived independently audited facility, selected real end-of-life renewals and separate credit limits for finite stocks and qualified renewable production."
+    },
+    "H24.1": {
+      "floor": null,
+      "lag": 1,
+      "basis": "Actual distinct stellar settlements are prerequisites. After both are occupied, one to three local operating cycles could establish installed independence and civic continuity in the tested case. It does not establish multiple generations.",
+      "teams": [],
+      "match": "none",
+      "research": "Fund in-system institutional and utilities rehearsals and common-provider audits now while preserving the separate as-installed interstellar gate."
+    },
+    "H24.2": {
+      "floor": null,
+      "lag": 0,
+      "basis": "Applies to a locally dispatched successor seed only. After an independent origin actually has excess output and qualified staging, test at least one complete dispatch cycle plus origin repair and replacement; its duration depends on the export manifest.",
+      "teams": [
+        "metzger",
+        "mit-network"
+      ],
+      "match": "related",
+      "research": "Fund auditable lifecycle logistics and physical export rehearsals on Earth or in-system. Compare independently launched Earth cargo as an alternative."
+    }
+  }
+}

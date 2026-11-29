@@ -1,0 +1,1700 @@
+{
+  "teams": {
+    "nasa-lcross": {
+      "org": "NASA Ames",
+      "project": "LCROSS impact-plume observations detected water at one lunar location. Impact sampling does not determine mineable reserve or grade distribution.",
+      "year": 2010,
+      "status": "precedent",
+      "url": "https://doi.org/10.1126/science.1186986"
+    },
+    "nasa-viper": {
+      "org": "NASA Ames and NASA lunar delivery partners",
+      "project": "VIPER mission team documented rover and science operations for lunar polar volatile mapping in 2026. This is reconnaissance planning and instrument work, without completed mineable-reserve evidence.",
+      "year": 2026,
+      "status": "active",
+      "url": "https://ntrs.nasa.gov/api/citations/20260000802/downloads/viper-2026-01-30.pdf"
+    },
+    "cim-reserve": {
+      "org": "Canadian Institute of Mining, Metallurgy and Petroleum",
+      "project": "Mineral estimation committee published Earth's resource and reserve practice for sampling, recovery and uncertainty. Applying it off Earth requires field validation.",
+      "year": 2019,
+      "status": "precedent",
+      "url": "https://mrmr.cim.org/media/1146/cim-mrmr-bp-guidelines_2019_may2022.pdf"
+    },
+    "nasa-ipex": {
+      "org": "NASA Kennedy",
+      "project": "Current NASA lunar surface technologies include IPEx, a lightweight counter-rotating excavator designed to dig and haul regolith. The planned mission delivery mass is a design target.",
+      "year": 2026,
+      "status": "active",
+      "url": "https://www.nasa.gov/lunar-surface-technology/"
+    },
+    "nasa-break-ice": {
+      "org": "NASA Centennial Challenges and challenge teams",
+      "project": "Break the Ice contest measured excavation and haulage in simulated icy lunar material. It did not qualify a processing or long-term robotic repair system.",
+      "year": 2024,
+      "status": "precedent",
+      "url": "https://ntrs.nasa.gov/citations/20240015957"
+    },
+    "mst-beneficiation": {
+      "org": "Missouri University of Science and Technology and NASA Flight Opportunities",
+      "project": "Parabolic-flight testing of regolith enrichment hardware in simulated lunar gravity. Flight trials address separation physics, without plant throughput or waste-closure evidence.",
+      "year": 2025,
+      "status": "precedent",
+      "url": "https://techport.nasa.gov/projects/158644"
+    },
+    "nasa-milling": {
+      "org": "Interlune and NASA Flight Opportunities",
+      "project": "Parabolic testing measured a mill processing regolith simulant under brief reduced gravity. Multi-lot integrated receiving remains open.",
+      "year": 2024,
+      "status": "precedent",
+      "url": "https://www.nasa.gov/stmd-flight-opportunities/flight-summaries/testing-30-technologies-on-parabolic-flights-in-2024/"
+    },
+    "jpl-moxie": {
+      "org": "NASA JPL, MIT and MOXIE team",
+      "project": "MOXIE generated 122 grams of oxygen on Mars over 16 runs. The completed flight experiment stopped short of industrial throughput and storage handoff.",
+      "year": 2023,
+      "status": "precedent",
+      "url": "https://www.jpl.nasa.gov/news/nasas-oxygen-generating-experiment-moxie-completes-mars-mission/"
+    },
+    "nasa-card": {
+      "org": "NASA Johnson, NASA Glenn, NASA Kennedy and Sierra Space",
+      "project": "CaRD tested solar-coupled oxygen extraction hardware using lunar simulant on Earth. Equipment-level integration leaves on-surface duty and maintenance to later work.",
+      "year": 2026,
+      "status": "precedent",
+      "url": "https://www.nasa.gov/centers-and-facilities/johnson/sunlight-extracts-oxygen-from-regolith-using-solar-chemistry/"
+    },
+    "lunar-resources-mre": {
+      "org": "NASA Kennedy and Lunar Resources",
+      "project": "Published molten regolith electrolysis study used 25 kg of simulant and reported nine hours of vacuum electrolysis. Site product and maintenance evidence remain open.",
+      "year": 2026,
+      "status": "precedent",
+      "url": "https://ntrs.nasa.gov/citations/20260006167"
+    },
+    "lomax": {
+      "org": "University of Glasgow and ESA research partners",
+      "project": "Laboratory work recovered oxygen and mixed metallic products from a lunar regolith simulant. This did not release standardized parts-grade metal to a refiner at a destination.",
+      "year": 2020,
+      "status": "precedent",
+      "url": "https://opus.lib.uts.edu.au/handle/10453/140630"
+    },
+    "nasa-iss-water": {
+      "org": "NASA station life support teams",
+      "project": "Brine Processor Assembly and companion ISS systems reached a 98 percent water-recovery test milestone. The measured stream is a spacecraft life-support analogue for process separations.",
+      "year": 2023,
+      "status": "precedent",
+      "url": "https://www.nasa.gov/missions/station/iss-research/nasa-achieves-water-recovery-milestone-on-international-space-station/"
+    },
+    "nasa-rmm3": {
+      "org": "NASA Goddard",
+      "project": "Robotic Refueling Mission 3 demonstrated several tool operations but lost the cryogen after a hardware issue. Its experience informs safe storage and transfer qualification rather than proving closed transfer.",
+      "year": 2019,
+      "status": "precedent",
+      "url": "https://www.nasa.gov/isam/robotic-refueling-mission-3/"
+    },
+    "nist-am": {
+      "org": "NIST Engineering Laboratory",
+      "project": "Measurement Science for Additive Manufacturing program develops standards and measurements for metal feedstocks, process control, defects and qualification. Work remains terrestrial.",
+      "year": 2026,
+      "status": "active",
+      "url": "https://www.nist.gov/programs-projects/measurement-science-additive-manufacturing-program"
+    },
+    "nist-machine": {
+      "org": "NIST and machine tool research collaborators",
+      "project": "Machine-tool calibration and compensation research provides terrestrial examples of geometric error and independent verification. Off-Earth fixtures and austere maintenance are unqualified.",
+      "year": 2023,
+      "status": "precedent",
+      "url": "https://www.nist.gov/publications/machine-tool-calibration-measurement-modeling-and-compensation-machine-tool-errors"
+    },
+    "nist-trace": {
+      "org": "NIST Physical Measurement Laboratory",
+      "project": "Metrological Traceability guidance describes chain of calibration and uncertainty management for current terrestrial measurement systems. It does not provide a standalone off-Earth standards chain.",
+      "year": 2021,
+      "status": "precedent",
+      "url": "https://www.nist.gov/metrology/metrological-traceability"
+    },
+    "nist-purity": {
+      "org": "NIST CHIPS Metrology",
+      "project": "The purity and contaminant project develops standard reference materials and trace contaminant measurements for semiconductor inputs, with application to terrestrial manufacturing.",
+      "year": 2024,
+      "status": "active",
+      "url": "https://www.nist.gov/programs-projects/metrology-purity-and-contaminants-solid-materials"
+    },
+    "nasa-flaw": {
+      "org": "NASA Engineering and Safety Center and NASA standards program",
+      "project": "NASA-STD-5009C defines detectable flaw and nondestructive evaluation evidence for fracture-critical metal components, not field detection in a standalone workshop.",
+      "year": 2023,
+      "status": "precedent",
+      "url": "https://standards.nasa.gov/node/249"
+    },
+    "esa-metal": {
+      "org": "ESA, Airbus and CNES",
+      "project": "ESA reported that its ISS Metal 3D Printer produced its first full metal sample in August 2024 from flown feedstock. The orbital test demonstrated printing in microgravity and planned comparison with Earth samples. Industrial throughput and locally made feedstock remained outside the experiment.",
+      "year": 2024,
+      "status": "precedent",
+      "url": "https://www.esa.int/media-advisories/news-media/media/media-advisories/n-49-2024-esa-3d-prints-first-metal-part-on-the-international-space-station"
+    },
+    "regolith-fiber": {
+      "org": "Lunar regolith fibre study authors",
+      "project": "Laboratory study drew fibres from lunar simulant and examined processing response. The test did not qualify an operational thermal/electrical or reinforced part.",
+      "year": 2025,
+      "status": "precedent",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0273117725005319"
+    },
+    "regolith-ceramic": {
+      "org": "Lunar regolith heating study authors",
+      "project": "Vacuum microwave tests characterized heating of basaltic lunar simulant. This is a materials processing analogue without a site-scale service record.",
+      "year": 2024,
+      "status": "precedent",
+      "url": "https://www.nature.com/articles/s41598-024-79504-x"
+    },
+    "nasa-dust-test": {
+      "org": "NASA Johnson",
+      "project": "The Lunar Development and Test Facility supports Artemis hardware testing in dirty environments. Repeated local replacement qualification is separate from facility access.",
+      "year": 2026,
+      "status": "active",
+      "url": "https://www.nasa.gov/centers-and-facilities/johnson/nasas-lunar-development-and-test-facility-prepares-artemis-hardware-for-moon/"
+    },
+    "nasa-seal": {
+      "org": "NASA Glenn and Northrop Grumman research team",
+      "project": "A terrestrial lunar docking and hatch seal campaign measured leakage response for different protection configurations and dust loads.",
+      "year": 2023,
+      "status": "precedent",
+      "url": "https://ntrs.nasa.gov/citations/20230015308"
+    },
+    "nasa-refabricator": {
+      "org": "NASA Marshall and Tethers Unlimited",
+      "project": "ISS Refabricator was returned without completing its planned plastic recycling demonstration. Broken filament and debris were identified as likely contributors, providing failure evidence.",
+      "year": 2025,
+      "status": "precedent",
+      "url": "https://ntrs.nasa.gov/api/citations/20250004020/downloads/ISM%20Portfolio%20Plan%20Baseline%20for%20Public%20Release%20R1c.pdf"
+    },
+    "nist-powder": {
+      "org": "NIST Engineering Laboratory",
+      "project": "Repeated terrestrial stainless steel powder reuse was studied for material and part properties. A reclaimed route from mixed end-of-life scrap needs separate acceptance.",
+      "year": 2016,
+      "status": "precedent",
+      "url": "https://www.nist.gov/publications/effects-powder-recycling-stainless-steel-powder-and-built-material-properties-metal"
+    },
+    "argonne-cathode": {
+      "org": "Argonne National Laboratory and ReCell researchers",
+      "project": "Published a direct-recycling cathode upcycling experiment for selected lithium-ion material. The experiment is not a site-independent battery production loop.",
+      "year": 2024,
+      "status": "precedent",
+      "url": "https://www.anl.gov/argonne-scientific-publications/pub/193813"
+    },
+    "nist-chips-pack": {
+      "org": "NIST CHIPS R&D and packaging award recipients",
+      "project": "The National Advanced Packaging Manufacturing Program finances US pilot development including substrates, thermal interfaces and assembly integration. The funded work targets terrestrial manufacturing.",
+      "year": 2025,
+      "status": "active",
+      "url": "https://www.nist.gov/news-events/news/2025/01/us-department-commerce-announces-14-billion-final-awards-support-next"
+    },
+    "nist-chips-2026": {
+      "org": "NIST CHIPS R&D Office",
+      "project": "The 2026 broad agency announcement solicits terrestrial R&D in semiconductor process, packaging, metrology and manufacturing. The solicitation identifies research scope rather than delivered technology.",
+      "year": 2026,
+      "status": "active",
+      "url": "https://www.nist.gov/system/files/documents/2026/09/10/CRDO%20BAA_final.pdf"
+    },
+    "nist-overlay": {
+      "org": "NIST nanometrology researchers",
+      "project": "Critical dimension and alignment metrology research establishes measurement methods used during semiconductor patterning. This does not establish independently recoverable tools.",
+      "year": 2010,
+      "status": "precedent",
+      "url": "https://www.nist.gov/publications/critical-dimension-and-overlay-metrology"
+    },
+    "berkeley-fab": {
+      "org": "University of California, Berkeley Marvell NanoLab",
+      "project": "Shared research fab lists cleanroom process, mask, film, etch, probe and machine-shop capabilities. Its operating shared facility still relies on terrestrial supply and service networks.",
+      "year": 2026,
+      "status": "active",
+      "url": "https://nanolab.berkeley.edu/public/capabilities/capabilities.shtml"
+    },
+    "nasa-sic": {
+      "org": "NASA Glenn Microsystems Fabrication Laboratory",
+      "project": "Prototypes of relatively simple silicon carbide circuits endured simulated Venus environments. The technical result informs low-complexity architecture but was not a local replenishment demonstration.",
+      "year": 2018,
+      "status": "precedent",
+      "url": "https://science.nasa.gov/science-research/science-enabling-technology/technology-highlights/integrated-circuits-to-enable-exploration-of-the-harshest-environments-in-the-solar-system/"
+    },
+    "nasa-eee": {
+      "org": "NASA Office of Safety and Mission Assurance",
+      "project": "Electrical and electronic parts assurance covers procurement, screening and qualification for spacecraft, with separate reliability and application acceptance.",
+      "year": 2017,
+      "status": "precedent",
+      "url": "https://standards.nasa.gov/sites/default/files/standards/NASA/Baseline/0/nasa-std-873910.pdf"
+    },
+    "nasa-printed": {
+      "org": "NASA Goddard and Wallops Flight Facility",
+      "project": "A space flight experiment tested printed electronics for instrumentation. It supplies a precedent for simple conductive structures, not an autonomous printed electronics factory.",
+      "year": 2023,
+      "status": "precedent",
+      "url": "https://www.nasa.gov/technology/goddard-tech/wallops-engineers-test-printed-electronics-in-space/"
+    },
+    "nasa-minicast": {
+      "org": "NASA Marshall, Redwire, Honeybee Robotics and Yank Technologies",
+      "project": "NASA announced Moon Base component awards in November 2026 for solar generation, energy storage and wireless transfer for miniCAST. Work is scoped to components before integrated procurement.",
+      "year": 2026,
+      "status": "active",
+      "url": "https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-technology-science-projects/"
+    },
+    "nasa-irosa": {
+      "org": "NASA ISS operations and iROSA partners",
+      "project": "Flight program installed roll-out solar arrays, with the last installation recorded in November 2026. The completed programme demonstrates serviceable deployable hardware in Earth orbit.",
+      "year": 2026,
+      "status": "precedent",
+      "url": "https://www.nasa.gov/blogs/spacestation/2026/11/05/spacewalk-begins-to-install-last-roll-out-solar-array/"
+    },
+    "nasa-dust-shield": {
+      "org": "NASA Kennedy and Firefly Aerospace",
+      "project": "Electrodynamic Dust Shield operated on the lunar surface on Blue Ghost. Results establish field dust-removal evidence for particular test surfaces and duration.",
+      "year": 2025,
+      "status": "precedent",
+      "url": "https://www.nasa.gov/image-article/nasas-dust-shield-successfully-repels-lunar-regolith-on-moon/"
+    },
+    "nasa-lr1": {
+      "org": "NASA Glenn and DOE partners",
+      "project": "Lunar Reactor-1 industry solicitation specifies a 20 kW electrical lunar fission power system for at least five years after deployment. It is development/procurement scope, before lunar output evidence.",
+      "year": 2026,
+      "status": "active",
+      "url": "https://www.nasa.gov/technology/nasa-seeks-partners-to-design-first-nuclear-reactor-for-the-moon/"
+    },
+    "nasa-kilopower": {
+      "org": "NASA and US Department of Energy",
+      "project": "The Kilopower team completed an integrated ground prototype demonstration of a small space fission power system. Long-lived flight operation and off-Earth replacement were not tested.",
+      "year": 2018,
+      "status": "precedent",
+      "url": "https://www.nasa.gov/news-release/demonstration-proves-nuclear-fission-system-can-provide-space-exploration-power/"
+    },
+    "nasa-rfc": {
+      "org": "NASA Glenn regenerative fuel cell team",
+      "project": "Fiscal-year 2026 work develops and evaluates regenerative fuel cell storage subsystems for lunar energy gaps. It reports development activity rather than multi-season site service.",
+      "year": 2026,
+      "status": "active",
+      "url": "https://ntrs.nasa.gov/citations/20260009403"
+    },
+    "nasa-iss-battery": {
+      "org": "NASA and ISS electrical power system team",
+      "project": "On-orbit lithium-ion battery status and launch-replaceable unit experience demonstrate recurrent orbital power buffering with Earth-logistics support.",
+      "year": 2018,
+      "status": "precedent",
+      "url": "https://ntrs.nasa.gov/citations/20200000004"
+    },
+    "nasa-grid": {
+      "org": "NASA Glenn power distribution research team",
+      "project": "Universal lunar power converter concept addresses different voltages and interoperability among users and sources. The public technical transfer material does not establish a resilient installed lunar microgrid.",
+      "year": 2022,
+      "status": "precedent",
+      "url": "https://technology.nasa.gov/patent/LEW-TOPS-181"
+    },
+    "nrel-grid": {
+      "org": "Idaho National Laboratory, Idaho Falls Power and NREL",
+      "project": "Integrated Hydropower Storage Systems field tests used isolated hydropower, ultracapacitors and load banks to examine restart and islanding. This is terrestrial system evidence, with different generation and environmental conditions.",
+      "year": 2022,
+      "status": "precedent",
+      "url": "https://www.energy.gov/cmei/water/articles/first-kind-tests-demonstrate-how-small-hydropower-plants-and-energy-storage-can"
+    },
+    "nasa-thermal": {
+      "org": "NASA Goddard thermal engineering teams",
+      "project": "Passive Thermal Control Engineering Guidebook documents heat transport and heat sink engineering with spacecraft examples. It does not qualify redundant industrial cooling at settlement scale.",
+      "year": 2023,
+      "status": "precedent",
+      "url": "https://ntrs.nasa.gov/citations/20230013900"
+    },
+    "nasa-cargo": {
+      "org": "NASA Commercial Lunar Payload Services and commercial awardees",
+      "project": "CLPS 2 master awards cover NASA lunar science and infrastructure deliveries. Contract eligibility and planned deliveries are distinct from completed heavy cargo transfer and commissioning.",
+      "year": 2026,
+      "status": "active",
+      "url": "https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-technology-science-projects/"
+    },
+    "nasa-surface-logistics": {
+      "org": "NASA Moon to Mars Architecture team",
+      "project": "Lunar logistics and mobility work defines cargo landing, unloading and onward movement questions and has issued industry study calls. Studies describe interfaces rather than accepted hardware performance.",
+      "year": 2025,
+      "status": "precedent",
+      "url": "https://www.nasa.gov/general/nextstep-r-lunar-logistics-and-mobility-studies/"
+    },
+    "nasa-psi": {
+      "org": "NASA Langley, Marshall and Ames plume researchers",
+      "project": "The 2026 report describes ongoing modelling and experiments for lunar plume-surface interactions supporting landing risk reduction. No repeatedly serviced cargo site is qualified by this work.",
+      "year": 2026,
+      "status": "active",
+      "url": "https://ntrs.nasa.gov/citations/20260004959"
+    },
+    "darpa-nom4d": {
+      "org": "DARPA and Caltech NOM4D teams",
+      "project": "In-orbit automated assembly demonstrated a small truss from supplied parts in 2026. The November report also describes a subsequent space-compatible composites milestone in the continuing programme.",
+      "year": 2026,
+      "status": "active",
+      "url": "https://www.darpa.mil/news/2026/nom4d-program-demonstrates-automated-in-space-assembly"
+    },
+    "nasa-isam": {
+      "org": "NASA ISAM community and flight project contributors",
+      "project": "The 2026 State of Play inventory documents methods and flight demonstrations for servicing, assembly and manufacturing. Inventory does not establish a closed successor factory.",
+      "year": 2026,
+      "status": "precedent",
+      "url": "https://ntrs.nasa.gov/citations/20260008638"
+    },
+    "nasa-rfid": {
+      "org": "NASA inventory and exploration logistics teams",
+      "project": "Short-window RFID localization validates a part of automated spacecraft inventory. The logistics evidence is at spacecraft test scale, not remote warehousing through supply interruption.",
+      "year": 2024,
+      "status": "precedent",
+      "url": "https://ntrs.nasa.gov/citations/20240000652"
+    },
+    "nasa-gevs": {
+      "org": "NASA Goddard flight project assurance teams",
+      "project": "General environmental verification standard defines qualification and acceptance environmental loads, relevant to shipping and verification. The standard is a published benchmark rather than an interstellar test programme.",
+      "year": 2021,
+      "status": "precedent",
+      "url": "https://standards.nasa.gov/standard/GSFC/GSFC-STD-7000"
+    },
+    "nasa-logistics-2026": {
+      "org": "NASA Johnson exploration logistics reduction team",
+      "project": "The 2026 logistics reduction report tracks active technology development for inventory and exploration supportability with flight and ground experiments. Its scope does not close manufacturing supply.",
+      "year": 2026,
+      "status": "active",
+      "url": "https://ntrs.nasa.gov/citations/20260003020"
+    },
+    "honeybee-pvex": {
+      "org": "Honeybee Robotics and NASA lunar ISRU researchers",
+      "year": 2025,
+      "status": "precedent",
+      "project": "NASA’s 2025 lunar ISRU review describes Planetary Volatile Extractor coring and vacuum capture tests and cancelled Lunar Auger Dryer development. Test recovery depends on ice form and geometry. These are ground-system precedents.",
+      "url": "https://ntrs.nasa.gov/api/citations/20250003730/downloads/Progress%20Review%20NASA%20Lunar%20ISRU_Sanders.pdf"
+    },
+    "esa-prospect": {
+      "org": "ESA and Open University",
+      "year": 2026,
+      "status": "active",
+      "project": "Prospect plans to drill and assay lunar polar samples with ProSEED and ProSPA. Its 2027 launch target is a plan and the instrument does not prove a commercial reserve.",
+      "url": "https://www.esa.int/articles/about-us/directorates/human-and-robotic-exploration/moon/lunar-science-tech-demos/prospect-searching-for-water-at-the-lunar-poles"
+    },
+    "blue-alchemist": {
+      "org": "Blue Origin with NASA Tipping Point",
+      "year": 2025,
+      "status": "active",
+      "project": "Blue Alchemist completed a design review for processing lunar simulant toward solar cells, silicon, wire, other metals and oxygen. NASA lists it among lunar surface development efforts. Site production and multi-cycle maintenance remain open.",
+      "url": "https://www.blueorigin.com/news/blue-alchemist-hits-major-milestone-toward-permanent-sustainable-lunar-infrastructure"
+    }
+  },
+  "checks": {
+    "I01.1": {
+      "floor": [
+        2029,
+        2035,
+        2045
+      ],
+      "lag": 0,
+      "basis": "Existing lunar sampling and laboratory practice shorten instrument qualification. Lot-by-lot matched cores, blanks, independently repeated analyses and access logistics put first usable ground campaigns years beyond reconnaissance.",
+      "teams": [
+        "nasa-viper",
+        "nasa-lcross",
+        "cim-reserve",
+        "esa-prospect"
+      ],
+      "match": "related",
+      "research": "Fund hosted coring and sample collection with paired laboratories, blinded lot composition and enough repeat sites to expose sampling bias."
+    },
+    "I01.2": {
+      "floor": [
+        2034,
+        2043,
+        2058
+      ],
+      "lag": 3,
+      "basis": "Prospecting models can run in parallel with sampling. Recovery and measured operating cost need a real pilot campaign across variable material, followed by reserve reconciliation across a spatial model.",
+      "teams": [
+        "nasa-viper",
+        "cim-reserve"
+      ],
+      "match": "related",
+      "research": "Fund repeated extraction in cells assigned blind by the assay team and cross-validate estimates before paying for a larger production plant."
+    },
+    "I02.1": {
+      "floor": [
+        2029,
+        2035,
+        2044
+      ],
+      "lag": 0,
+      "basis": "A near-term analogue is plausible given working excavation prototypes. Metered wear cycles under true gravity and unconstrained terrain, wear and reaction force dominate slower field cases.",
+      "teams": [
+        "nasa-ipex",
+        "nasa-break-ice"
+      ],
+      "match": "direct",
+      "research": "Fund mobility and digging tests with graded icy ground, repeated duty and tracking of energy, throughput and wheel/tool failure."
+    },
+    "I02.2": {
+      "floor": [
+        2030,
+        2037,
+        2048
+      ],
+      "lag": 0,
+      "basis": "Digging and short hauling have hardware precedents. The handoff adds independent plant receiving, route failure and reserve transport in target-like terrain.",
+      "teams": [
+        "nasa-ipex",
+        "nasa-break-ice"
+      ],
+      "match": "related",
+      "research": "Use a shared civil hauler trial for mine and landed cargo. Test a blocked route and spare carrier against the plant's measured feed window."
+    },
+    "I02.3": {
+      "floor": [
+        2030,
+        2037,
+        2049
+      ],
+      "lag": 0,
+      "basis": "Feed transfer geometry and inventory accounting can be prototyped on Earth. Field gravity, dust, mismatched lots and recovery from jam limit a believable integrated buffer test.",
+      "teams": [
+        "nasa-ipex",
+        "mst-beneficiation"
+      ],
+      "match": "related",
+      "research": "Fund purchase of an instrumented bulk buffer and reusable ore/lander adapters. Have the refinery control acceptance and induce jams during repeated transfer."
+    },
+    "I02.4": {
+      "floor": [
+        2033,
+        2041,
+        2055
+      ],
+      "lag": 0,
+      "basis": "Terrestrial bench replacement is straightforward. A worn field module, handling capability and stored recovery stock must coexist with a loaded mine cycle, which delays operational proof.",
+      "teams": [
+        "nasa-ipex",
+        "nasa-dust-test",
+        "nasa-seal"
+      ],
+      "match": "related",
+      "research": "Fund accelerated dirty-motion trials on one standard replaceable drive, followed by a blind failure and field replacement with only the manifested tools."
+    },
+    "I03.1": {
+      "floor": [
+        2030,
+        2037,
+        2048
+      ],
+      "lag": 0,
+      "basis": "Short low-gravity trials lower uncertainty about handling. Continuous batches across realistic grain and contamination spreads still need endurance testing and independent receiving.",
+      "teams": [
+        "nasa-milling",
+        "mst-beneficiation"
+      ],
+      "match": "related",
+      "research": "High-value shared crusher/sifter pilot comparing low-force mechanical feed and direct batch methods against identical qualified output."
+    },
+    "I03.2": {
+      "floor": [
+        2032,
+        2040,
+        2053
+      ],
+      "lag": 2,
+      "basis": "Short-duration separation trials provide a starting point. Acceptance needs imposed variation, repeat grading, throughput and reconciliation once the conditioned input is available.",
+      "teams": [
+        "mst-beneficiation",
+        "nasa-milling"
+      ],
+      "match": "direct",
+      "research": "Fund parallel separator trials on held-out heterogeneous ore and compare recovery, assay uncertainty and power before selecting a route."
+    },
+    "I03.3": {
+      "floor": [
+        2032,
+        2041,
+        2055
+      ],
+      "lag": 0,
+      "basis": "Prototype work generates rejected material but public evidence does not close storage at production duty. Qualification depends on realistic residue fractions, storage and outage logistics.",
+      "teams": [
+        "mst-beneficiation",
+        "lunar-resources-mre"
+      ],
+      "match": "related",
+      "research": "Pay for waste-side instrumentation from the first pilot, sample representative high-residue batches, and demonstrate contained backup handling."
+    },
+    "I04.1": {
+      "floor": [
+        2031,
+        2040,
+        2054
+      ],
+      "lag": 2,
+      "basis": "Water presence and icy simulant excavation support a candidate route. Low-loss recovery across real depth and a cold operating transfer remains a separate mission-operations test after representative mapping.",
+      "teams": [
+        "nasa-viper",
+        "nasa-break-ice",
+        "nasa-lcross",
+        "honeybee-pvex"
+      ],
+      "match": "related",
+      "research": "Develop a cryogenic-inventory test platform and bid field access or hosted polar data separately from claims of usable reserve."
+    },
+    "I04.2": {
+      "floor": [
+        2036,
+        2046,
+        2062
+      ],
+      "lag": 3,
+      "basis": "Prior volatile extractor and capture tests constrain a realistic pilot. Access and material handling qualify first. The direct recovery campaign adds dirty-ice capture, throughput, power, thermal restarts and measured usable output.",
+      "teams": [
+        "honeybee-pvex",
+        "nasa-break-ice",
+        "nasa-viper"
+      ],
+      "match": "direct",
+      "research": "Fund a pilot with independent gravimetry, realistic impurities and repeated cold starts. Measure only downstream recovered water as yield."
+    },
+    "I04.3": {
+      "floor": [
+        2029,
+        2035,
+        2045
+      ],
+      "lag": 0,
+      "basis": "Potable water treatment and contaminant assays exist. Separately specified tool, potable and coolant grades need cross-checks, guarded lot release and hydraulically realistic flows.",
+      "teams": [
+        "nasa-iss-water",
+        "nist-purity",
+        "honeybee-pvex"
+      ],
+      "match": "related",
+      "research": "Fund a shared ICES-style water-quality trial with two labs and blinded contaminant insertion before commissioning integrated utilities."
+    },
+    "I04.4": {
+      "floor": [
+        2031,
+        2038,
+        2050
+      ],
+      "lag": 0,
+      "basis": "The fluid interfaces are feasible now on Earth. The full storage hold, freeze/polymer aging or loss of a metering and transfer path need time and environmental fidelity.",
+      "teams": [
+        "nasa-rmm3",
+        "nasa-iss-water"
+      ],
+      "match": "related",
+      "research": "Fix the required hard reserve and comparison alternatives before investing. Measure tanked versus protected packaged water from storage through delivery."
+    },
+    "I05.1": {
+      "floor": [
+        2029,
+        2036,
+        2048
+      ],
+      "lag": 0,
+      "basis": "Mars flight confirms workable intake and oxygen production at small scale. Representative pressure, dust, throughput and maintenance intervals still need dedicated facilities.",
+      "teams": [
+        "jpl-moxie"
+      ],
+      "match": "direct",
+      "research": "Fund an instrumented inlet campaign across a full pressure and particulate envelope before scaling downstream electrolysis."
+    },
+    "I05.2": {
+      "floor": [
+        2033,
+        2042,
+        2057
+      ],
+      "lag": 3,
+      "basis": "MOXIE's 16 runs provide device evidence. Connecting fully conditioned feed to repeated industrial duty and measuring degradation needs a later serial season.",
+      "teams": [
+        "jpl-moxie"
+      ],
+      "match": "related",
+      "research": "Fund continuous engineering runs that include all auxiliary energy and a staged filter, compressor or converter interruption."
+    },
+    "I05.3": {
+      "floor": [
+        2031,
+        2039,
+        2052
+      ],
+      "lag": 0,
+      "basis": "Gas handling and small oxygen production can be decoupled initially. Certification by buyer, independent reserve and interrupted delivery require a release and transfer campaign.",
+      "teams": [
+        "jpl-moxie",
+        "nasa-rmm3",
+        "lunar-resources-mre"
+      ],
+      "match": "related",
+      "research": "Fund a route-neutral oxygen acceptance, transfer and reserve rig with calibrated gas impurity and independent inventory measurement."
+    },
+    "I06.1": {
+      "floor": [
+        2032,
+        2041,
+        2055
+      ],
+      "lag": 3,
+      "basis": "Nine-hour simulant conversion and solar-driven chamber integration support a scaled pilot. Multiple variable batches, utility accounting and restarts follow after feed qualification.",
+      "teams": [
+        "lunar-resources-mre",
+        "nasa-card"
+      ],
+      "match": "direct",
+      "research": "Fund competing vacuum pilots at a common net output and feed spec. Extend the winning line to repeated measured restarts before lunar integration."
+    },
+    "I06.2": {
+      "floor": [
+        2034,
+        2045,
+        2060
+      ],
+      "lag": 0,
+      "basis": "Ground process demonstrations build evidence of hot-zone stress. Destructive aging, modular isolation and timed service matter more than the first reaction test.",
+      "teams": [
+        "lunar-resources-mre",
+        "nasa-dust-test"
+      ],
+      "match": "related",
+      "research": "Fund purpose-designed replaceable reactor modules and independently age a witness module before a blind timed replacement exercise."
+    },
+    "I06.3": {
+      "floor": [
+        2035,
+        2046,
+        2061
+      ],
+      "lag": 2,
+      "basis": "Mixed coproduct recovery exists in the laboratory. A downstream refiner needs actual lot composition, preservation and measured elemental recovery after the conversion pilot starts.",
+      "teams": [
+        "lunar-resources-mre",
+        "lomax",
+        "blue-alchemist"
+      ],
+      "match": "direct",
+      "research": "Fund a paired converter and refiner acceptance line with blind chemistry and mass yields. Pay on accepted metal intermediate rather than oxygen mass alone."
+    },
+    "I07.1": {
+      "floor": [
+        2036,
+        2047,
+        2065
+      ],
+      "lag": 0,
+      "basis": "Terrestrial refining and assays are mature. Starting-grade uncertainty, power and imported reagent dependence make a mission-relevant local pilot distinctly later.",
+      "teams": [
+        "lomax",
+        "nist-purity",
+        "blue-alchemist"
+      ],
+      "match": "related",
+      "research": "Fund early diverse-feed campaigns and independent trace chemistry. Compare local grade, imported concentrate and redesign on equal delivered service."
+    },
+    "I07.2": {
+      "floor": [
+        2038,
+        2050,
+        2068
+      ],
+      "lag": 2,
+      "basis": "A usable refined material still needs approved composition, verified properties and a supply of additives. The first candidate grade is easier than two distinct functional grades.",
+      "teams": [
+        "lomax",
+        "nist-purity",
+        "nist-am"
+      ],
+      "match": "related",
+      "research": "Pick one high-use alloy and one electrically useful or corrosion-resistant grade. Measure lot loss and certified substitutes before building broad alloy capability."
+    },
+    "I07.3": {
+      "floor": [
+        2037,
+        2048,
+        2064
+      ],
+      "lag": 2,
+      "basis": "Forming known bulk inputs is mature. Qualifying repeatable stock from the chosen refinery, including surface and dimensional controls, takes time after grade release.",
+      "teams": [
+        "nist-am",
+        "esa-metal",
+        "blue-alchemist"
+      ],
+      "match": "related",
+      "research": "Fund common receiving specifications and modular wire, blank or powder preparation for the actual fabrication buyer, followed by accepted builds."
+    },
+    "I08.1": {
+      "floor": [
+        2032,
+        2040,
+        2054
+      ],
+      "lag": 0,
+      "basis": "Existing coupon process data can lead to an analogue. Material variability, field flaws, engineering service loads and environmental cycling will decide broader release.",
+      "teams": [
+        "regolith-ceramic",
+        "nasa-dust-test"
+      ],
+      "match": "related",
+      "research": "Fund representative shielding or wear components before demanding full permanent structural load. Require independent cycling and flaw inspection data."
+    },
+    "I08.2": {
+      "floor": [
+        2034,
+        2043,
+        2058
+      ],
+      "lag": 0,
+      "basis": "Fibre drawing and electrical metrology provide laboratory baselines. Site processing and qualifying installed insulation or reinforcements require application-specific ageing and inspection.",
+      "teams": [
+        "regolith-fiber",
+        "nist-purity"
+      ],
+      "match": "related",
+      "research": "Fund a bare-wire insulator or reinforcement witness as a narrow target. Compare durability, complexity and feed quality before expanding grades."
+    },
+    "I08.3": {
+      "floor": [
+        2037,
+        2047,
+        2062
+      ],
+      "lag": 0,
+      "basis": "Ceramics processing emerges early but refractory fixtures need process contamination tests and endurance inside the real reactor or furnace.",
+      "teams": [
+        "regolith-ceramic",
+        "lunar-resources-mre"
+      ],
+      "match": "related",
+      "research": "Fund swappable refractory assemblies, retained material witnesses and accelerated hot-duty screening before merchant parts stock is fixed."
+    },
+    "I09.1": {
+      "floor": [
+        2028,
+        2034,
+        2043
+      ],
+      "lag": 0,
+      "basis": "Terrestrial standards availability enables early trials. Independent dissimilar references, environmental protection and observed drift through a replacement interval control the date.",
+      "teams": [
+        "nist-trace",
+        "nist-machine"
+      ],
+      "match": "direct",
+      "research": "Fund a transportable reference kit and an interlaboratory blind comparison. Remove the original standard to distinguish real independence from duplicate gauges."
+    },
+    "I09.2": {
+      "floor": [
+        2028,
+        2035,
+        2045
+      ],
+      "lag": 1,
+      "basis": "CMMs and on-machine measurement already exist. Running both after tool changes and environmental drift, then reconciling against protected references, is the added integration.",
+      "teams": [
+        "nist-machine",
+        "nist-trace"
+      ],
+      "match": "direct",
+      "research": "Fund portable traceable gauge artifacts and cross-check parts sampled from different temperatures and repaired workholding."
+    },
+    "I09.3": {
+      "floor": [
+        2029,
+        2036,
+        2047
+      ],
+      "lag": 1,
+      "basis": "Existing assays can begin quickly. Building an independent control path near actual limits, including failed or replaced instruments, takes additional calibration rounds.",
+      "teams": [
+        "nist-purity",
+        "nist-trace"
+      ],
+      "match": "direct",
+      "research": "Fund reference lots for the chosen feed and buyer grade with blind near-limit decisions, independent of equipment vendor."
+    },
+    "I09.4": {
+      "floor": [
+        2030,
+        2037,
+        2049
+      ],
+      "lag": 2,
+      "basis": "Primary acceptance methods are available. A field demonstration still needs physically flawed specimens, detectable defect limits and a meaningful sample size after initial reference qualification.",
+      "teams": [
+        "nasa-flaw",
+        "nist-am"
+      ],
+      "match": "direct",
+      "research": "Fund shared seeded flaw artifacts across metal, joint and ceramic pilots. Compare formal probability of detection against shop cost and access."
+    },
+    "I10.1": {
+      "floor": [
+        2038,
+        2049,
+        2065
+      ],
+      "lag": 2,
+      "basis": "Flown feedstock and terrestrial controls exist. The selected line needs repeated machine-ready lots based on its actual upstream stock even after local metallurgy matures.",
+      "teams": [
+        "esa-metal",
+        "nist-am"
+      ],
+      "match": "related",
+      "research": "Procure a feed preparation and QA demonstration jointly with additive equipment leads. Pay for qualified stock and first-article performance."
+    },
+    "I10.2": {
+      "floor": [
+        2039,
+        2050,
+        2068
+      ],
+      "lag": 3,
+      "basis": "Printing a test article is established on orbit. Sustained output and maintenance in the target environment add service cycles after feedstock release.",
+      "teams": [
+        "esa-metal",
+        "nist-am"
+      ],
+      "match": "related",
+      "research": "Fund integrated duty and restart experiments with instrumentation for rejected parts, energy, thermal transients and consumables rather than isolated prints."
+    },
+    "I10.3": {
+      "floor": [
+        2040,
+        2052,
+        2070
+      ],
+      "lag": 3,
+      "basis": "Ground post-processing and NDE methods exist. Qualification follows stable production and defect detection, then installed service life and rejection recovery.",
+      "teams": [
+        "nist-am",
+        "nasa-flaw",
+        "esa-metal"
+      ],
+      "match": "related",
+      "research": "Fund one duty-rated part-family campaign with portable NDE, finishing and installed wear tests against proven alternatives."
+    },
+    "I11.1": {
+      "floor": [
+        2030,
+        2038,
+        2051
+      ],
+      "lag": 2,
+      "basis": "Machine geometry and basic fixtures can be tested early on Earth. A qualified rebuild after loss with integrated shift-scale output adds a serial field trial.",
+      "teams": [
+        "nist-machine",
+        "nist-am"
+      ],
+      "match": "direct",
+      "research": "Fund independent machine and fixture variants and blind cross-installation of parts using a portable validated geometric check."
+    },
+    "I11.2": {
+      "floor": [
+        2032,
+        2040,
+        2055
+      ],
+      "lag": 0,
+      "basis": "Conventional cutters and abrasives are mature. Measuring their supply life and certifying a substitute at a compact autonomous site requires realistic wear trials.",
+      "teams": [
+        "nist-machine",
+        "nist-am"
+      ],
+      "match": "related",
+      "research": "Fund cutter and jig lifetime characterization by actual material, then run a planned stockout against a protected reserve and local tool renewal path."
+    },
+    "I11.3": {
+      "floor": [
+        2031,
+        2039,
+        2050
+      ],
+      "lag": 1,
+      "basis": "Existing finish and fit methods are transferable. Environmental drift, repeat lots, and an installed leak or wear duty test account for additional qualification.",
+      "teams": [
+        "nist-machine",
+        "nasa-seal"
+      ],
+      "match": "direct",
+      "research": "Fund interchangeable shaft/seal witness parts from two routes, with independent roughness and fit checks followed by actual loaded performance."
+    },
+    "I12.1": {
+      "floor": [
+        2032,
+        2040,
+        2054
+      ],
+      "lag": 2,
+      "basis": "Reduced-environment seal tests constrain sensitivities. Unsupervised replacement, repeated pressure duty and seeded installation errors add a later hardware qualification.",
+      "teams": [
+        "nasa-seal",
+        "nasa-dust-test"
+      ],
+      "match": "direct",
+      "research": "Fund fixture/service trials in dirty vacuum with interchangeable seals and independent leak measurements after a documented field repair."
+    },
+    "I12.2": {
+      "floor": [
+        2033,
+        2042,
+        2056
+      ],
+      "lag": 2,
+      "basis": "Individual drive components have established earthly test methods. Combined grit, geometry, loading and swap tooling at actual duty set the industrial date.",
+      "teams": [
+        "nasa-dust-test",
+        "nist-machine"
+      ],
+      "match": "related",
+      "research": "Run a shared buried-actuator and mine carrier maintenance campaign with sacrificial stock and monitored friction after repeated changes."
+    },
+    "I12.3": {
+      "floor": [
+        2032,
+        2042,
+        2057
+      ],
+      "lag": 0,
+      "basis": "Dust and seal laboratories can screen compatibility early. Showing ageing and usable shelf life through multiple service cycles and materials choices takes longer.",
+      "teams": [
+        "nasa-dust-test",
+        "nasa-seal"
+      ],
+      "match": "related",
+      "research": "Fund equal-duty tests of a stored lubricant and dry interface. Measure depletion and wear, and archive alternate acceptance criteria rather than relying on one formulation."
+    },
+    "I13.1": {
+      "floor": [
+        2029,
+        2035,
+        2047
+      ],
+      "lag": 0,
+      "basis": "The ISS failure exposes debris and feed risks. Sorting and quarantine can start on Earth, with reduced-gravity handling and representative labels adding time.",
+      "teams": [
+        "nasa-refabricator",
+        "nist-am"
+      ],
+      "match": "related",
+      "research": "Fund seeded contamination and misrouting trials spanning actual grades plus a manual fallback for damaged tags."
+    },
+    "I13.2": {
+      "floor": [
+        2030,
+        2038,
+        2051
+      ],
+      "lag": 2,
+      "basis": "The completed failure-mode report narrows redesign targets. Several feed-to-installed-part cycles need well-segregated stock and objective product tests.",
+      "teams": [
+        "nasa-refabricator",
+        "nist-am"
+      ],
+      "match": "direct",
+      "research": "Fund adversarial jam recovery and independently track material properties and loss after several full-use cycles before relaunching."
+    },
+    "I14.1": {
+      "floor": [
+        2038,
+        2048,
+        2063
+      ],
+      "lag": 2,
+      "basis": "Powder reuse supports a bounded stream. Mixed scrap and repeat recovery to a local qualified alloy after I07 are the longer steps.",
+      "teams": [
+        "nist-powder",
+        "nist-am"
+      ],
+      "match": "related",
+      "research": "Fund a repeated clean-to-mixed scrap campaign at the agreed material grade and audit every fresh alloy addition and rejected mass."
+    },
+    "I14.2": {
+      "floor": [
+        2035,
+        2045,
+        2060
+      ],
+      "lag": 0,
+      "basis": "Single-chemistry industrial lab work offers a candidate analogue. Site impurity, recovery input and component ageing evidence dominate extrapolation.",
+      "teams": [
+        "argonne-cathode",
+        "nist-purity"
+      ],
+      "match": "related",
+      "research": "Fund one matched component and recovery partner, with clearly held-out waste lots, net reagent usage and installed component aging."
+    },
+    "I15.1": {
+      "floor": [
+        2031,
+        2038,
+        2050
+      ],
+      "lag": 2,
+      "basis": "Known treatment and trace analysis can begin early. Combined plant and potable circuits need a separately metered cross-connection and failure campaign.",
+      "teams": [
+        "nasa-iss-water",
+        "nist-purity"
+      ],
+      "match": "related",
+      "research": "Fund an inhibited cross-connect and independent consumption-grade sampling before buying shared treatment hardware."
+    },
+    "I15.2": {
+      "floor": [
+        2032,
+        2041,
+        2056
+      ],
+      "lag": 0,
+      "basis": "Several sterile and industrial processes have recoverable input models. The site-level test needs the actual chemicals, filter life and destruction/contamination rates.",
+      "teams": [
+        "nasa-iss-water",
+        "nist-purity",
+        "nasa-refabricator"
+      ],
+      "match": "related",
+      "research": "Fund an audited consumable census and fault campaigns using expired or unavailable representative lots. Qualify substitutes that measurably reduce mass exposure."
+    },
+    "I15.3": {
+      "floor": [
+        2035,
+        2046,
+        2060
+      ],
+      "lag": 0,
+      "basis": "Terrestrial clean utilities are routine. A compact integrated unit with concurrent gas, vacuum and water demands plus environmental-service recovery has a longer path.",
+      "teams": [
+        "nist-purity",
+        "nasa-iss-water"
+      ],
+      "match": "related",
+      "research": "Fund dissimilar pumps, process supply and particle monitors on a skid serving the chosen device family. Run common-mode supply and service loss."
+    },
+    "I16.1": {
+      "floor": [
+        2039,
+        2052,
+        2071
+      ],
+      "lag": 2,
+      "basis": "Terrestrial trace measurements and reference materials provide a working start. Mission-relevant device precursors need demonstrated quality using the declared refinery feed and verified alternative instruments.",
+      "teams": [
+        "nist-purity",
+        "nist-chips-2026"
+      ],
+      "match": "direct",
+      "research": "Fund buyer-defined blind assays near the device limit and a replaceable reference-material and analytical supply kit. Compare purification improvements against shifting the design to a more tolerant device."
+    },
+    "I16.2": {
+      "floor": [
+        2045,
+        2059,
+        2080
+      ],
+      "lag": 4,
+      "basis": "Terrestrial wafer supply is established. Producing or independently replenishing acceptable substrates in a constrained industrial setup needs impurity, crystal/film, geometry and device-yield lots after assay capability.",
+      "teams": [
+        "berkeley-fab",
+        "nist-purity",
+        "nist-chips-2026"
+      ],
+      "match": "related",
+      "research": "Fund a minimum substrate-grade campaign tied to one stable line. Test candidate local and protected imported lots on the same devices, retaining a measured growth and finishing waste ledger."
+    },
+    "I16.3": {
+      "floor": [
+        2035,
+        2047,
+        2066
+      ],
+      "lag": 0,
+      "basis": "The board and packaging supply chain can qualify a few grades early. Thermal, dielectric and conductive performance with constrained production and recovered material drive the later finish.",
+      "teams": [
+        "nist-chips-pack",
+        "nist-purity"
+      ],
+      "match": "direct",
+      "research": "Fund a matched conductor/insulator test card with the actual board shop. Select the least demanding stack that can meet environmental and field acceptance."
+    },
+    "I16.4": {
+      "floor": [
+        2040,
+        2054,
+        2074
+      ],
+      "lag": 0,
+      "basis": "Existing fabs show which consumables are indispensable, while planned logistics must support the actual process after loss of one material source. Mask and consumable uniformity increase the burden.",
+      "teams": [
+        "nist-chips-2026",
+        "berkeley-fab"
+      ],
+      "match": "related",
+      "research": "Perform audit purchasing for one low-complexity device line. Validate a sourced alternative through yield and use reliability, including critical filters, masks and cleaners."
+    },
+    "I17.1": {
+      "floor": [
+        2029,
+        2036,
+        2047
+      ],
+      "lag": 0,
+      "basis": "Mission parts assurance is mature enough for early qualification on Earth. Aged lots, independently known-good dies and projected storage conditions require a separate campaign.",
+      "teams": [
+        "nasa-eee",
+        "nist-chips-pack"
+      ],
+      "match": "direct",
+      "research": "Fund preflight parts ageing witnesses and independent bench screening against a blind mixed lot. Keep only confirmed-good stock in the availability model."
+    },
+    "I17.2": {
+      "floor": [
+        2034,
+        2044,
+        2058
+      ],
+      "lag": 2,
+      "basis": "Printed conductors and Earth package fabrication support small demonstrations. Repeatable local interconnect and insertion of replacement assemblies add lots and environmental stress after material acceptance.",
+      "teams": [
+        "nasa-printed",
+        "nist-chips-pack"
+      ],
+      "match": "direct",
+      "research": "Procure a limited common board and connector kit with two possible substrates and independent joint/continuity tests after repair."
+    },
+    "I17.3": {
+      "floor": [
+        2035,
+        2045,
+        2060
+      ],
+      "lag": 3,
+      "basis": "Packaging laboratories can develop simple candidates early. Mission-specific thermal, joint, radiation and lifetime acceptance need real screened input and environmental cycling.",
+      "teams": [
+        "nist-chips-pack",
+        "nasa-eee",
+        "nasa-sic"
+      ],
+      "match": "direct",
+      "research": "Fund a low-complexity hermetic or alternative package comparison at identical device and duty bounds, before choosing custom packaging tools."
+    },
+    "I17.4": {
+      "floor": [
+        2032,
+        2042,
+        2058
+      ],
+      "lag": 0,
+      "basis": "Terrestrial passives and power electronics have decades of practice. Independent replenishment, sustained stress and screening of substitutes for the actual delivered equipment are still needed.",
+      "teams": [
+        "nasa-eee",
+        "nist-chips-pack"
+      ],
+      "match": "related",
+      "research": "Buy bore-down tests of spare capacitors, relays, switches and magnetics from named alternate sources. Compare modular redesign and true supplier diversification."
+    },
+    "I17.5": {
+      "floor": [
+        2032,
+        2040,
+        2053
+      ],
+      "lag": 0,
+      "basis": "Bench work can begin with available electronics, reducing schedule risk. The crew or local shop must restore hardware and verified firmware after supplier and tool loss under representative outages.",
+      "teams": [
+        "nasa-eee",
+        "nasa-printed",
+        "nasa-refabricator"
+      ],
+      "match": "related",
+      "research": "Fund a blinded supplier-loss repair drill with disconnected test software, a second compatible controller and independently frozen functional acceptance vectors."
+    },
+    "I18.1": {
+      "floor": [
+        2033,
+        2043,
+        2058
+      ],
+      "lag": 0,
+      "basis": "Historical SiC logic supports a deliberately small workload. Defining essential modes and demonstrating a sustainable alternate architecture earns a much earlier test than a full fab.",
+      "teams": [
+        "nasa-sic",
+        "berkeley-fab"
+      ],
+      "match": "related",
+      "research": "Fund architectural reduction first. Benchmark minimum viable sensor/control workloads and independent backups against power, fault exposure and testability."
+    },
+    "I18.2": {
+      "floor": [
+        2050,
+        2067,
+        2089
+      ],
+      "lag": 4,
+      "basis": "Fabrication capability exists on Earth. Large-feature schemes can reduce difficulty, but repeated reference transfer and measured alignment after service depend on actual substrates and process equipment.",
+      "teams": [
+        "berkeley-fab",
+        "nist-overlay",
+        "nist-chips-2026"
+      ],
+      "match": "related",
+      "research": "Invest in a small, independently inspectable patterning line at the coarsest acceptable feature scale. Replace a tool and requalify using traceable test patterns before adding functionality."
+    },
+    "I18.3": {
+      "floor": [
+        2042,
+        2055,
+        2076
+      ],
+      "lag": 4,
+      "basis": "Controlled terrestrial deposition and pattern transfer are established. Proving repeated production at compact utility and maintenance boundaries takes years after clean services can supply the duty.",
+      "teams": [
+        "berkeley-fab",
+        "nist-chips-2026"
+      ],
+      "match": "related",
+      "research": "Fund a staged engineering line with an independent process impurity and utility ledger. Deliberately remove a controlled gas/vacuum path and test restart."
+    },
+    "I18.4": {
+      "floor": [
+        2055,
+        2073,
+        2097
+      ],
+      "lag": 5,
+      "basis": "Simple local-scale device functions have characterized precedents. Once patterning, process and packaging qualify, a serial run of device lots and receiver acceptance establishes usable yield.",
+      "teams": [
+        "berkeley-fab",
+        "nasa-sic",
+        "nist-chips-pack"
+      ],
+      "match": "related",
+      "research": "Pay for delivered accepted devices across independent lots rather than wafer starts or device pictures. Capture reject classes and fielded duty before extending the line."
+    },
+    "I18.5": {
+      "floor": null,
+      "lag": 0,
+      "basis": "No integrated public programme confirms local renewal of all critical upstream fab supplies and tooling after shared-source loss. A stable measured device line, certified alternate materials and independently recoverable tooling and reference services would make a qualification estimate possible.",
+      "teams": [],
+      "match": "none",
+      "research": "First fund a vendor-removal pilot on a deliberately simple line. Replace the affected tool or calibration path, qualify alternate consumables and demonstrate returned yield. Use a lower-dependence control architecture if the full bill cannot be closed."
+    },
+    "I19.1": {
+      "floor": [
+        2028,
+        2035,
+        2046
+      ],
+      "lag": 0,
+      "basis": "Solar irradiance and some dust control are measured. Deployment geometry, local shading and contamination trends require data near the selected operating load and season.",
+      "teams": [
+        "nasa-minicast",
+        "nasa-dust-shield"
+      ],
+      "match": "related",
+      "research": "Use a hosted radiometry and contamination package across comparable positions before committing significant collector mass. Feed the measured low-output intervals into storage design."
+    },
+    "I19.2": {
+      "floor": [
+        2030,
+        2037,
+        2048
+      ],
+      "lag": 0,
+      "basis": "Spaceflight establishes deployment hardware precedent. Surface field condition, isolation, service operations and mixed utilities add an independent acceptance test.",
+      "teams": [
+        "nasa-irosa",
+        "nasa-minicast"
+      ],
+      "match": "direct",
+      "research": "Fund modular array and power-port swaps at representative dust and load. Exercise a jam and branch disconnect without losing protected loads."
+    },
+    "I19.3": {
+      "floor": [
+        2033,
+        2041,
+        2054
+      ],
+      "lag": 0,
+      "basis": "Arrangements for replacing arrays exist under ISS support. Drives, converters and remote test equipment need substitute qualification and documented storage life at an independent site.",
+      "teams": [
+        "nasa-irosa",
+        "nasa-minicast",
+        "nasa-eee",
+        "blue-alchemist"
+      ],
+      "match": "related",
+      "research": "Fund a measured alternate drive/inverter install rather than holding nominal stock indefinitely. Publish qualified connector and power profiles so more than one provider can supply it."
+    },
+    "I20.1": {
+      "floor": [
+        2032,
+        2041,
+        2057
+      ],
+      "lag": 0,
+      "basis": "The civil programme has a ground precedent and a lunar solicitation for a five-year service life. These analyst cases finish a bounded firm-load demonstration. Substantiating the full planned lunar life requires deployment and five years of observed service or a separately justified qualification basis.",
+      "teams": [
+        "nasa-lr1",
+        "nasa-kilopower"
+      ],
+      "match": "direct",
+      "research": "On the selected firm-power route, fund integrated civil conversion, thermal and site load acceptance. Prioritize sustained delivered output and repair access over source rating."
+    },
+    "I20.2": {
+      "floor": [
+        2034,
+        2044,
+        2060
+      ],
+      "lag": 0,
+      "basis": "Component tests and terrestrial microgrid isolation reduce early risk. On-site interruption tests must co-exercise independent survival power and thermal paths after a source is safely withdrawn.",
+      "teams": [
+        "nasa-lr1",
+        "nasa-rfc",
+        "nrel-grid"
+      ],
+      "match": "related",
+      "research": "Fund a hardware-in-the-loop shutdown on two independent power and cooling paths. Measure shared controllers, startup demand and actual protected load cover."
+    },
+    "I20.3": {
+      "floor": [
+        2037,
+        2050,
+        2069
+      ],
+      "lag": 0,
+      "basis": "A qualified demonstration replacement is plausible once civil supply and location are known. Forecasting renewal over full operating life depends on chosen generation, licensed operations, stock life and shipping capability.",
+      "teams": [
+        "nasa-lr1",
+        "nasa-minicast",
+        "nasa-cargo"
+      ],
+      "match": "related",
+      "research": "Fund a recovery exercise that removes the exact service package or generator delivery and qualifies an approved backup before the earliest limiting energy reserve expires."
+    },
+    "I21.1": {
+      "floor": [
+        2028,
+        2034,
+        2043
+      ],
+      "lag": 0,
+      "basis": "Terrestrial and orbital buffering already support early qualification. Site startup power, degraded heat and acceptable transients govern the later operational demonstration.",
+      "teams": [
+        "nasa-iss-battery",
+        "nasa-minicast",
+        "nrel-grid"
+      ],
+      "match": "direct",
+      "research": "Fund progressively loaded power-interruption tests using actual controllers and startup loads, including aged modules and dissimilar backup."
+    },
+    "I21.2": {
+      "floor": [
+        2030,
+        2038,
+        2050
+      ],
+      "lag": 0,
+      "basis": "Existing storage systems and 2026 fuel-cell R&D support measurable design comparisons. The maximum uninterrupted energy gap, cost and ageing must be exercised at usable capacity.",
+      "teams": [
+        "nasa-rfc",
+        "nasa-minicast",
+        "nasa-iss-battery"
+      ],
+      "match": "direct",
+      "research": "Compare selected long-duration reserve and a firm backup with the same net critical kWh and reserve time. Include losses and repeated depletion."
+    },
+    "I21.3": {
+      "floor": [
+        2033,
+        2041,
+        2056
+      ],
+      "lag": 0,
+      "basis": "The ISS uses replaceable battery units with Earth supply. At an independent site, handling, physical isolation and recovery of usable, fully verified reserves take separate tests.",
+      "teams": [
+        "nasa-iss-battery",
+        "nasa-rfc"
+      ],
+      "match": "related",
+      "research": "Fund fault isolation and replacement drills using physically degraded modular storage units. Independently verify recovered charge capacity and approved reserve state."
+    },
+    "I22.1": {
+      "floor": [
+        2030,
+        2038,
+        2051
+      ],
+      "lag": 0,
+      "basis": "Converter and grid test technologies exist. The test needs representative heterogeneous equipment with physically segregated fault paths, realistic connectors and dust exposure.",
+      "teams": [
+        "nasa-grid",
+        "nrel-grid",
+        "nasa-minicast"
+      ],
+      "match": "direct",
+      "research": "Fund a common power port and protection harness in which one source and a load vendor can be swapped. Test degraded feeder behavior under actual priority load."
+    },
+    "I22.2": {
+      "floor": [
+        2032,
+        2040,
+        2054
+      ],
+      "lag": 2,
+      "basis": "Terrestrial black starts demonstrate the operating method. Actual load sequencing after validated short reserve and distribution tests needs independent trial repetitions.",
+      "teams": [
+        "nrel-grid",
+        "nasa-grid",
+        "nasa-rfc"
+      ],
+      "match": "direct",
+      "research": "Fund a real staged all-dark restart using disabled primary controls and no external telemetry commands. Compare manual and autonomous restoration against safe limits."
+    },
+    "I23.1": {
+      "floor": [
+        2029,
+        2037,
+        2049
+      ],
+      "lag": 0,
+      "basis": "Heat exchangers and spacecraft radiators have established models. Under actual environment and peak duty, view factor, dust, coolant and parasitic load limit usable capacity.",
+      "teams": [
+        "nasa-thermal",
+        "nasa-dust-test"
+      ],
+      "match": "direct",
+      "research": "Build an instrumented heat-sink and thermal-load campaign using a measured site representative environment. Compare layouts by delivered heat rejection under degraded geometry."
+    },
+    "I23.2": {
+      "floor": [
+        2030,
+        2038,
+        2052
+      ],
+      "lag": 0,
+      "basis": "Known fluids and interfaces support early laboratory prototypes. Dust-tolerant leak isolation and field replacement at pressure/load set test readiness.",
+      "teams": [
+        "nasa-thermal",
+        "nasa-seal",
+        "nasa-isam"
+      ],
+      "match": "related",
+      "research": "Fund common coupling and isolation equipment evaluated through a seeded leak and measured heat-service transfer rather than standalone pressure checks."
+    },
+    "I23.3": {
+      "floor": [
+        2034,
+        2042,
+        2057
+      ],
+      "lag": 2,
+      "basis": "The degraded heat-service test needs an accepted sink and distribution path first. Replacement timing and critical protection are coupled at real simultaneous loads.",
+      "teams": [
+        "nasa-thermal",
+        "nasa-isam"
+      ],
+      "match": "related",
+      "research": "Schedule a measured worst-train outage with hardware and spares installed. Require ledger-backed reserve, safe parallel service and restored peak rejection."
+    },
+    "I24.1": {
+      "floor": [
+        2030,
+        2038,
+        2051
+      ],
+      "lag": 0,
+      "basis": "Commercial lunar cargo missions and plans provide case data. An integrated receiving test needs credible missing shipment, incompatible inventories and startup critical-path evidence.",
+      "teams": [
+        "nasa-cargo",
+        "nasa-surface-logistics",
+        "nasa-gevs"
+      ],
+      "match": "related",
+      "research": "Fund an arrival acceptance trial with a masked missing critical pallet and tested alternate construction sequence that preserves stop criteria."
+    },
+    "I24.2": {
+      "floor": [
+        2030,
+        2038,
+        2053
+      ],
+      "lag": 0,
+      "basis": "Handling concepts and robotic servicing exist. Offloading representative mass from real stowage under landing geometry, actuator loss and clearance needs dedicated test equipment and a field witness.",
+      "teams": [
+        "nasa-surface-logistics",
+        "nasa-cargo",
+        "nasa-isam"
+      ],
+      "match": "related",
+      "research": "Fund one open test interface with representative modular cargo and a contingency lift. Measure actual handling duration, allowable center-of-mass range and failure recovery."
+    },
+    "I24.3": {
+      "floor": [
+        2032,
+        2040,
+        2055
+      ],
+      "lag": 0,
+      "basis": "Small rover and freight analogue data reduce basic risk, but payload dimensions, grade, energy, repeated weathering and route access affect qualified mobility and arrival service.",
+      "teams": [
+        "nasa-surface-logistics",
+        "nasa-ipex",
+        "nasa-cargo"
+      ],
+      "match": "related",
+      "research": "Fund a cargo move full-scale in geometry with an obstructed route and an isolated carrier. Reuse mine-haul data only at matching loads and terrain."
+    },
+    "I24.4": {
+      "floor": [
+        2032,
+        2041,
+        2057
+      ],
+      "lag": 0,
+      "basis": "Plume and dust work can screen site layouts early. The first usable worksite needs verified loads, local terrain clearance, contamination control and access through disturbances.",
+      "teams": [
+        "nasa-psi",
+        "nasa-dust-test",
+        "nasa-cargo"
+      ],
+      "match": "related",
+      "research": "Fund repeated localized landing-disturbance tests with real foundation loads and alternating routes. Compare paved/prepared, setback and orbital alternatives."
+    },
+    "I24.5": {
+      "floor": [
+        2037,
+        2048,
+        2065
+      ],
+      "lag": 3,
+      "basis": "Small orbital truss assembly is established. A repaired, useful, load-rated structure made with qualified site materials takes assembly scale, usable metrology and long environmental cycling.",
+      "teams": [
+        "darpa-nom4d",
+        "nasa-isam",
+        "regolith-ceramic"
+      ],
+      "match": "direct",
+      "research": "Buy a load-bearing service bay test where damaged joints must be inspected and replaced with the permitted tooling. Include observed dimensional change after cycling."
+    },
+    "I24.6": {
+      "floor": [
+        2039,
+        2052,
+        2071
+      ],
+      "lag": 4,
+      "basis": "Individual vendor equipment can be qualified earlier. Power, thermal, process and recurring-output milestones require cumulative duty tests after delivery acceptance, including a real sequence failure.",
+      "teams": [
+        "nasa-isam",
+        "nasa-minicast",
+        "nasa-cargo"
+      ],
+      "match": "related",
+      "research": "Fund a full first-site startup rehearsal and continuous duty consumption sensing. Disable one critical preliminary utility and verify restored product yield and reserve before raising launch funding."
+    },
+    "I25.1": {
+      "floor": [
+        2028,
+        2035,
+        2045
+      ],
+      "lag": 0,
+      "basis": "Environmental shipping qualification and existing station cargo manifest methods support early evidence. Site receipt and exception routing need transparent custody and a realistic transport disruption.",
+      "teams": [
+        "nasa-gevs",
+        "nasa-cargo",
+        "nasa-logistics-2026"
+      ],
+      "match": "direct",
+      "research": "Procure test freight with environmental instrumentation and masked misrouting. Make intact receipt and replacement time contract outputs."
+    },
+    "I25.2": {
+      "floor": [
+        2028,
+        2035,
+        2046
+      ],
+      "lag": 0,
+      "basis": "RFID localization and flight experience shorten early trials. Hardware or power loss, quarantine and manual recovery across actual stowage require a multi-user exercise.",
+      "teams": [
+        "nasa-rfid",
+        "nasa-logistics-2026"
+      ],
+      "match": "direct",
+      "research": "Fund a mixed stored lot recovery test. Seed false tags and expired packs while removing the top inventory service provider."
+    },
+    "I25.3": {
+      "floor": [
+        2031,
+        2041,
+        2056
+      ],
+      "lag": 0,
+      "basis": "Storage qualification and transit environmental evidence already exist. Long-life stocks need actual multi-stage aging with reasonable comparison between ordinary and accelerated exposure.",
+      "teams": [
+        "nasa-eee",
+        "nasa-gevs",
+        "nasa-logistics-2026"
+      ],
+      "match": "related",
+      "research": "Fund instrumented storage witness lots for critical seals, electronics and process consumables. Make independently observed age and usable fraction part of mission stock credit."
+    },
+    "I25.4": {
+      "floor": [
+        2032,
+        2041,
+        2056
+      ],
+      "lag": 0,
+      "basis": "Logistics models and screened parts exist without a measured no-resupply closure test. A real procurement gap, cross-qualification and actual wear rate establish the reserve.",
+      "teams": [
+        "nasa-logistics-2026",
+        "nasa-eee",
+        "nasa-cargo"
+      ],
+      "match": "related",
+      "research": "Fund a wear and failure tracking template linked to spare replacement dates. Remove the common tier-two source and only count an independent replacement that can reach the user before expiry."
+    },
+    "I25.5": {
+      "floor": [
+        2039,
+        2052,
+        2070
+      ],
+      "lag": 3,
+      "basis": "Industrial measurement and early space manufacturing exist, but accepted unit throughput at duty depends on stock coverage, staffing and repeated production with maintenance and queue losses.",
+      "teams": [
+        "nist-am",
+        "nasa-isam"
+      ],
+      "match": "related",
+      "research": "Fund a multishift or multi-cycle production cell after stock mapping, with paid acceptance per qualified unit and mandatory reporting of queue losses and repair downtime."
+    },
+    "I25.6": {
+      "floor": [
+        2039,
+        2053,
+        2075
+      ],
+      "lag": 4,
+      "basis": "Earth tooling and calibration are mature. Sustained restored production requires local tool/fixture recovery and an independently qualified test path after ordinary references and workholding qualify.",
+      "teams": [
+        "nist-machine",
+        "nist-trace",
+        "nasa-isam"
+      ],
+      "match": "related",
+      "research": "Tender a common substitute tooling package and a reference recovery kit. Remove the manufacturer's inspection and configuration pathway in the same test."
+    },
+    "I25.7": {
+      "floor": [
+        2048,
+        2064,
+        2088
+      ],
+      "lag": 6,
+      "basis": "A limited successor cell can be tested after accepted throughput and tool recovery. The span reflects time for transferable instructions, independent commissioning and a tested former-cell outage. No confirmed programme works on this exact industrial handoff under long supply interruption.",
+      "teams": [],
+      "match": "none",
+      "research": "Fund a deliberately bounded successor build using a frozen bill and independent operators. Use audited replenishable inputs, report protected imports and repeat the installed production run with the founder unavailable."
+    }
+  }
+}
