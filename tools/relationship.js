@@ -193,7 +193,7 @@
   }
 
   function selectFromHash(moveFocus) {
-    if (location.hash === '#critical-paths' && moveFocus) return;
+    if (moveFocus && (['#critical-paths','#open-experiments'].includes(location.hash) || location.hash.startsWith('#experiment-'))) return;
     const hash = location.hash.slice(1).toUpperCase();
     const key = byId.has(hash) ? hash : null;
     if (key !== selected) el('research').open = false;
@@ -237,7 +237,7 @@
     const a = event.target.closest('a[data-key]');
     if (a && !event.metaKey && !event.ctrlKey && !event.shiftKey && !event.altKey && event.button === 0) {
       event.preventDefault();
-      if(a.closest('#critical-paths')) {
+      if(a.closest('#critical-paths, #open-experiments')) {
         el('kind').value = 'schedule';
         el('components').checked = true;
         showIndex();

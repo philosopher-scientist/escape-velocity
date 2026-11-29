@@ -5,6 +5,7 @@ from html import escape
 import json
 from urllib.parse import urlsplit
 
+from open_experiments import DIRECTORY as EXPERIMENT_DIR, bounds, component_note, read_register, register_html, register_markdown
 from timeline_data import ROOT, VOLUMES, require
 
 HERE = ROOT / "tools"
@@ -178,13 +179,17 @@ def evidence_html(k, checks, teams, nodes):
 
 def attach(records, audit):
     checks, teams, nodes = model(records, audit)
+    groups, experiments = read_register(nodes, checks)
     audit.schedule = {k: evidence_html(k, checks, teams, nodes) for k in checks}
+    for k, experiment in experiments.items():
+        audit.schedule[k] += component_note(k, experiment)
     audit.clearance = {k: (str(n["years"][1]) if n["years"] else "Open") for k, n in nodes.items()}
     payload = dict(nodes=nodes, outcomes=OUTCOMES, packages={k: [s.split(), d] for k, (s,d) in PACKAGES.items()},
-                   investments={k:c["research"] for k,c in checks.items()})
+                   investments={k:c["research"] for k,c in checks.items()},
+                   experiments={k: [row["title"], row["tier"], *bounds(row)] for k, row in experiments.items()})
     raw = json.dumps(payload, ensure_ascii=False, separators=(",", ":")).replace("<", r"\u003c")
     section = (HERE / "schedule.html.in").read_text().replace("{{MODEL}}", raw)
-    return section
+    return section + register_html(groups, experiments)
 
 
 if __name__ == "__main__":
@@ -213,10 +218,15 @@ if __name__ == "__main__":
             lines.append(f"| [{k} · {n[k]['title']}]({url}) | {years} | {orgs} |")
         lines.append("")
     output = "\n".join(lines)
+    groups, experiments = read_register(n, c)
+    experiment_ledger = EXPERIMENT_DIR / "README.md"
+    experiment_output = register_markdown(groups, experiments)
     if "--write" in sys.argv:
         ledger.write_text(output)
+        experiment_ledger.write_text(experiment_output)
     if "--check" in sys.argv:
         require(ledger.read_text() == output, "Regenerate the clearance ledger with --write")
+        require(experiment_ledger.read_text() == experiment_output, "Regenerate the experiment register with --write")
     print(len(c), "component checks;", len(t), "source records;", len(n), "schedule nodes")
     print(Counter(row["match"] for row in c.values()))
     for k in OUTCOMES:

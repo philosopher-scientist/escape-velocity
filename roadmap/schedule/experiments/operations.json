@@ -1,0 +1,288 @@
+{
+  "F21.1": {
+    "title": "Run a blinded dispatch review on Earth",
+    "experiment": "Stage two stopped-reconnaissance dispatch reviews for a representative Solar System target using archived proximity operations. Independently reproduce the reference geometry and capture inputs, then inject one bad target map, a reduced capture margin and a credible contamination risk. Pass requires reviewers to choose launch, hold or stand-off for the reference and degraded cases against predeclared thresholds, and list which local observations still need to be collected after arrival.",
+    "team": "NASA JPL mission-design and operations engineers are plausible rehearsal leads. The Aerospace Corporation has performed independent planetary cost and schedule assessment and could review input and margin provenance. The relevant planetary-protection authority could independently adjudicate the stand-off branch. No institution has committed capacity.",
+    "cost": [
+      4.5,
+      10.5
+    ],
+    "months": [
+      9,
+      15
+    ],
+    "basis": "From award with an existing simulator and archived target data. Allow 2–4 months to freeze the simulated mission and rules, 4–6 for blinded cases and replay, and 3–5 for independent review and correction. In millions of constant 2026 USD, 8–16 FTE-years at $0.30m contribute $2.4–4.8m. Shared computing and evidence preparation add $0.9–3.2m and review and contingency add $1.2–2.5m. NASA OIG’s $433.5m 2021 VIPER project baseline covered the rover, instruments, surface operations and reserve. It excluded separately contracted launch and delivery. Neither vehicle development nor flights are in this rehearsal budget. Reuse F19 and A14 inputs without rerunning their tests.",
+    "date_rule": "After usable Earth-received precursor observations, a qualified heavy capture architecture and accepted survey/protection workflows, apply the rehearsed review to the real configuration and observation ages. A priced closure plan, independently reproduced margins and a valid local test and stand-off plan permit a conditional dispatch decision interval. Confidence in a destination reservation cannot substitute for test results. Failed route, uncertain contamination or loss of capture margin leaves dispatch open or redirects the craft. Separately estimate the real preflight review after the flight configuration and assurance scope are known.",
+    "start": "Can begin now after agreement on a host, mission data, candidate test architecture and blinded review rules. Real authorization waits for F19.1, A14.1, A15.2 and the applicable P10/P11 results, with actual cargo and site interfaces identified.",
+    "sources": [
+      [
+        "NASA OSIRIS-REx campaign and staged proximity operations",
+        "https://science.nasa.gov/mission/osiris-rex/in-depth/"
+      ],
+      [
+        "NASA OIG VIPER project and independent cost and schedule assessment",
+        "https://oig.nasa.gov/wp-content/uploads/2024/02/IG-22-010.pdf"
+      ],
+      [
+        "NASA Office of Planetary Protection scope and policy",
+        "https://sma.nasa.gov/sma-disciplines/planetary-protection/"
+      ],
+      [
+        "NASA work breakdown structure handbook",
+        "https://ntrs.nasa.gov/archive/nasa/casi.ntrs.nasa.gov/20200000300.pdf"
+      ]
+    ]
+  },
+  "F21.2": {
+    "title": "Test autonomous seed startup at a ground worksite",
+    "experiment": "Pair a representative engineering payload and power and inventory hardware on an Earth worksite with a simulated capture and arrival input. Run at least 30 days of one defined useful service without routine remote commands. Blind the operator to a staged power or deployment fault. Pass requires an independent observer to reconcile accessible inventory, verify safe recovery or a correct hold, and audit time-stamped usable service, equipment, and protection logs. Simulated capture is an input. It earns autonomy and evidence-design credit at this scale.",
+    "team": "NASA JPL’s CADRE and Mars Yard staff are plausible hosts and operators for rugged autonomous hardware trials. A NASA Engineering and Safety Center-style staff or other independent instrument and system assessor could audit power, inventory and calibration apart from the control software team.",
+    "cost": [
+      13,
+      35
+    ],
+    "months": [
+      14,
+      24
+    ],
+    "basis": "From award once an existing accessible testbed and engineering hardware are assigned. Allow 4–7 months for scenario and hardware integration, 4–7 for setup and safety, 1–2 for observed duty and faults, and 5–8 for analysis and limited corrective trials. In millions of constant 2026 USD, 20–48 FTE-years at $0.35m contribute $7–16.8m. Shared hardware and instrumentation add $4–12m and independent checks and reserves add $2–6.2m. Firefly’s 2021 ~$93.3m nominal award covered whole lunar delivery to ten payloads, which operated about 14 days in 2025. No new flight vehicle, launch, cruise, heavy surface construction, or stellar operations are funded in the rehearsal.",
+    "date_rule": "The actual gate waits for verified stopped arrival after F21.1 and F19.2. Surface service also needs safe descent and an accessible worksite. Only time-stamped onboard measures of useful service and inventory through the declared real environmental interval can support an arrival-plus-trial window. Analog success cannot bound interstellar transport, actual site performance or useful life. Arrange a separate price estimate for the actual campaign once route, equipment and observation duration are known. Failed capture, deployment or service leaves the affected gate open.",
+    "start": "Request access to an existing Mars Yard or equivalent terrain facility, a representative spare payload and metered power and logging hardware. Agree on the declared operational duty and fault limits before award. Plan this alongside F19 and reuse the same acceptance logs where appropriate. Actual observation begins at verified bound arrival or safe landing.",
+    "sources": [
+      [
+        "NASA Firefly Blue Ghost whole-delivery award announcement",
+        "https://www.nasa.gov/news-release/nasa-selects-firefly-aerospace-for-artemis-commercial-moon-delivery-in-2023/"
+      ],
+      [
+        "NASA report on completed Blue Ghost lunar operations",
+        "https://www.nasa.gov/news-release/nasa-science-continues-after-fireflys-first-moon-mission-concludes/"
+      ],
+      [
+        "NASA Juno capture and ground-tracking report",
+        "https://www.nasa.gov/news-release/nasas-juno-spacecraft-in-orbit-around-mighty-jupiter/"
+      ],
+      [
+        "NASA OSIRIS-REx campaign and staged proximity operations",
+        "https://science.nasa.gov/mission/osiris-rex/in-depth/"
+      ],
+      [
+        "NASA JPL CADRE autonomous engineering-rover trial at Mars Yard",
+        "https://www.jpl.nasa.gov/images/pia26168-cadre-test-rovers-in-the-mars-yard/"
+      ],
+      [
+        "JPL Mars Yard testbed scope",
+        "https://www-robotics.jpl.nasa.gov/how-we-do-it/facilities/marsyard-iii/"
+      ],
+      [
+        "NASA Engineering and Safety Center independent assessment board",
+        "https://www.nasa.gov/nesc/about/organization-structure/"
+      ]
+    ]
+  },
+  "F21.3": {
+    "title": "Blind-test two independent Earth-side decoders",
+    "experiment": "Use curated DSOC or equivalent instrument records and bench replay to model photons or signal detection, background, outages and deliberately damaged headers at stated link conditions. Two separate groups, with different software implementations, must recover the same minimum arrival packet with stated error and completeness limits, identify seeded omissions, and preserve its provenance. Run one set where recovery should fail. A successful replay establishes procedure and receiver performance only under the test conditions.",
+    "team": "NASA JPL personnel with DSOC detector and downlink experience could operate the signal and first pipeline. ESA ESOC or a second qualified optical or radio lab could supply an independently staffed receiving and decoding path if format, instrument compatibility and access are documented. The Planetary Data System provides a candidate evidence standard.",
+    "cost": [
+      7,
+      20
+    ],
+    "months": [
+      9,
+      18
+    ],
+    "basis": "From award after replay data, two labs and reproducible instrument settings are agreed. Allow 2–4 months for interfaces and protocols, 4–8 for instrument and blind replay campaigns, and 3–6 for independently scored reconstruction and review. In millions of constant 2026 USD, 10–28 FTE-years at $0.35m contribute $3.5–9.8m, shared lab time and test interfaces add $2–6.2m, and blind scoring and reserve add $1.5–4m. DSOC downlinked at 494 million km. DSN aperture expansion’s historical estimates of $419m to $706m were network capital, excluded here. Excludes new collectors, a flight terminal, real propagation time and baseline station operations, and counts no F21.2 site work.",
+    "date_rule": "After F21.2 produces a valid local record, add the measured transmit wait, one-way light time and the time needed to accumulate and decode the required data. An actual received photon/detection-rate history, station availability, data size, recovered evidence and error bounds can date that campaign. Approximate 4.24-year propagation is only the floor on the reference route. Local success, a failed link or incomplete science yields no independent Earth acceptance. Estimate the real downlink separately after measured actual photon rates, required station hours and ownership arrangements exist.",
+    "start": "A ground replay can begin with available data and two independent labs, after rights, link noise estimates, station interfaces and the minimum packet are agreed. An eventual in-flight link trial requires a separately hosted payload or suitable operational link and is outside this award.",
+    "sources": [
+      [
+        "NASA JPL Deep Space Optical Communications flight results",
+        "https://www.jpl.nasa.gov/missions/deep-space-optical-communications-dsoc/"
+      ],
+      [
+        "NASA OIG audit of Deep Space Network capacity and aperture expansion",
+        "https://oig.nasa.gov/audits/ig-23-016/"
+      ],
+      [
+        "ESA ESOC tracking station network and deep-space capabilities",
+        "https://esoc.esa.int/explore-our-ground-stations"
+      ],
+      [
+        "NASA Planetary Data System PDS4 standards and preservation scope",
+        "https://pds.nasa.gov/datastandards/about/"
+      ]
+    ]
+  },
+  "A14.2": {
+    "title": "Measure accessible yield and a fallback in an Earth analogue",
+    "experiment": "Give a surface field team a concealed geological grid with heterogeneous inert or icy analogue strata and two possible access routes. A host terrain site exercises routes and representative tools. A shared chamber tests geographically linked sample lots under controlled accessible conditions. Pass requires independently checked usable yield and energy estimates, setbacks and fallback access under one degraded route, and a correct stop when concealed data breach thresholds. No Earth site result is credited as an extrasolar reserve.",
+    "team": "NASA Ames lunar resource and sampling staff could specify observations. NASA Marshall’s thermal-vacuum staff and a qualified hardware team such as Honeybee or Starpath are prospective chamber or tool partners. A separately contracted planetary geoscience and habitat safety panel could score blind samples, energy and access evidence.",
+    "cost": [
+      8,
+      24
+    ],
+    "months": [
+      12,
+      22
+    ],
+    "basis": "From award after a host terrain site, available cryogenic chamber slots and selected existing instruments. Allow 3–6 months to design maps and blinded lots, 4–7 for field sampling and access work, 3–5 for repeat recovery and independent assays, and 2–4 for acceptance. In millions of constant 2026 USD, 12–32 FTE-years at $0.35m contribute $4.2–11.2m, instrument and facility use add $2.3–8.8m, and independent review and reserves add $1.5–4m. NASA OIG’s $433.5m VIPER baseline included rover, instruments, operations and reserves but excluded launch and delivery. This exercise excludes an interplanetary scout, new excavation fleet, transport, a real habitat and all site production.",
+    "date_rule": "Once the candidate region, seasonal/environmental cycle, ready survey hardware and approach/capture are independently established, use the scout’s actual access, repeat yield/energy and conservative lower bounds to estimate site qualification from local start. Earth’s decision awaits returned evidence. One short observation only dates the bounded pilot. Inaccessible resources, failed refuge or incomplete cycles keep the surface-dependent route open. Estimate the actual campaign separately after measuring access, yield variability, energy demand and environmental hold.",
+    "start": "Can contract a limited Earth trial once a terrain host and crew, instrument loan, blind assay bench and chamber access are available. Share A14.1 qualification data and I01 sampling protocols without reallocating their budget. Actual material and refuge evidence follow F21.2 site operations from a stopped seed or qualified earlier scout.",
+    "sources": [
+      [
+        "NASA VIPER lunar operations and sample strategy",
+        "https://science.nasa.gov/mission/viper/lunar-operations/"
+      ],
+      [
+        "ESA Prospect drilling and polar sample analysis design",
+        "https://www.esa.int/articles/about-us/directorates/human-and-robotic-exploration/moon/lunar-science-tech-demos/prospect-searching-for-water-at-the-lunar-poles"
+      ],
+      [
+        "LCROSS experimental detection of water in lunar ejecta",
+        "https://doi.org/10.1126/science.1186986"
+      ],
+      [
+        "NASA OIG VIPER project and independent cost and schedule assessment",
+        "https://oig.nasa.gov/wp-content/uploads/2024/02/IG-22-010.pdf"
+      ],
+      [
+        "NASA OSIRIS-REx campaign and staged proximity operations",
+        "https://science.nasa.gov/mission/osiris-rex/in-depth/"
+      ],
+      [
+        "NASA visualization of OSIRIS-REx downselection to the Nightingale sampling site",
+        "https://svs.gsfc.nasa.gov/13565"
+      ],
+      [
+        "NASA Marshall cold-vacuum test of a regolith excavation robot",
+        "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/centennial-challenges/lunar-challenge-winner-tests-technology-in-nasa-thermal-vacuum-chamber/"
+      ],
+      [
+        "NASA review of lunar field and ice recovery technologies",
+        "https://ntrs.nasa.gov/citations/20250003730"
+      ]
+    ]
+  },
+  "P12.1": {
+    "title": "Run an independent readiness packet challenge",
+    "experiment": "Build one reference seed-site packet plus a small blind set of missing, corrupted, stale and inconsistent versions from existing analogue records. Require an independent engineering and records team to reproduce custody, inventory and propagated service margins through the notional arrival date, and reject every deliberately deficient packet. Freeze the threshold and resolution policy before unblinding. Actual admission requires independently received site records.",
+    "team": "The commissioning project’s operations and archives team could design the packet with NASA Johnson or JPL systems-assurance input. A separately appointed technical authority and reviewer independent of telemetry production and launch management should own scoring and adverse dispositions.",
+    "cost": [
+      2.5,
+      6.5
+    ],
+    "months": [
+      6,
+      12
+    ],
+    "basis": "From award with existing representative telemetry, a replay tool and a review board. Allow 2–3 months to construct packets, 2–5 for blind review cases and model reruns, and 2–4 for independent scoring and updates. In millions of constant 2026 USD, 5–12 FTE-years at $0.30m contribute $1.5–3.6m, archive and replay costs add $0.5–1.5m, and review and reserve add $0.5–1.4m. Artemis II readiness and NASA Phase D define process precedents, not cost analogues. Excludes collecting or receiving new flight data, the F21 receiver budget, A14/I24 field surveys and crew or capital programmes.",
+    "date_rule": "For a target-specific date, require independently validated F21.3 receipt, evidence for any local resource or production service counted, and a measured basis for ageing, stock and forced-outage margins through crew arrival. Allow the decision interval only after the latest applicable evidence. Declining or stale conditions may send another precursor, switch architectures or keep the decision open even after a successful controlled rehearsal. Cost the actual evidence review separately once site records, proof intervals and the real reviewer mandate are known.",
+    "start": "Begin after one organization can release standard test records and another can score the cases without seeing planted failures. Actual review waits for certified F21.3 receipt and can use A14.2 or I24.6 evidence when the selected survival plan credits those capabilities.",
+    "sources": [
+      [
+        "NASA project Phase D test, acceptance and launch review guidance",
+        "https://www.nasa.gov/reference/3-7-project-phase-d-system-assembly-integration-and-test-launch/"
+      ],
+      [
+        "NASA Office of the Chief Engineer independent Technical Authority process",
+        "https://www.nasa.gov/oce/strategic-priorities/"
+      ],
+      [
+        "NASA Artemis II planned wet-dress and flight readiness process",
+        "https://www.nasa.gov/missions/artemis/artemis-2/final-steps-underway-for-nasas-first-crewed-artemis-moon-mission/"
+      ],
+      [
+        "NASA report on the completed Artemis II flight",
+        "https://www.nasa.gov/news-release/nasa-welcomes-record-setting-artemis-ii-moonfarers-back-to-earth/"
+      ],
+      [
+        "NASA Planetary Data System PDS4 standards and preservation scope",
+        "https://pds.nasa.gov/datastandards/about/"
+      ]
+    ]
+  },
+  "P12.2": {
+    "title": "Exercise an independent crew-launch hold",
+    "experiment": "Run a bounded control-room and tabletop rehearsal against one provisional crew profile. In three blind cases present a vehicle-cleared mission with failed site power, a refuge decision with insufficient medical support, and a genuine release case. Pass if an independent authority orders and preserves both warranted holds, correctly permits the qualified case, and records dissent and safe alternatives. Pair with P12.1 packets without retesting decoder performance.",
+    "team": "NASA Johnson human-exploration operations staff are a plausible exercise lead. Separately appointed NESC-style engineering and independent human health and resident-rights reviewers could score actual hold authority, evidence and dissent. A future real mission authority still needs legal and institutional delegation.",
+    "cost": [
+      4,
+      10
+    ],
+    "months": [
+      9,
+      15
+    ],
+    "basis": "From award with existing simulation facilities and an initial human mission profile. Allow 2–4 months for the charter, 3–5 for scenarios and rehearsals, 2–3 for independent operations exercises, and 2–3 for adjudication and revision. In millions of constant 2026 USD, 8–20 FTE-years at $0.30m contribute $2.4–6m, shared control room and scenarios add $0.9–2.5m, and review and reserve add $0.7–1.5m. CHAPEA’s 378-day Earth analogue and Artemis II’s roughly ten-day flight frame operating precedent. GAO’s nominal $6.8b Commercial Crew figure covered two whole transportation contracts. Excludes new habitat, crew training programme, clinical studies, vehicle, flight, actual authority operations and P12.1 packet validation.",
+    "date_rule": "The real timed release review follows the last accepted passenger requirement, including P12.1, crew-scale flight and a mission-appropriate risk/recovery and ethical case. Record the interval to reach an independently documented decision on actual evidence. A pass in a ground rehearsal can shorten process preparation, but cannot date unresolved human development, actual destination service or crew-flight evidence. A failed gate retains the hold. Separately estimate real release activity after the operator and case-specific authorization window are defined.",
+    "start": "Start with organizational separation, participant consent, applicable health constraints and a useful provisional crew and site profile. Reuse existing control-room facilities, logs and P12.1 packet definitions. Actual release must wait until P12.1 and the selected transport, health, refuge and ethics gates pass.",
+    "sources": [
+      [
+        "NASA Office of the Chief Engineer independent Technical Authority process",
+        "https://www.nasa.gov/oce/strategic-priorities/"
+      ],
+      [
+        "NASA spaceflight human-system habitability and environmental health standard",
+        "https://standards.nasa.gov/standard/NASA/NASA-STD-3001_VOL_2"
+      ],
+      [
+        "NASA project Phase D test, acceptance and launch review guidance",
+        "https://www.nasa.gov/reference/3-7-project-phase-d-system-assembly-integration-and-test-launch/"
+      ],
+      [
+        "NASA report on the completed Artemis II flight",
+        "https://www.nasa.gov/news-release/nasa-welcomes-record-setting-artemis-ii-moonfarers-back-to-earth/"
+      ],
+      [
+        "GAO on NASA Commercial Crew certification and transportation contract costs",
+        "https://www.gao.gov/products/gao-18-476"
+      ],
+      [
+        "NASA report on the 378-day CHAPEA analogue",
+        "https://www.nasa.gov/missions/voyagers-of-mars-the-first-chapea-crews-yearlong-journey/"
+      ],
+      [
+        "NASA Engineering and Safety Center independent assessment board",
+        "https://www.nasa.gov/nesc/about/organization-structure/"
+      ]
+    ]
+  },
+  "P12.3": {
+    "title": "Test a voluntary resident-control handover on Earth",
+    "experiment": "Use an existing staffed research or habitat analogue for a 90–180 day voluntary campaign. Separate a commissioning team from trained resident representatives. Disable provided routine assistance for staged events while keeping emergency access and safe real facility control. Pass requires residents to verify custody, assume selected service duties, independently restore one interrupted service and use a confidential simulated grievance and remedy process. An outside reviewer confirms safe authorised exercise only. Ground participants cannot confer authority on a future settlement.",
+    "team": "NASA Johnson’s analogue operations staff could run the Earth test with an approved site partner. An independent ombud or review panel and participant-selected representatives could validate the process, informed by documented Antarctic crew isolation and ISS handovers. A future settlement and its resident-selected body must operate the actual handover.",
+    "cost": [
+      5,
+      16
+    ],
+    "months": [
+      12,
+      22
+    ],
+    "basis": "From award subject to an available staffed analogue and an approved protocol. Allow 4–7 months for design and consent, 3–5 for equipment and training, 3–6 for observed duty and staged transfer, and 2–4 for independent audit. In millions of constant 2026 USD, 9–28 FTE-years at $0.35m contribute $3.15–9.8m, shared facility and training add $1.1–3.8m, and ombud, privacy review and reserves add $0.75–2.4m. Concordia experiences nearly nine months of winter isolation and Expedition 75 supplies a 2026 command-transfer precedent. Excludes facility construction, continuous hosting of a new facility, transport, legal institution-building, actual occupancy or ongoing services and the final occupied-independence trial.",
+    "date_rule": "Add the representative acceptance interval only after actual crew arrival, safe occupancy, service access, tested independent control and legitimate local appointments. Local evidence can prove handover at the site once these are observed. External confirmation adds one-way light time and receipt. A nominal signature, unresolved remedy claim, or dependence on the commissioning operator keeps the affected handover open. A passed handover does not date independent settlement qualification by itself. Once a justified site and authority exist, independently estimate the real campaign. These Earth-analogue months and costs do not transfer to it.",
+    "start": "Can arrange now given an operating Earth analogue, volunteer and oversight approval, safe trainable utility functions, and a clearly separate operating and review team. Use existing CHAPEA-style or expedition infrastructure without assuming access or appropriations. Original evidence awaits actual P12.2 authorization, physical transit, safe occupancy and a fully empowered local authority.",
+    "sources": [
+      [
+        "NASA report confirming Expedition 75 change of command",
+        "https://www.nasa.gov/blogs/spacestation/2026/07/28/commander-jessica-meir-and-crew-check-spacesuits-prep-for-spacewalks/"
+      ],
+      [
+        "ESA Concordia isolation and water-testing programme",
+        "https://www.esa.int/media/water-testing-at-concordia"
+      ],
+      [
+        "NASA report on the 378-day CHAPEA analogue",
+        "https://www.nasa.gov/missions/voyagers-of-mars-the-first-chapea-crews-yearlong-journey/"
+      ],
+      [
+        "UN Audiovisual Library on the Outer Space Treaty",
+        "https://legal.un.org/avl/ha/tos/tos.html"
+      ],
+      [
+        "NASA project Phase D test, acceptance and launch review guidance",
+        "https://www.nasa.gov/reference/3-7-project-phase-d-system-assembly-integration-and-test-launch/"
+      ]
+    ]
+  }
+}

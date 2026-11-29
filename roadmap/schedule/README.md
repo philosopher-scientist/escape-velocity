@@ -19,6 +19,8 @@ All years are planning judgments conditional on sustained work, access to test f
 
 The H23 delayed estimate crosses the original 2120 window. I18, the optional independent electronics line, and F16, a flight advantage from fusion, have original planning windows but open component-adjusted finishes. Retain both results so a missing enabling technology stays visible.
 
+The experiment register ranks all 20 open component checks by the mission decisions their results could change, with cost ranges, candidate teams and elapsed time for each campaign. [Experiments for open blockers](experiments/README.md)
+
 ## What still bars a stellar mission
 
 | Decision | Evidence that can change it | What time can be calculated |

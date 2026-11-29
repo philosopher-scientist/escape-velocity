@@ -1,0 +1,52 @@
+[
+  {
+    "name": "Test whether a viable transport or human habitat design exists",
+    "reason": "An adverse result can eliminate the reference architecture before a vehicle or occupied habitat is commissioned. Begin the desk studies and evidence reviews in parallel. Reserve the integrated transport test until there is a credible candidate.",
+    "checks": {
+      "P10.1": "A failed stopped-payload balance can eliminate a candidate for every cargo and crew flight. A surviving case gives the precursor team measurable margins and a target operating range.",
+      "P10.2": "A measured scaling limit can overturn the speed, payload or braking assumption behind both cargo and crew voyages. It is the highest-leverage physical test once P10.1 produces a credible candidate.",
+      "H16.1": "A habitat that cannot bound pregnancy risks may require a different environment or mission architecture. This can block a multigenerational crew even when cargo transport works.",
+      "H16.2": "A viable adult habitat can still fail childhood development requirements. A persistent evidence gap changes whether a family settlement can be put on the calendar.",
+      "H16.3": "A limit on healthy function or independent care can force a shorter voyage, a different habitat or a larger clinical capability. This acts in parallel with the pregnancy and childhood decisions."
+    }
+  },
+  {
+    "name": "Prevent a failed voyage or another visit to the target",
+    "reason": "These tests expose failures that could invalidate a payload class, site or observing opportunity. The cost of learning late can include another interstellar transit.",
+    "checks": {
+      "P11.1": "Design can proceed while the flyby travels. Committing a seed to that destination requires usable encounter science on Earth. A failed end-to-end test can change the payload, receiver or dispatch decision while those choices are still reversible.",
+      "P10.3": "A design that stops industrial cargo may lose its margins when refuge, consumables and clinical loads are installed. The result can force a second transport sizing and validation cycle for passengers.",
+      "F21.2": "A captured seed that cannot commission its first useful service leaves the destination unqualified. A ground trial can change cargo order, installed redundancy or the dispatch decision before the vehicle leaves.",
+      "A14.2": "An inaccessible resource or refuge can rule out a surface settlement. A blind survey can change the seed manifest now. Only actual destination measurements can justify crew reliance on the site."
+    }
+  },
+  {
+    "name": "Protect dispatch, evidence return and passenger release",
+    "reason": "A false release or an unusable report could strand a mission. Rehearsals can bound review and recovery time once real data and authority exist. Most reviews can be developed alongside hardware.",
+    "checks": {
+      "P11.3": "Independent reanalysis can reject a destination inference before seed release. Its measured turnaround matters when the data are marginal or teams disagree.",
+      "F21.1": "A dispatch rehearsal can uncover a missing input before a launch opportunity. Readiness review sits after the heavy-transport and stellar-science decisions.",
+      "F21.3": "Independent decoding and custody can prevent loss of a stopped seed’s status record. It can add a receiver wait or a retransmission cycle to the crew decision.",
+      "P12.1": "A stale or unverifiable site dossier can trigger a new measurement request, with a round trip across the link. This test determines what must travel with the first report.",
+      "P12.2": "A separate passenger-release authority can stop a departure after transport or destination margins change. The exercise determines the review interval and whether a genuine hold can be executed.",
+      "P12.3": "Failure to transfer local services and decision authority can keep an occupied site dependent on Earth. A rehearsal can expose a missing role or remedy before deployment."
+    }
+  },
+  {
+    "name": "Establish whether the first site can support a second",
+    "reason": "Replication is necessary for the final mission outcome. The operating data needed for these experiments become available after a credible first-site industrial design or two representative installations exist.",
+    "checks": {
+      "H24.2": "Export production can empty the origin’s recovery reserves. A measured sustainable export rate sets the earliest dispatch opportunity once an actual origin economy exists.",
+      "H24.1": "Common utilities, suppliers or outside decision authority can invalidate independence at both sites. The result affects the final replication claim after deployment and local operating evidence."
+    }
+  },
+  {
+    "name": "Test optional branches when a named mission needs them",
+    "reason": "The current route can pursue heavy transport without choosing fusion and can pursue control renewal through qualified alternatives to a local chip line. Re-rank these experiments if a route selects the technology or its substitutes fail.",
+    "checks": {
+      "F16.1": "A favorable installed comparison could reopen a faster cargo route. A negative result retires that option while the reference heavy-transport search continues.",
+      "F16.2": "A credible civil flight advantage would justify re-evaluating heavy cargo performance. Its value depends on an earlier favorable comparison and an available, independently testable flight system.",
+      "I18.5": "If local electronics fabrication becomes indispensable, a common tool or calibration failure can block industrial renewal. A successful pilot can turn that open obligation into a measured replacement cycle for the selected line."
+    }
+  }
+]

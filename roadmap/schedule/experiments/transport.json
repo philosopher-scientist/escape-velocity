@@ -1,0 +1,316 @@
+{
+  "F16.1": {
+    "title": "Blind installed-system cargo trade",
+    "experiment": "Give two independent analysis teams the same de-identified civil power, thrust, thermal, lifetime and installed-mass evidence packages and a conventional reference route. Compare delivered stopped payload, tested service life and safe reserves. Pass when both teams reconcile model tolerances and a credible cargo advantage survives the declared uncertainties. A reproducible no-advantage result closes the experiment and keeps the option excluded.",
+    "team": "Johns Hopkins Applied Physics Laboratory could lead mission and delivered-cargo modeling, with a separate analysis by the NASA Glenn COMPASS Lab using the same sealed civil evidence from independent data custodians. APL's Interstellar Probe is a concept-study precedent. The DOE fusion roadmap identifies a route to civil power evidence without committing either team or a supplier to propulsion development.",
+    "cost": [
+      0.9,
+      2.2
+    ],
+    "months": [
+      12,
+      24
+    ],
+    "basis": "Constant 2026 USD. Budget 3 staff-years at $0.24M fully burdened plus $0.18M for access and independent review, up to 6 staff-years at $0.29M plus $0.46M. NASA's $175,000 nine-month NIAC Phase I and up to $600,000 two-year Phase II are nominal one-team study comparators. This estimate buys two analyses and scope review, excluding facility development, new high-energy hardware and supplier qualification. Schedule 3–5 months for evidence intake and boundary freeze, 6–13 months for parallel independent models, and 3–6 months for blinded reconciliation and release. Teams share one data package and require no exclusive test site.",
+    "date_rule": "After verified installed thrust, usable power, mass, thermal and recurrent service evidence and the other prerequisites are available to both teams, F16.1 could clear in 12–24 months if both independently reproduce a positive stopped-cargo advantage under the declared uncertainty and safety margins. A method-only exercise clears none of those missing inputs. Unavailable evidence or no credible advantage keeps the option open or retires it.",
+    "start": "Award now for the common accounting and falsification sprint using existing civil data. Run the decisive evidence assessment only after F15.2 and applicable thermal and installed power and cargo evidence supply the declared inputs.",
+    "sources": [
+      [
+        "NASA 2026 NIAC Phase I awards and nine-month study scale",
+        "https://www.nasa.gov/news-release/nasa-awards-2026-innovative-technology-concepts/"
+      ],
+      [
+        "NASA NIAC Phase II study funding and duration",
+        "https://www.nasa.gov/centers-and-facilities/ames/nasa-doubles-down-advances-six-innovative-tech-concepts-to-new-phase/"
+      ],
+      [
+        "DOE 2026 civilian fusion science and technology roadmap",
+        "https://www.energy.gov/articles/energy-department-releases-finalized-fusion-science-and-technology-roadmap-accelerate"
+      ],
+      [
+        "APL-led Interstellar Probe trajectory and systems engineering study",
+        "https://link.springer.com/article/10.1007/s11214-022-00943-x"
+      ],
+      [
+        "NASA model and simulation credibility standard",
+        "https://standards.nasa.gov/node/263"
+      ],
+      [
+        "NASA Glenn COMPASS Lab integrated mission architecture capability",
+        "https://www.nasa.gov/centers-and-facilities/glenn/compass-lab/"
+      ]
+    ]
+  },
+  "F16.2": {
+    "title": "Independent hosted measurement of an eligible cargo article",
+    "experiment": "After an eligible already-qualified civilian article is available, procure one authorized uncrewed, hosted comparison campaign. An independent observer records useful payload-side work, installed mass, duty, heat, protection and availability through a benign duty profile and compares it with a conventional reference. Pass the experiment if measured uncertainty is small enough to discriminate advantage or no advantage. Credit only the observed transportation regime.",
+    "team": "NASA Flight Opportunities could coordinate a competed civil host around an article supplied by a future eligible civil integrator. NASA Glenn COMPASS Lab could own the conventional comparison and a separate NASA Engineering and Safety Center assessment team could witness and evaluate the result. SR-1's design work illustrates civil integration planning and supplies no evidence of a fusion article or reserved host.",
+    "cost": [
+      9,
+      28
+    ],
+    "months": [
+      30,
+      60
+    ],
+    "basis": "Constant 2026 USD. Include $4.32M of integration and verification labor at 16 staff-years × $0.27M plus $4.68M for facilities, hosted access and assurance, up to $13.44M at 42 staff-years × $0.32M plus $14.56M for those nonlabor items. NASA's $9.1M civil assembly/inspection Tipping Point contribution and its up-to-four-year agreements are scale references. The separate $9.95M CAPSTONE launch award illustrates why a dedicated launch, flight bus, civil propulsion development and new high-energy facilities are excluded. Allow 8–16 months for host interfaces and independent instrumentation, 16–32 months for approved integration, scheduled test and repeat allowance, and 6–12 months for independent analysis. The flight platform and its test slot are assumed secured. Host preparation and comparator work can overlap.",
+    "date_rule": "F16.2 could clear 30–60 months after award, qualified article acceptance, legal and safety release and a reserved representative host opportunity, whichever is later. Clearance requires independent flight evidence that the actual installed civil system beats the declared delivery comparator with stopped payload, protection, availability and lifecycle costs included in the qualified regime. If only a surrogate or lower regime is tested, the article is unavailable or the advantage disappears, this original check stays open or the route is rejected.",
+    "start": "Later. Requires a favorable F16.1 installed comparison, relevant F08.2 baseline, a supplied flight-qualified civil article, approved test scope and independent telemetry rights. Before those exist, carry conventional options and cap spending to analysis.",
+    "sources": [
+      [
+        "NASA 2026 SR-1 Freedom design review status",
+        "https://www.nasa.gov/general/nasa-locks-in-sr1-freedom-mission-architecture/"
+      ],
+      [
+        "NASA 2026 TechLeap robotics prize and hosted flight access",
+        "https://www.nasa.gov/stmd-flight-opportunities/access-flight-tests/nasa-techleap-prize-information/robotically-manipulated-payload-challenge/"
+      ],
+      [
+        "NASA 2023 Tipping Point selections, amounts and agreements up to four years",
+        "https://www.nasa.gov/general/2023-nasa-tipping-point-selections/"
+      ],
+      [
+        "NASA CAPSTONE launch and development/operations contract amounts",
+        "https://www.nasa.gov/news-release/nasa-awards-contract-to-launch-cubesat-to-moon-from-virginia/"
+      ],
+      [
+        "DOE 2026 civilian fusion science and technology roadmap",
+        "https://www.energy.gov/articles/energy-department-releases-finalized-fusion-science-and-technology-roadmap-accelerate"
+      ],
+      [
+        "NASA Glenn COMPASS Lab integrated mission architecture capability",
+        "https://www.nasa.gov/centers-and-facilities/glenn/compass-lab/"
+      ],
+      [
+        "NASA Flight Opportunities research flight access and technology testing",
+        "https://www.nasa.gov/stmd-flight-opportunities/"
+      ],
+      [
+        "NASA Engineering and Safety Center technical assessment capability",
+        "https://www.nasa.gov/centers-and-facilities/nesc/"
+      ]
+    ]
+  },
+  "P10.1": {
+    "title": "Two-team heavy-route budget and stop-margin challenge",
+    "experiment": "Run blind independent route assessments for a candidate heavy payload and at least one conventional fallback. Use common delivered-mass, power, heat, protection, lifecycle, braking and reserve definitions. Pass the campaign if the teams reconcile why an independently reproduced positive reserve case closes or why every tested case fails. Only a positive case with supported measurements clears P10.1.",
+    "team": "Johns Hopkins Applied Physics Laboratory could lead the trajectory and delivered-payload assessment. NASA Glenn COMPASS Lab could run a clean-room architecture comparison with separate staff and model implementation. A NASA Engineering and Safety Center panel could adjudicate residual margins and test evidence without supplying the candidate vehicle.",
+    "cost": [
+      2,
+      5.5
+    ],
+    "months": [
+      18,
+      36
+    ],
+    "basis": "Constant 2026 USD. Use 6 staff-years × $0.25M plus $0.50M for independent review and data/model access, up to 13 × $0.30M plus $1.60M for the broader comparative envelope and validation. More than a single NASA NIAC Phase II concept study because both teams reproduce the complete route and run independent reserve cases. Existing model tools and measurements only. Excludes demonstrator build, new measurements and procurement of a vehicle. Allow 4–8 months to freeze requirements and measured inputs, 10–20 months for the two models and uncertainty sweeps in parallel, and 4–8 months for reconciliation and independent release. Both teams reuse the agreed data and existing tools.",
+    "date_rule": "P10.1 could clear 18–36 months after both teams can access the qualifying installed evidence, accepted F01.2, A05 and P08 outputs, and the route-specific uncertainty and braking inputs. Clearance requires at least one reproducible, measured-input case with positive stopped payload, service life and contingency margins. A design based on assumed performance, or a negative or indeterminate budget, leaves P10.1 open or rules that route out.",
+    "start": "Award a comparative envelope and evidence-gap analysis now. A definitive campaign requires accepted F01.2 data, A05 uncertainty analysis, P08 power continuity and validated installed and route inputs before a real architecture is credited.",
+    "sources": [
+      [
+        "APL-led Interstellar Probe trajectory and systems engineering study",
+        "https://link.springer.com/article/10.1007/s11214-022-00943-x"
+      ],
+      [
+        "NASA model and simulation credibility standard",
+        "https://standards.nasa.gov/node/263"
+      ],
+      [
+        "NASA 2026 NIAC Phase I awards and nine-month study scale",
+        "https://www.nasa.gov/news-release/nasa-awards-2026-innovative-technology-concepts/"
+      ],
+      [
+        "NASA NIAC Phase II study funding and duration",
+        "https://www.nasa.gov/centers-and-facilities/ames/nasa-doubles-down-advances-six-innovative-tech-concepts-to-new-phase/"
+      ],
+      [
+        "NASA 2026 SR-1 Freedom design review status",
+        "https://www.nasa.gov/general/nasa-locks-in-sr1-freedom-mission-architecture/"
+      ],
+      [
+        "NASA Glenn COMPASS Lab integrated mission architecture capability",
+        "https://www.nasa.gov/centers-and-facilities/glenn/compass-lab/"
+      ],
+      [
+        "NASA Engineering and Safety Center technical assessment capability",
+        "https://www.nasa.gov/centers-and-facilities/nesc/"
+      ]
+    ]
+  },
+  "P10.2": {
+    "title": "Blinded payload scaling against a civil capture precursor",
+    "experiment": "Pre-register capture, available power, thermal availability, delivered inventory and protected reserve predictions from the candidate route. Use independent measurements from a representative uncrewed civil precursor or an available governed analog and retain one regime for blind scoring. Pass if independent reviewers recover the correct regime and residual error without silently extending valid performance to a heavier or faster system. Repeat with a narrower model if a margin crosses zero.",
+    "team": "Johns Hopkins Applied Physics Laboratory could preregister route predictions. NASA Flight Opportunities or a separately competed civil mission host could facilitate test integration, with a NASA Engineering and Safety Center team holding predictions and independently scoring the flight data. CAPSTONE is a completed navigation and operations precursor and supplies no high-mass braking demonstration.",
+    "cost": [
+      11,
+      31
+    ],
+    "months": [
+      30,
+      60
+    ],
+    "basis": "Constant 2026 USD. Estimate 18 staff-years × $0.27M plus $6.14M for integration, instrumentation and facility or booked host use, up to 45 × $0.33M plus $16.15M for multiple civil test configurations and independent observation. NASA CAPSTONE's historical $13.7M development/operations contract and separate $9.95M launch award show the order of magnitude and what own launch adds. NASA's $9.1M in-space joining contribution is a narrower civil technology comparator. Carrier platform and test opportunity must already have committed funding, and this range excludes a dedicated launcher, high-mass drive development and stellar flight. Allow 6–12 months to freeze the accepted baseline, preregister predictions and qualify instrumentation, 18–36 months for the booked integration and measurement campaign, and 6–12 months for independent reconstruction and scale clearance. Reference trajectory modeling runs in parallel with host preparation. Assume a funded carrier and booked facility already exist.",
+    "date_rule": "P10.2 could clear in 30–60 months after the accepted P10.1 envelope, usable F19 or equivalent independent precursor measurements, measurement rights and a representative test booking are in place. Clearance needs blinded predictions to agree with integrated measurements at the claimed scale and to leave an independently accepted residual margin. A lower-regime result brackets the limits but leaves heavy-transport scaling unqualified. Failed or unavailable tests keep the check open or force a downselect.",
+    "start": "Prepare preregistration and data access now without claiming a route exists. Release the campaign only after a viable comparison, a capture-competent civil analog, and independent witness and tracking availability are confirmed.",
+    "sources": [
+      [
+        "NASA CAPSTONE launch and development/operations contract amounts",
+        "https://www.nasa.gov/news-release/nasa-awards-contract-to-launch-cubesat-to-moon-from-virginia/"
+      ],
+      [
+        "NASA CAPSTONE completed demonstration and extended operations",
+        "https://www.nasa.gov/technology/space-comms/nasas-capstone-completes-extended-mission-testing-lunar-technologies/"
+      ],
+      [
+        "NASA 2023 Tipping Point selections, amounts and agreements up to four years",
+        "https://www.nasa.gov/general/2023-nasa-tipping-point-selections/"
+      ],
+      [
+        "NASA model and simulation credibility standard",
+        "https://standards.nasa.gov/node/263"
+      ],
+      [
+        "APL-led Interstellar Probe trajectory and systems engineering study",
+        "https://link.springer.com/article/10.1007/s11214-022-00943-x"
+      ],
+      [
+        "NASA Flight Opportunities research flight access and technology testing",
+        "https://www.nasa.gov/stmd-flight-opportunities/"
+      ],
+      [
+        "NASA Engineering and Safety Center technical assessment capability",
+        "https://www.nasa.gov/centers-and-facilities/nesc/"
+      ]
+    ]
+  },
+  "P10.3": {
+    "title": "Independent crew-burden and refuge integration analogue",
+    "experiment": "Operate an approved civil ground or safe local analogue with representative crew mass allowances, benign surrogate hardware, limited logistics and an audited duty and refuge cycle. Compare workload, protection, maintenance, refuge time, inventory and the stopped-arrival ledger using independent reviewers. Pass if the tested crew case has usable margins under the prescribed degraded trial. Publish where dynamic, exposure and long-term behavior remain outside this test.",
+    "team": "The NASA Johnson Human Research Program and Johnson's Crew Health and Performance Exploration Analog team are prospective measurement and facility leads. An operationally separate NASA Engineering and Safety Center panel and NASA Glenn COMPASS Lab could judge the evidence and update the mission mass and load comparison. CHAPEA and Artemis II are distinct, completed precedents.",
+    "cost": [
+      6,
+      19
+    ],
+    "months": [
+      24,
+      54
+    ],
+    "basis": "Constant 2026 USD. Budget 12 staff-years × $0.25M plus $3M for a booked analogue facility, management and independent audit, up to 38 × $0.32M plus $6.84M for multiple controlled occupancy or refuge runs and instrumentation. NASA CHAPEA Mission 2's completed 378 days establishes realistic elapsed human-operations exposure rather than a cost benchmark. Existing facility and safety infrastructure assumed. Excludes human-rated vehicle development, actual flight, long-duration exposure certification and clinical infrastructure. Allow 4–10 months to ready the facility and secure approvals, 13–26 months for controlled analogue operations, and 7–18 months for integrated margins review or required repeats. Simulated monitoring and transport-model updates overlap occupancy. Assume an existing, staffed facility and medically reviewed test conditions.",
+    "date_rule": "P10.3 could clear 24–54 months after favorable P10.2 scaling and qualified F20 crew evidence, mission-specific burden and refuge inputs, and an approved representative campaign are all available. Independent reviewers must confirm that the crew case preserves stopped-arrival, protection, service-life and recovery margins under the tested degradation cases. Analogue-only evidence outside the actual operating regime or a margin failure leaves the original check open and can force reduced burden, route change or crew deferral.",
+    "start": "Early measurement design and brief groundbench work can begin now. Award the full representative analogue after mission loads, admissible exposure limits, approved crew procedures and an independent reviewer are in place. Credit to P10.3 later depends on the actual crew and stopped-cargo evidence.",
+    "sources": [
+      [
+        "NASA CHAPEA Mission 2 completed 378-day crew analogue",
+        "https://www.nasa.gov/centers-and-facilities/johnson/chapea-mission-2-crew-reflects-after-378-days-on-simulated-mars/"
+      ],
+      [
+        "NASA Artemis II crew and vehicle postflight assessment",
+        "https://www.nasa.gov/missions/nasa-on-track-for-future-missions-with-initial-artemis-ii-assessments/"
+      ],
+      [
+        "NASA Engineering and Safety Center human-spaceflight assessment capability",
+        "https://www.nasa.gov/centers-and-facilities/nesc/"
+      ],
+      [
+        "NASA model and simulation credibility standard",
+        "https://standards.nasa.gov/node/263"
+      ],
+      [
+        "NASA Glenn COMPASS Lab integrated mission architecture capability",
+        "https://www.nasa.gov/centers-and-facilities/glenn/compass-lab/"
+      ]
+    ]
+  },
+  "P11.1": {
+    "title": "Independent faint-signal science acceptance rehearsal",
+    "experiment": "Hand two civil receiving groups a safe prerecorded or low-light emulator stream with a hidden minimum science product, realistic missing intervals and known corrupt entries. Have one observing opportunity unavailable and score both products against a frozen calibration and provenance standard. Pass if an independent receiving group reconstructs usable science in the declared bounds and operators reject corrupted measurements instead of reporting them as real signals.",
+    "team": "NASA JPL's Optical Communications Laboratory could develop the civil measurement rehearsal. The separate ESA optical ground systems group and Greece's National Observatory of Athens Helmos team are prospective independent receiving partners. NASA's Planetary Data System could advise the archive acceptance. ESA and Helmos demonstrated receiving a Solar System optical return in the completed DSOC project rather than a stellar return.",
+    "cost": [
+      2.9,
+      8.4
+    ],
+    "months": [
+      18,
+      36
+    ],
+    "basis": "Constant 2026 USD. Use 8 staff-years × $0.25M plus $0.90M for existing optical and archive facility access and independent observation, up to 20 × $0.31M plus $2.20M for repeat observations and alternate receiver availability. DSOC's approximately two flight-test years and 65 completed passes are an elapsed-duration analogue. A competed NIAC study is a lower cost scale, not a receiver purchase. Excludes high-power emitters, new telescopes, flight terminal, stellar probe, launch and mission operations. Allow 4–8 months to freeze the minimum product, calibration and observing plan, 10–20 months for receiver trials, and 4–8 months for blind reconstruction and release. Receiving groups can qualify in parallel using separately reserved time on existing facilities. This schedule is for rehearsal, independent of stellar transit.",
+    "date_rule": "Actual P11.1 can clear only after a qualified flyby and independent receipt of the declared minimum product. First possible receipt is launch + D/β + D years for distance D in light-years and cruise fraction β, before acceleration and observing or transmission allowances. Proxima at 0.20c gives 25.44 years as a lower bound to first receipt. If qualified independent receivers have already rehearsed, allow a conditional 3–12 months after the complete usable product and calibration reach them for validation and formal release. A missing, corrupted or ambiguous minimum product leaves P11.1 open.",
+    "start": "Award now as a low-risk civil rehearsal using existing facilities, independently calibrated data and declared integrity checks. Apply the onboard and actual receiving case after F12, qualified active alternate-receiver operation, archive provenance and protected long-term ground obligations.",
+    "sources": [
+      [
+        "JPL DSOC completed 65-pass Solar System demonstration",
+        "https://www.jpl.nasa.gov/news/nasas-deep-space-communications-demo-exceeds-project-expectations/"
+      ],
+      [
+        "JPL Optical Communications Laboratory research capability",
+        "https://www.jpl.nasa.gov/site/research/research-community/laboratories-facilities/optical-communications-laboratory/"
+      ],
+      [
+        "JPL Deep Space Network station operations",
+        "https://www.jpl.nasa.gov/deep-space-network-now/"
+      ],
+      [
+        "NASA PDS standards and archive stewardship",
+        "https://pds.nasa.gov/datastandards/about/"
+      ],
+      [
+        "NASA NIAC Phase II study funding and duration",
+        "https://www.nasa.gov/centers-and-facilities/ames/nasa-doubles-down-advances-six-innovative-tech-concepts-to-new-phase/"
+      ],
+      [
+        "ESO Proxima Centauri discovery and distance context",
+        "https://www.eso.org/public/news/eso1629/"
+      ],
+      [
+        "ESA and National Observatory of Athens deep-space optical reception precedent",
+        "https://www.esa.int/articles/about-us/directorates/operations/europe-s-first-deep-space-optical-communication-link"
+      ]
+    ]
+  },
+  "P11.3": {
+    "title": "Blind two-team science-to-seed decision trial",
+    "experiment": "Commission two science teams to independently retrieve an agreed observable from censored, contested and incomplete civil observations. Include a third group applying predeclared seed criteria that the analysts cannot alter. Pass if equivalent inferences reproduce within tolerance and both teams identify a case that warrants deferral or a different route even when a superficially complete product is received.",
+    "team": "The University College London Centre for Space Exochemistry Data and Björn Benneke's atmosphere and spectroscopy group at Université de Montréal's Trottier Institute for Research on Exoplanets are prospective independent inference teams. NASA's Exoplanet Exploration Program could convene a separate mission and site science adjudication panel. The published Ariel challenge provides a precedent for method comparison. No organization is committed to the trial.",
+    "cost": [
+      0.8,
+      2.3
+    ],
+    "months": [
+      12,
+      24
+    ],
+    "basis": "Constant 2026 USD. Budget 2.5 staff-years × $0.24M plus $0.20M for truth curation, blinded adjudication and preservation, up to 6 × $0.30M plus $0.50M for additional teams and independent review. NASA's up-to-$0.60M two-year NIAC comparator funds one early concept study. This package buys separate inference and decision roles. Use existing spectra, simulators and archives. Excludes observing hardware, stellar flight, telescope capital and actual data-return operations. Allow 3–5 months to freeze the study and blinded controls, 6–13 months for two independent reconstructions in parallel, and 3–6 months for the separate seed decision audit. Reuse existing archives and facilities without assigning exclusive instrument time.",
+    "date_rule": "P11.3 could clear 12–36 months after P11.1 releases an accepted actual stellar science product and the candidate seed constraints and predeclared decision rule are available. Clearance requires independent reconstructions to agree within tolerance and produce a scientifically supportable decision on the named route or site. A supported deferral can complete the decision test while withholding seed release. Unresolved disagreement, missing measurements or more observing time leaves P11.3 undated.",
+    "start": "Award now for blinded analogue products and a preregistered decision charter. Apply it to actual P11.3 only after an independently verified P11.1 product, compatible route assumptions and supported destination selection criteria exist.",
+    "sources": [
+      [
+        "Ariel mission independent retrieval challenge study",
+        "https://arxiv.org/abs/2203.00482"
+      ],
+      [
+        "NASA HWO 2026 instrument concept assessment solicitation",
+        "https://science.nasa.gov/researchers/solicitations/roses-2025/amendment-69-new-opportunity-d-9-habitable-worlds-observatory-instrument-concept-assessments/"
+      ],
+      [
+        "NASA PDS standards and archive stewardship",
+        "https://pds.nasa.gov/datastandards/about/"
+      ],
+      [
+        "NASA NIAC Phase II study funding and duration",
+        "https://www.nasa.gov/centers-and-facilities/ames/nasa-doubles-down-advances-six-innovative-tech-concepts-to-new-phase/"
+      ],
+      [
+        "NASA model and simulation credibility standard",
+        "https://standards.nasa.gov/node/263"
+      ],
+      [
+        "UCL Centre for Space Exochemistry Data exoplanet research projects",
+        "https://www.ucl.ac.uk/space-exochemistry-data/projects"
+      ],
+      [
+        "Université de Montréal Benneke group exoplanet atmosphere and spectroscopy research",
+        "https://recherche.umontreal.ca/en/chercheur/is/in28757/"
+      ]
+    ]
+  }
+}

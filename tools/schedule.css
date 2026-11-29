@@ -22,3 +22,8 @@
 .sched-critical{outline:1px solid #ebc385!important;outline-offset:1px}.schedule .audit-ref{font:inherit}
 @media(max-width:540px){.schedule-controls{grid-template-columns:minmax(0,1fr)}}
 .schedule .schedule-title{font-size:clamp(1.1rem,2.4vw,1.55rem);color:#b1f0dc}.schedule-lead{max-width:70ch}
+
+.experiment-register .experiment{border-left:2px solid #6fbaac;background:#142438;padding:.65rem .85rem;scroll-margin-top:1rem}
+.experiment-register .experiment>summary small{display:block;margin:.3em 0 0 1.1em;color:#c0d4e1;font-weight:500}
+.experiment-register h3{margin-top:1.4em}
+.experiment-note{border-left:2px solid #d0aa74;padding:.45rem .8rem;overflow-wrap:anywhere}

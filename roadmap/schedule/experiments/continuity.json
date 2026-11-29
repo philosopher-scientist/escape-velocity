@@ -1,0 +1,190 @@
+{
+  "H16.1": {
+    "title": "Pregnancy evidence and habitat comparability review",
+    "experiment": "Use approved existing maternal records and published observational studies. Map their exposure and health context against a measured candidate habitat. Set clinical relevance and uncertainty thresholds before analysis, then ask an independent clinical and ethics panel to reproduce the inference and classify each critical outcome as adequately bounded or still unresolved. A reproducible evidence-gap map is a useful result. No intentional reproductive or developmental exposure is proposed.",
+    "team": "A participating NICHD Maternal-Fetal Medicine Units Network clinical center could lead retrospective evidence work, paired with NASA health-physics specialists on the habitat envelope. A different maternal health institution and independent ethics panel would grade the result. No commitments are assumed.",
+    "cost": [
+      3.2,
+      7.2
+    ],
+    "months": [
+      18,
+      36
+    ],
+    "basis": "Constant 2026 USD millions. Clinical analytics and adjudication 1.4–3.0, habitat comparison 0.6–1.3, data access and quality 0.6–1.4, independent reproduction and ethics 0.6–1.5. The University of Michigan announced a $3.74M, five-year 2026 maternal-health award. It is a fiscal benchmark for one clinical programme with distinct scope. The estimate excludes recruitment for exposure studies, flight and construction of a habitat. Elapsed months are 4–8 to lock definitions and linked-data controls, 9–18 for harmonization and site comparisons, and 5–10 for independent reproduction and review.",
+    "date_rule": "Date the H16.1 review only after matching evidence for the relevant pregnancy stages, maternal care, postpartum and newborn outcomes is independently judged adequate for the candidate's measured gravity and radiation envelope. Allow roughly 12–24 months for final review after both evidence and measurements are available. Terrestrial associations or adult astronaut findings alone leave pregnancy clearance undated. A different architecture needs independent comparability review.",
+    "start": "Begin the evidence map and permissions process now. The 18–36 months run from award with existing lawful clinical data access and a provisionally specified gravity, radiation and habitat envelope. Final site-specific admission waits for validated environmental measurements.",
+    "sources": [
+      [
+        "NICHD Maternal-Fetal Medicine Units Network",
+        "https://www.nichd.nih.gov/research/supported/Pages/mfmu.aspx"
+      ],
+      [
+        "University of Michigan $3.74M five-year maternal-health award",
+        "https://medschool.umich.edu/department-news/family-medicine-team-secures-ro1-funding-study-best-ways-care-rural-risk-pregnant-women"
+      ],
+      [
+        "NASA Orion flight radiation measurements",
+        "https://www.nasa.gov/missions/artemis/artemis-1/artemis-i-radiation-measurements-validate-orion-safety-for-astronauts/"
+      ]
+    ]
+  },
+  "H16.2": {
+    "title": "Pediatric development evidence cross-check",
+    "experiment": "Work with authorized existing longitudinal pediatric records from independent contributors. Compare predeclared outcomes for growth, learning and physical function across age bands and context, with independent holdout data and explicit assessment of missing stages. The audit passes if teams reproduce known bounds and identify which plausible site effects the data cannot distinguish. Childhood safety remains open if any critical stage has inadequate direct or converging evidence. Do not intentionally expose or recruit children for hazardous conditions.",
+    "team": "An NIH ECHO cohort data partner could coordinate the secondary analysis with clinical pediatric and developmental investigators. NASA health physics could describe the target environment and a separate pediatric biostatistics and child-rights panel would evaluate evidence and consent. These are plausible roles only.",
+    "cost": [
+      5,
+      11
+    ],
+    "months": [
+      24,
+      48
+    ],
+    "basis": "Constant 2026 USD millions. Multiple-site data linkage and privacy systems 2.0–4.5, reference datasets and habitat comparability 1.1–2.3, analysis and uncertainty tests 1.0–2.2, independent pediatric and rights evaluation 0.9–2.0. HHS records $6.34M for one FY2026 continuation of an ECHO cohort award at Feinstein. The proposed budget covers a narrower retrospective use of existing cohorts plus independent synthesis, without new enrollment, pediatric exposure or space hardware. Elapsed months are 6–12 for lawful data linkage and age-stage definitions, 12–24 for model comparison and holdout testing, and 6–12 for independent pediatric and rights review.",
+    "date_rule": "Date H16.2's review only after every critical age-stage outcome is supported by independently admitted evidence and relevant measured habitat conditions and follow-up. Allow 12–36 months for final synthesis after that input milestone. Coverage gaps, extrapolation from unrelated age bands or incompatible duration or exposure prevent a defensible clearance date.",
+    "start": "Start cohort permissions, consent assessment and outcome definitions now. Count elapsed months from award and demonstrated authorized access to two suitable data sources and a reference environment. Final site judgment requires independent exposure evidence at the site and adequate life-stage follow-up.",
+    "sources": [
+      [
+        "NIH ECHO data access opportunity with clinical trials excluded",
+        "https://grants.nih.gov/grants/guide/pa-files/PAR-25-437.html"
+      ],
+      [
+        "HHS FY2026 ECHO continuation awarded to Feinstein",
+        "https://taggs.hhs.gov/Detail/AwardDetail?arg_AwardNum=UH3OD035532&arg_ProgOfficeCode=205"
+      ],
+      [
+        "UNICEF publication of the Convention on the Rights of the Child",
+        "https://www.unicef.org/child-rights-convention/convention-text"
+      ]
+    ]
+  },
+  "H16.3": {
+    "title": "Aging, independence and care-demand validation",
+    "experiment": "Analyze approved aging cohorts and adult astronaut records for comparable health and functional trajectories. If necessary, add benign voluntary ground assessments of everyday function and care needs without reproducing hazardous space conditions. Have an independent team test preregistered projections against withheld existing data and report the remaining extrapolation error and missing follow-up. Passing establishes the methods and care envelope for tested cases only.",
+    "team": "The University of Michigan Health and Retirement Study team or an authorized aging-cohort partner could lead. NASA's Human Research Program could contribute existing adult data and comparisons. A separate aging and rehabilitation group would test predictions and scope. Access and partnership are uncommitted.",
+    "cost": [
+      7.5,
+      16.5
+    ],
+    "months": [
+      30,
+      60
+    ],
+    "basis": "Constant 2026 USD millions. Existing cohort and clinical data access and harmonization 3.0–6.0, projection and adult space evidence 1.8–4.5, benign function and care-demand validation 1.5–3.5, external replication 1.2–2.5. NASA published approximately $14.6M across 11 crew-performance research selections lasting one to five years. The HRS renewal expected about $195M through 2029 for an approximately 20,000-person survey. Proposed work buys a narrower linked analysis and reinvestigation, with no flight or new decades-long population cohort. Elapsed months are 8–14 for cohort linkage and functional endpoint mapping, 16–32 for modeling and benign follow-up where needed, and 6–14 for replication, care modeling and scope review.",
+    "date_rule": "After many years of observation in a relevant environment, give the bounded review date only when independent data can test cumulative impairment, care demand and functional outcomes through the claimed life stages. Allow 18–36 months after relevant follow-up is available for analyses and review. If holdout error, life-stage comparability or exposure duration fails, leave the decades-long health threshold undated and revise the candidate habitat and care assumptions.",
+    "start": "Start cohort negotiations, scenario design and baseline adult evidence now. Measure 30–60 months from access to the agreed datasets and any approvals for benign ground validation. A space lifetime conclusion still needs relevant long-duration observations.",
+    "sources": [
+      [
+        "University of Michigan Health and Retirement Study renewal through 2029",
+        "https://isr.umich.edu/news-events/news-releases/isrs-health-and-retirement-study-renewed-through-2029-thanks-to-largest-research-grant-in-u-m-history/"
+      ],
+      [
+        "NASA $14.6M crew-performance research selection",
+        "https://www.nasa.gov/humans-in-space/nasa-funds-studies-to-support-crew-performance-on-long-duration-missions/"
+      ],
+      [
+        "WHO integrated care framework for older people",
+        "https://www.who.int/publications/b/71300"
+      ]
+    ]
+  },
+  "H24.1": {
+    "title": "Two-site utilities and civic outage rehearsal",
+    "experiment": "At two separately operated terrestrial test sites, audit critical as-installed power, air, water, records and decision paths. Isolate common services and providers in a controlled test with safe independent backups. Exercise authority succession and a simulated resident remedy at each site. Pass if the separate operators demonstrably sustain declared test loads and accessible remedies without borrowing the failed shared services. Label any remaining dependency and retain failed trials.",
+    "team": "The National Laboratory of the Rockies' ARIES capability and participating microgrid test or host sites could lead physical exercises. NIST or independent community-resilience researchers and separate municipal or cooperative observers would audit infrastructure and civic authority. No participant or site is committed.",
+    "cost": [
+      11,
+      26
+    ],
+    "months": [
+      24,
+      48
+    ],
+    "basis": "Constant 2026 USD millions. Two existing test sites at 2.5–5.0 each, instrumentation and safe fault tests 3.0–8.0, governance and records exercises 1.5–4.0, independent audits 1.5–4.0. DOE selected $5.5M across 14 C-MAP projects plus more than $2.6M in technical expertise. NIST's 2020 community resilience renewal was $20M over five years. The proposal adds physical multi-utility exercises using existing sites, excluding new habitats, construction of complete utility plants, launch and settlement operations. Elapsed months are 6–12 for safe isolation fixtures and preparation at both sites, 12–24 for repeated multi-utility and civic outage exercises, and 6–12 for independent recovery reviews.",
+    "date_rule": "The rehearsal establishes the method for A16.2 and bounds its tested Earth configuration. Only after both star systems have actual inhabited installations, measured independence and legitimate authority should H24.1 get a review window. Plan one to three complete local operating cycles and independent adjudication. Any dependency shared across the tested failures or missing local remedy keeps the gate open. These data do not prove generational continuity.",
+    "start": "Begin site selection and provider mapping now with independent operators, pre-existing controllable utility infrastructure, documented civil roles and safe tested backups. The 24–48 months start at award and signed access to both prepared sites. The actual stellar test has separate arrival and settlement triggers.",
+    "sources": [
+      [
+        "NLR ARIES integrated-energy test capability",
+        "https://www.nlr.gov/aries/about"
+      ],
+      [
+        "DOE C-MAP selections and technical support",
+        "https://www.energy.gov/oe/community-microgrid-assistance-partnership"
+      ],
+      [
+        "NIST $20M five-year community resilience research renewal",
+        "https://www.nist.gov/news-events/news/2020/02/nist-renews-20m-award-community-resilience-center-excellence"
+      ]
+    ]
+  },
+  "H24.2": {
+    "title": "Origin-surplus and seed dispatch rehearsal",
+    "experiment": "Use an established civilian plant to make and dispatch a limited fraction of a seed manifest, consisting of selected qualified mechanical parts and protected material stock. Set acceptable freight, origin services, drawdown and spares before testing. Safely withhold one production or maintenance path during dispatch. Independently reconcile cargo, reserves, staffing and queue. Pass if the receiver accepts the bounded freight and origin services recover without falling below stock and labor margins. Compare independently sourced dispatch as a separate scenario.",
+    "team": "An existing manufacturing pilot and logistics operator could lead with engineering from NASA Marshall's civil infrastructure programme and supply modeling from an MIT Center for Transportation and Logistics partner. An independent manufacturing-extension team and a recipient uninvolved in production would audit the dispatch. These are possible partners.",
+    "cost": [
+      13,
+      35
+    ],
+    "months": [
+      30,
+      54
+    ],
+    "basis": "Constant 2026 USD millions. Existing-site access and instrumentation 3.0–6.0, selected fabrication and qualification 4.0–12.0, packing, protected staging and freight 4.0–11.0, disrupted-duty and independent audit 2.0–6.0. NASA's $57.2M ICON construction development award was announced in 2022 and runs through 2028. It is a larger hardware programme. This proposal uses an existing plant and excludes launch, orbital equipment, true stellar freight and a settlement factory. Elapsed months are 8–14 to instrument an existing bounded production line and agree on the test manifest, 16–28 for repeated fabrication, dispatch and recovery trials, and 6–12 for independent receipt and origin-reserve review.",
+    "date_rule": "For a locally dispatched second-system seed, date H24.2 only after the actual origin has demonstrated enough qualified surplus, repair capacity, protected staging and approved transport for its entire manifest. Then audit one complete full-scale production-to-dispatch cycle and recovery after the chosen asset loss with preserved local reserves and recipient acceptance evidence. A plant trial with selected mechanical parts and stock only informs this design. A failed origin margin or undemonstrated transport leaves the date open and can favor independent Earth departure.",
+    "start": "Start draft manifests, supplier analytics and Earth-scale trials now. Begin the 30–54 months at award with access to an operating industrial line, a separate receiver, and approved recovery exercises. Actual dispatch starts after independent origin industry and a qualified transport opportunity exist.",
+    "sources": [
+      [
+        "NASA $57.2M construction technology development through 2028",
+        "https://www.nasa.gov/centers-and-facilities/marshall/nasa-icon-advance-lunar-construction-technology-for-moon-missions/"
+      ],
+      [
+        "MIT Center for Transportation and Logistics 2026 research programme",
+        "https://ctl.mit.edu/news/mit-ctls-emerging-research-showcase-recap-2026"
+      ],
+      [
+        "NIST 2026 Manufacturing Extension Partnership awards",
+        "https://www.nist.gov/news-events/news/2026/09/nist-awards-more-30-million-mep-centers-11-states-and-puerto-rico"
+      ],
+      [
+        "MIT dynamic space logistics network model",
+        "https://dspace.mit.edu/entities/publication/b96ef855-5036-4e68-9c59-58b2aefb9a01"
+      ]
+    ]
+  },
+  "I18.5": {
+    "title": "Simple chip line supplier-loss and release pilot",
+    "experiment": "Use an operating civilian research fab on a preselected simple device and existing accepted process. Map critical upstream stock, tooling, metrology and utilities before the challenge. In qualification runs, safely remove access to a shared supplier or service. Independently verify origin and acceptance of all credited substitutions, line restart, device yield and reference validity before the tested stock expires. Pass the bounded experiment only if every critical item needed for the specified operating horizon has an audited path and qualified devices return after the loss.",
+    "team": "UC Berkeley's Marvell Nanofabrication Laboratory or a staffed NSF coordinated infrastructure site could host. Alternate producers would require genuine separation from the shared cause. An independent lab with a traceable measurement chain and a separate downstream device user would evaluate measurement and product acceptance. Participation is uncommitted.",
+    "cost": [
+      16,
+      42
+    ],
+    "months": [
+      30,
+      60
+    ],
+    "basis": "Constant 2026 USD millions. Existing facility access and staff 5.0–13.0, replacement fixtures and service tooling 4.0–12.0, alternative-input lots and qualification 5.0–12.0, independent checks and reserve stress tests 2.0–5.0. Cornell's 2020 NSF renewal was $7.5M over five years for a shared facility. NIST's 2026 CHIPS award of up to $375M to GlobalFoundries covers several much broader foundry R&D lines. The proposed range presumes an operating Earth cleanroom and excludes greenfield or off-world fabs, construction and guaranteed sustained independence. Elapsed months are 8–14 for line baselining and component traceability, 16–32 for alternate-input and service qualification, and 6–14 for repeated challenge lots and independent acceptance.",
+    "date_rule": "Date the integrated local-renewal trial only after the selected line passes I18.4, I16.4 input acceptance is observed, qualified replacements and traceable reference paths exist at the proposed site, and their availability and shelf life cover the actual operating horizon. Specify a reviewed verification interval that spans the limiting renewal events. Lost access, common sources, finite stocks or missing site evidence keep complete local renewal undated. A separately qualified lower-dependence architecture can close the workload under a different route.",
+    "start": "Begin inventory mapping, fixture selection and independent qualification agreements now. Count 30–60 months from award with a qualified reference line, characterized yield, actual facility access and signed alternate-source access. Mission-date admission waits for the installed environment and supplies.",
+    "sources": [
+      [
+        "UC Berkeley Marvell Nanofabrication Laboratory facility",
+        "https://vcresearch.berkeley.edu/facilities/marvell-nanofabrication-laboratory"
+      ],
+      [
+        "Cornell's $7.5M five-year NSF facility renewal",
+        "https://news.cornell.edu/stories/2020/08/nanotech-facility-gets-5-year-75m-renewal-nsf"
+      ],
+      [
+        "NIST final 2026 GlobalFoundries CHIPS R&D award",
+        "https://www.nist.gov/news-events/news/2026/09/department-commerce-announces-finalization-chips-rd-award-globalfoundries"
+      ],
+      [
+        "NIST metrological traceability programme",
+        "https://www.nist.gov/metrology/metrological-traceability"
+      ]
+    ]
+  }
+}

@@ -22,6 +22,8 @@ The [original visual roadmap](https://philosopher-scientist.github.io/escape-vel
 
 The v1 evidence baseline is **27 November 2026**. The v2 research review is dated **29 November 2026**. Dates are conditional on defined tests passing. The catalog leaves eight advances undated, including human settlement and replication.
 
+The 20 open component checks each have a proposed experiment, a prospective team, an estimated cost and duration, and the result needed to date the original blocker. [Ranked research register](roadmap/schedule/experiments/README.md) · [Explore the experiments offline or on the web](https://philosopher-scientist.github.io/escape-velocity/unlock-timeline-v2.html#open-experiments)
+
 ## Reproduce the timeline and graph
 
 Both views read the five Markdown registers under `roadmap/unlocks/`. The timeline also reads the milestone table. The graph derives its directed prerequisites from each record’s `Requires` field and reads proposed relationships and their evidence links from [relationships.json](roadmap/unlocks/relationships.json). From the repository root, run these commands with Python 3.9 or later. They use the standard library.

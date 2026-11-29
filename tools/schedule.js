@@ -70,14 +70,17 @@
       }
       result.append(flow);
     }
-    const opportunities=['P10.1','P10.2','H16.1','H16.2','H16.3','A14.2','H23.1','F21.1','P11.1','H24.2']
-      .filter(k=>floats.has(k));
-    if(!opportunities.length && data.investments[selected]) opportunities.push(selected);
-    if(opportunities.length) {
-      result.append(elem('h3','Research that could change the decision'));
-      const list=elem('ul','','schedule-money');
-      for(const k of opportunities){ const li=elem('li'); li.append(link(k),elem('small',data.investments[k])); list.append(li); }
-      result.append(list,elem('p','These experiments can eliminate a design or establish a dateable next test. Their calendar payoffs and cost-effectiveness remain unknown.'));
+    const opportunities = Object.entries(data.experiments).filter(([key]) => floats.has(key));
+    if (opportunities.length) {
+      result.append(elem('h3','Experiments that could date this decision'));
+      const list = elem('ul','','schedule-money');
+      for (const [key,[title,tier,cost,elapsed]] of opportunities) {
+        const item = elem('li'), experiment = elem('a',key+' · '+title);
+        experiment.href = '#experiment-'+key;
+        item.append(experiment,elem('small','Priority '+tier+' · '+cost+' · '+elapsed));
+        list.append(item);
+      }
+      result.append(list,elem('p','Costs cover the evidence campaign. Open a proposal for its start conditions and the result needed to date the original blocker.'));
     }
   }
   function boundedResults() {
@@ -162,8 +165,20 @@
   };
   goal.addEventListener('change',render);scenario.addEventListener('change',render);
   function revealExplorer() {
-    if(location.hash==='#critical-paths') byId('critical-paths').open=true;
+    const key = location.hash.slice(1);
+    if (key==='critical-paths' || key==='open-experiments') byId(key).open=true;
+    if (key.startsWith('experiment-') && byId(key)?.classList.contains('experiment')) {
+      byId('open-experiments').open=true;
+      byId(key).open=true;
+      byId(key).querySelector('summary').focus({preventScroll:true});
+      byId(key).scrollIntoView({block:'start'});
+    }
   }
   goal.closest('.schedule-controls').hidden=false;render();
+  document.addEventListener('click', event => {
+    if (event.defaultPrevented || event.button !== 0 || event.ctrlKey || event.metaKey || event.altKey || event.shiftKey) return;
+    const anchor = event.target.closest('a[href^="#"]');
+    if (anchor && anchor.hash === location.hash) revealExplorer();
+  });
   window.addEventListener('hashchange',revealExplorer);revealExplorer();
 })();
