@@ -9,6 +9,7 @@ from timeline_data import ROOT, VOLUMES, read_catalog, read_milestones
 
 HERE = Path(__file__).resolve().parent
 OUTPUT = ROOT / "unlock-timeline-v2.html"
+MILESTONE_BRANCHES = {"F01", "H01", "F12", "F19", "H23", "P11", "F21", "P12", "H24"}
 
 
 def links(items):
@@ -28,6 +29,50 @@ def render_milestones(rows, records):
     )
 
 
+def opening_decade(row):
+    return row["years"][0] // 10 * 10 if row["years"] else 9999
+
+
+def chronological_groups(records):
+    ordered = sorted(records.values(), key=lambda r: (opening_decade(r), r["years"] or (), r["key"]))
+    for decade, items in groupby(ordered, key=opening_decade):
+        yield decade, list(items)
+
+
+def render_branch(row):
+    key = row["key"]
+    year = row["years"][0] if row["years"] else ""
+    years = escape(row["Window"])
+    priority = ' data-milestone="true"' if key in MILESTONE_BRANCHES else ""
+    return (f'<li class="wishbone-branch" data-volume="{row["volume"]}" data-year="{year}"{priority}>'
+            '<span class="wishbone-connector" aria-hidden="true"></span>'
+            '<span class="wishbone-pin" aria-hidden="true"></span>'
+            f'<a class="wishbone-link" id="branch-{key}" href="#{key}">'
+            f'<span class="wishbone-name">{escape(row["title"])}</span>'
+            f'<span class="wishbone-meta"><span class="wishbone-code">{key}</span>'
+            f'<span class="wishbone-start">{year or "Undated"}</span>'
+            f'<span class="wishbone-window">{years}</span></span></a></li>')
+
+
+def render_wishbone(records):
+    chunks = []
+    if not MILESTONE_BRANCHES <= records.keys():
+        raise ValueError("Unknown milestone branch")
+    for decade, rows in chronological_groups(records):
+        branches = "".join(render_branch(row) for row in rows)
+        if decade == 9999:
+            chunks.append('<section class="wishbone-era wishbone-undated"><h4>Undated research</h4>'
+                          '<p>These advances need evidence before a calendar window can be assigned.</p>'
+                          f'<ol class="wishbone-boughs">{branches}</ol></section>')
+        else:
+            ticks = "".join(f'<i><span>{year}</span></i>' for year in (decade, decade + 5, decade + 10))
+            chunks.append(f'<section class="wishbone-era" data-decade="{decade}">'
+                          f'<h4>{decade}s <span>Opening years {decade}–{decade + 9}</span></h4>'
+                          f'<div class="wishbone-chart"><div class="wishbone-rail" aria-hidden="true">{ticks}</div>'
+                          f'<ol class="wishbone-boughs">{branches}</ol></div></section>')
+    return "".join(chunks)
+
+
 def render_record(row, records):
     years = row["years"]
     if years:
@@ -43,20 +88,17 @@ def render_record(row, records):
     deps = dependencies(row["prerequisites"], records) or "No prior catalog test"
     return (f'<article class="atlas-record" id="{row["key"]}" tabindex="-1" data-volume="{row["volume"]}">'
             f'<header><span class="record-code">{row["key"]} · {escape(row["Sector"])}</span>'
-            f'<h4>{escape(row["title"])}</h4></header><div class="record-date">'
+            f'<h5>{escape(row["title"])}</h5></header><div class="record-date">'
             f'<b>{escape(row["Window"])}</b>{scale}</div><p class="advance">{escape(row["Advance"])}</p>'
+            f'<a class="wishbone-return" href="#branch-{row["key"]}">Back to timeline</a>'
             f'<dl class="record-research"><dt>Route and timing confidence</dt>'
             f'<dd>{row["Route"]} · {row["Confidence"]}</dd><dt>Requires</dt><dd>{deps}</dd>'
             f'{info}<dt>Baseline sources</dt><dd>{links(row["sources"])}</dd></dl></article>')
 
 
 def render_catalog(records):
-    def era(row):
-        return row["years"][0] // 10 * 10 if row["years"] else 9999
-    ordered = sorted(records.values(), key=lambda r: (era(r), r["years"] or (), r["key"]))
     chunks = []
-    for decade, items in groupby(ordered, key=era):
-        rows = list(items)
+    for decade, rows in chronological_groups(records):
         label = ("Undated" if decade == 9999 else f"{decade}s")
         summary = defaultdict(list)
         for row in rows:
@@ -68,7 +110,7 @@ def render_catalog(records):
             names = ", ".join(r["title"][0].lower() + r["title"][1:] for r in summary[volume][:2])
             groups.append(f'<div class="era-volume" data-volume="{volume}"><b>{VOLUMES[volume]}</b>'
                           f'<span>{len(summary[volume])} advances</span><p>{escape(names)}.</p></div>')
-        chunks.append(f'<div class="atlas-era"><h3 class="era-heading">{label}</h3>'
+        chunks.append(f'<div class="atlas-era"><h4 class="era-heading">{label}</h4>'
                       f'<div class="era-overview">{"".join(groups)}</div><div class="era-records">'
                       + "".join(render_record(row, records) for row in rows) + '</div></div>')
     return "".join(chunks)
@@ -87,13 +129,14 @@ def build():
     body = (HERE / "timeline-section.html.in").read_text()
     for key, value in {
         "COUNT": str(len(records)), "MILESTONES": render_milestones(milestones, records),
-        "CATALOG": render_catalog(records),
+        "WISHBONE": render_wishbone(records), "CATALOG": render_catalog(records),
+        "LEGEND": "".join(f'<li data-volume="{v}">{name}</li>' for v, name in VOLUMES.items()),
         "OPTIONS": "".join(f'<option value="{v}">{name}</option>' for v, name in VOLUMES.items())
     }.items():
         body = replace_once(body, "{{" + key + "}}", value)
     for old, new in (
         ("<title>Escape Velocity · Outrun the Supernova</title>", "<title>Interstellar unlock timeline · Escape Velocity</title>"),
-        ("</style>", (HERE / "timeline.css").read_text() + "\n</style>"),
+        ("</style>", (HERE / "timeline.css").read_text() + "\n" + (HERE / "wishbone.css").read_text() + "\n</style>"),
         ('<a href="#urgency">Urgency</a>', '<a href="#atlas">Timeline</a><a href="#urgency">Urgency</a>'),
         ('<p class="eyebrow">Interstellar roadmap · November 2026</p>', '<p class="eyebrow">Escape Velocity · Research atlas / v2</p>'),
         ('<h1>Outrun the<br><span>supernova.</span></h1>', '<h1>Interstellar<br><span>unlock timeline.</span></h1>'),
@@ -101,7 +144,8 @@ def build():
          'The Sun will become a red giant and then a white dwarf. Our reason to start now is the time it takes to learn how to reach another star, stop there, and sustain a community across generations.'),
         ('class="cta" href="#urgency">Explore the timeline', 'class="cta" href="#atlas">Explore the timeline'),
         ('  <section id="urgency">', body + '\n  <section id="urgency">'),
-        ('</body>', '<script>\n' + (HERE / "timeline.js").read_text() + '\n</script>\n</body>'),
+        ('</body>', '<script>\n{\n' + (HERE / "wishbone.js").read_text() + "\n" +
+                    (HERE / "timeline.js").read_text() + '\n}\n</script>\n</body>'),
         ('Escape Velocity · Roadmap baseline, November 2026', 'Escape Velocity · Unlock timeline · 29 November 2026 · MIT-0'),
     ):
         page = replace_once(page, old, new)

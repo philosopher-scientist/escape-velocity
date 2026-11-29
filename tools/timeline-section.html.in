@@ -8,19 +8,29 @@
       <input type="range" id="resolution" min="1" max="4" value="1" step="1" aria-describedby="view-note">
       <div class="slider-stops" aria-hidden="true"><span>Milestones</span><span>Workstreams</span><span>Unlocks</span><span>Evidence</span></div>
       <p class="view-note" id="view-note"></p>
-      <div class="atlas-filters" hidden>
+      <div class="atlas-filters">
         <label>Workstream<select id="volume-choice"><option value="">All workstreams</option>{{OPTIONS}}</select></label>
         <label class="text-filter">Find an unlock<input type="search" id="unlock-search" placeholder="Try braking, medicine or F12"></label>
       </div>
       <p class="match-count" aria-live="polite" id="match-count"></p>
     </div>
-    <noscript><p>All milestones, research records and citations appear below.</p></noscript>
-    <div id="atlas-milestones"><ol class="atlas-milestones">{{MILESTONES}}</ol></div>
+    <noscript><p>All innovation names appear on the timeline. Follow a name to its research record and sources.</p></noscript>
+    <div class="wishbone" id="wishbone" role="region" tabindex="-1" aria-labelledby="wishbone-heading">
+      <div class="wishbone-intro">
+        <h3 id="wishbone-heading">Innovation timeline</h3>
+        <p>Each branch joins its decade’s spine at the first year of its estimated demonstration window. The cards show the closing year. Years within each block are evenly spaced, ending at the start of the next decade. Crowded blocks are taller.</p>
+        <p><a href="https://philosopher-scientist.github.io/escape-velocity/relationship-graph.html">Explore the relationships between innovations <span aria-hidden="true">↗</span></a></p>
+        <ul class="wishbone-legend" aria-label="Workstream colors">{{LEGEND}}</ul>
+      </div>
+      {{WISHBONE}}
+      <p id="no-records" hidden>No matching unlocks. Change the workstream or search text.</p>
+    </div>
+    <details id="atlas-milestones" class="atlas-method"><summary>Mission milestone summary</summary><ol class="atlas-milestones">{{MILESTONES}}</ol></details>
     <div id="atlas-catalog">
+      <h3>Innovation cards</h3>
       <p class="atlas-guide">Grouped by the first year of the estimated window. Finishing a dependent test requires evidence from its predecessors. Parallel work can begin earlier.</p>
       <p class="axis-key">Each bar uses the same linear scale from 2025 to 2125. The dates beside it give the exact window.</p>
       {{CATALOG}}
-      <p id="no-records" hidden>No matching unlocks. Change the workstream or search text.</p>
     </div>
     <details class="atlas-method"><summary>How to interpret dates, dependencies and alternatives</summary>
       <p>Moderate timing confidence indicates a demonstrated starting point and a defined test path. Low confidence indicates an unresolved issue with scale, environment, duration or model validity. Unbounded items need new evidence before a calendar estimate is defensible. These are planning judgments. The cited studies support the starting evidence.</p>

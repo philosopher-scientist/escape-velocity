@@ -4,69 +4,122 @@
   const range = document.getElementById('resolution');
   const volume = document.getElementById('volume-choice');
   const query = document.getElementById('unlock-search');
-  const chapters = [...root.querySelectorAll('.atlas-era')];
-  const records = [...root.querySelectorAll('.atlas-record')];
-  const searchable = new Map(records.map(row => [row, row.textContent.toLowerCase()]));
+  const output = document.getElementById('level-name');
+  const viewNote = document.getElementById('view-note');
+  const count = document.getElementById('match-count');
+  const noRecords = document.getElementById('no-records');
+  const catalog = document.getElementById('atlas-catalog');
+  const board = document.getElementById('wishbone');
+  const wishbone = createWishbone(board);
+  const chapters = [...root.querySelectorAll('.atlas-era')].map(section => ({
+    section,
+    overview: section.querySelector('.era-overview'),
+    rows: [...section.querySelectorAll('.atlas-record')].map(element => ({
+      element,
+      id: element.id,
+      volume: element.dataset.volume,
+      searchable: element.textContent.toLowerCase(),
+      research: element.querySelector('.record-research'),
+      back: element.querySelector('.wishbone-return'),
+    })),
+  }));
+  const rows = chapters.flatMap(chapter => chapter.rows);
+  const records = new Map(rows.map(row => [row.id, row.element]));
+  const previousViews = new Map();
   const labels = ['Milestones', 'Workstreams', 'Unlocks', 'Evidence'];
   const notes = [
-    'Follow the decisions from the first comparative studies to two independently operating settlements.',
-    'Browse the workstreams with demonstrations starting in each decade.',
-    'Read each advance and its proposed demonstration window.',
-    'Inspect the baseline, steps, pass condition, timing rationale, dependencies and sources.'
+    'Show a few pivotal innovation names. Select a name to see its research card.',
+    'Add examples from each workstream, grouped by the year their estimated window opens.',
+    'Show every matching innovation name at its opening year.',
+    'Show the full window beside every name and the supporting evidence in each card.'
   ];
+  let shown;
 
-  function showView() {
+  function showView(selectedId = '') {
     const level = Number(range.value);
-    const term = level >= 3 ? query.value.trim().toLowerCase() : '';
-    let count = 0;
-    document.getElementById('level-name').value = level + ' / 4 · ' + labels[level - 1];
+    const term = query.value.trim().toLowerCase();
+    const matches = new Set(rows.filter(row =>
+      (!volume.value || row.volume === volume.value) && row.searchable.includes(term)
+    ).map(row => row.id));
+    shown = wishbone.render(level, matches);
+    output.value = level + ' / 4 · ' + labels[level - 1];
     range.setAttribute('aria-valuetext', labels[level - 1]);
-    document.getElementById('view-note').textContent = notes[level - 1];
-    root.querySelector('.atlas-filters').hidden = level === 1;
-    root.querySelector('.text-filter').hidden = level < 3;
-    document.getElementById('atlas-milestones').hidden = level !== 1;
-    document.getElementById('atlas-catalog').hidden = level === 1;
-    root.querySelector('.axis-key').hidden = level < 3;
+    viewNote.textContent = notes[level - 1];
+    let anyCards = false;
     for (const chapter of chapters) {
-      const groups = chapter.querySelector('.era-overview');
-      groups.hidden = level !== 2;
-      for (const item of groups.children) item.hidden = !!volume.value && item.dataset.volume !== volume.value;
-      const list = chapter.querySelector('.era-records');
-      list.hidden = level < 3;
-      let matches = 0;
-      for (const row of list.children) {
-        const relevant = (!volume.value || row.dataset.volume === volume.value) && searchable.get(row).includes(term);
-        row.hidden = !relevant;
-        row.querySelector('.record-research').hidden = level !== 4;
-        if (relevant) matches++;
+      chapter.overview.hidden = level !== 2;
+      const relevantVolumes = new Set(chapter.rows.filter(row => matches.has(row.id)).map(row => row.volume));
+      for (const item of chapter.overview.children) {
+        item.hidden = !relevantVolumes.has(item.dataset.volume);
       }
-      chapter.hidden = matches === 0;
-      count += matches;
+      let anyInChapter = false;
+      for (const row of chapter.rows) {
+        const selected = row.id === selectedId;
+        row.element.hidden = !shown.has(row.id) && !selected;
+        row.research.hidden = level !== 4 && !selected;
+        const canReturn = shown.has(row.id) || previousViews.has(row.id);
+        row.back.setAttribute('href', canReturn ? '#branch-' + row.id : '#wishbone');
+        row.back.textContent = canReturn ? 'Back to timeline branch' : 'Back to innovation timeline';
+        anyInChapter ||= !row.element.hidden;
+      }
+      chapter.section.hidden = !anyInChapter;
+      anyCards ||= anyInChapter;
     }
-    document.getElementById('no-records').hidden = count > 0;
-    document.getElementById('match-count').textContent = level === 1 ? '' : count + ' of ' + records.length + ' unlocks';
+    catalog.hidden = !anyCards;
+    noRecords.hidden = matches.size > 0;
+    count.textContent = shown.size + ' names shown · ' + matches.size + ' of ' + rows.length + ' unlocks match';
   }
 
-  function revealRecord() {
-    const target = document.getElementById(location.hash.slice(1));
-    if (!target || !target.classList.contains('atlas-record')) return;
-    range.value = '4';
-    query.value = '';
-    volume.value = '';
-    showView();
+  function focusTarget(target, block) {
     target.focus({ preventScroll: true });
-    target.scrollIntoView({ block: 'start' });
+    target.scrollIntoView({ block });
+  }
+
+  function revealHash() {
+    const id = location.hash.slice(1);
+    if (records.has(id)) {
+      showView(id);
+      focusTarget(records.get(id), 'start');
+      return;
+    }
+    if (id.startsWith('branch-')) {
+      const key = id.slice(7);
+      const branch = wishbone.links.get(key);
+      if (!branch) return;
+      const view = previousViews.get(key);
+      if (view) {
+        range.value = view.level;
+        volume.value = view.volume;
+        query.value = view.query;
+      }
+      showView();
+      if (!shown.has(key)) {
+        range.value = '3';
+        volume.value = '';
+        query.value = '';
+        showView();
+      }
+      focusTarget(branch, 'center');
+    }
+    if (id === 'wishbone') focusTarget(board, 'start');
   }
 
   root.addEventListener('click', event => {
-    const link = event.target.closest('a.ref');
-    if (link && location.hash === link.hash) revealRecord();
+    const link = event.target.closest('.wishbone-link, .wishbone-return, a.ref');
+    if (!link || event.defaultPrevented || event.button !== 0 ||
+        event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+    if (link.classList.contains('wishbone-link')) {
+      previousViews.set(link.hash.slice(1), { level: range.value, volume: volume.value, query: query.value });
+    }
+    event.preventDefault();
+    if (location.hash !== link.hash) history.pushState(null, '', link.hash);
+    revealHash();
   });
-  range.addEventListener('input', showView);
-  volume.addEventListener('change', showView);
-  query.addEventListener('input', showView);
-  window.addEventListener('hashchange', revealRecord);
+  for (const [element, eventName] of [[range, 'input'], [volume, 'change'], [query, 'input']]) {
+    element.addEventListener(eventName, () => showView());
+  }
+  window.addEventListener('hashchange', revealHash);
   controls.hidden = false;
   showView();
-  revealRecord();
+  revealHash();
 })();

@@ -1,0 +1,303 @@
+[
+  {
+    "from": "F03",
+    "to": "P10",
+    "type": "tradeoff",
+    "note": "A faster cruise shortens exposure time but can increase dust damage per encounter and the protection and braking burden. Compare feasible speeds at equal delivered mass and safety margin.",
+    "evidence": [
+      "https://arxiv.org/abs/1608.05284",
+      "https://arxiv.org/abs/1701.08803"
+    ]
+  },
+  {
+    "from": "H09",
+    "to": "F20",
+    "type": "influence",
+    "note": "Measured dose and refuge occupancy can change a crew precursor's assumed protection mass, compartment layout and acceptable trip duration.",
+    "evidence": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC11446838/",
+      "https://pubmed.ncbi.nlm.nih.gov/23723233/"
+    ]
+  },
+  {
+    "from": "F13",
+    "to": "F14",
+    "type": "alternative",
+    "note": "Photon pressure and ambient-medium interaction are distinct possible sources of braking. Compare only within the payload classes, target conditions and arrival speeds each model supports.",
+    "evidence": [
+      "https://arxiv.org/abs/1701.08803",
+      "https://arxiv.org/abs/1707.02801"
+    ]
+  },
+  {
+    "from": "F14",
+    "to": "F21",
+    "type": "influence",
+    "note": "An upper bound on environmental braking could eliminate some high-arrival-speed cargo options or expose extra braking mass the delivered payload budget must carry.",
+    "evidence": [
+      "https://arxiv.org/abs/1707.02801",
+      "https://arxiv.org/abs/1701.08803"
+    ]
+  },
+  {
+    "from": "F08",
+    "to": "F17",
+    "type": "alternative",
+    "note": "Compare electric cargo with higher-thrust stages for departure or arrival when both are physically credible. The former may improve propellant use while the latter may reduce thrust duration. Normalize to usable delivered mass and total elapsed time.",
+    "evidence": [
+      "https://ntrs.nasa.gov/citations/20220016297",
+      "https://ntrs.nasa.gov/citations/20170012321"
+    ]
+  },
+  {
+    "from": "F12",
+    "to": "F21",
+    "type": "tradeoff",
+    "note": "A fast flyby can return reconnaissance earlier. Stopped cargo needs capture and commissioning and can support repeat observations or local work. Compare first useful data and first useful local service as separate outcomes.",
+    "evidence": [
+      "https://arxiv.org/abs/1805.01306",
+      "https://arxiv.org/abs/1701.08803"
+    ]
+  },
+  {
+    "from": "A12",
+    "to": "F18",
+    "type": "influence",
+    "note": "Independently verified software migration and rollback may extend a transport's useful life when electronics change or contact is lost. Test recovery with the successor hardware actually carried or available.",
+    "evidence": [
+      "https://standards.nasa.gov/node/263",
+      "https://science.nasa.gov/mission/voyager/voyager-1/"
+    ]
+  },
+  {
+    "from": "A06",
+    "to": "P08",
+    "type": "tradeoff",
+    "note": "Redundant computing may improve survival through faults while consuming limited end-of-life power and cooling. Size always-on recovery functions against the vehicle's operating reserve.",
+    "evidence": [
+      "https://www.nasa.gov/technology/hello-universe-nasas-next-gen-space-processor-undergoes-testing/",
+      "https://www.jpl.nasa.gov/news/nasa-turns-off-two-voyager-science-instruments-to-extend-mission/"
+    ]
+  },
+  {
+    "from": "F05",
+    "to": "I23",
+    "type": "influence",
+    "note": "Vehicle radiator isolation and replacement tests can inform site cooling maintenance scenarios. Recheck orientation, dust, available service labor and rejection conditions for the site.",
+    "evidence": [
+      "https://ntrs.nasa.gov/api/citations/20250007547/downloads/TFAWS_MARVL_v4.pdf",
+      "https://www.nasa.gov/smallsat-institute/sst-soa/thermal-control/"
+    ]
+  },
+  {
+    "from": "H08",
+    "to": "H14",
+    "type": "influence",
+    "note": "Thermal redundancy determines how long temperature-sensitive clinical stocks can remain in qualified storage after a fault. That time can change the inventory plan.",
+    "evidence": [
+      "https://www.nasa.gov/wp-content/uploads/2021/02/473486main_iss_atcs_overview.pdf",
+      "https://ntrs.nasa.gov/api/citations/20230018496/downloads/Pharm%20evidence%20report_12-20-23_FINAL.pdf"
+    ]
+  },
+  {
+    "from": "H05",
+    "to": "I22",
+    "type": "influence",
+    "note": "Measured irrigation, temperature control and refrigeration duty cycles can identify which food loads require early restoration during a microgrid restart and which can wait.",
+    "evidence": [
+      "https://www.nasa.gov/prizes-challenges-and-crowdsourcing/marstotable/",
+      "https://www.nasa.gov/general/nasa-regenerative-fuel-cell-testing/"
+    ]
+  },
+  {
+    "from": "I19",
+    "to": "I20",
+    "type": "alternative",
+    "note": "At sites with adequate illumination and storage, repairable solar may cover part or all of a firm power duty. At darkness-prone sites the sources may complement each other. Compare worst-case availability and repair independently.",
+    "evidence": [
+      "https://earth.gsfc.nasa.gov/climate/projects/solar-irradiance/science",
+      "https://www.nasa.gov/technology/nasa-seeks-partners-to-design-first-nuclear-reactor-for-the-moon/"
+    ]
+  },
+  {
+    "from": "I05",
+    "to": "I06",
+    "type": "alternative",
+    "note": "Compare oxygen drawn from a usable atmosphere with oxygen recovered from rock when both feedstocks are accessible. Include part wear, usable output, and any value of a qualified metal coproduct.",
+    "evidence": [
+      "https://www.jpl.nasa.gov/news/nasas-oxygen-generating-experiment-moxie-completes-mars-mission/",
+      "https://www.nasa.gov/centers-and-facilities/nasa-successfully-extracts-oxygen-from-lunar-soil-simulant/"
+    ]
+  },
+  {
+    "from": "I04",
+    "to": "H02",
+    "type": "influence",
+    "note": "Reliable local water production could replenish measured habitat losses and change reserve sizing. Count only water qualified at the potable or process interface.",
+    "evidence": [
+      "https://ntrs.nasa.gov/citations/20240015957",
+      "https://www.nasa.gov/missions/station/nasa-achieves-water-recovery-milestone-on-international-space-station/"
+    ]
+  },
+  {
+    "from": "I12",
+    "to": "H07",
+    "type": "influence",
+    "note": "Seal and wear-part replacement evidence can change the shelter inspection interval and the time it must support residents while a compartment remains isolated.",
+    "evidence": [
+      "https://ntrs.nasa.gov/citations/20230015308",
+      "https://ntrs.nasa.gov/citations/20250004555"
+    ]
+  },
+  {
+    "from": "H03",
+    "to": "I13",
+    "type": "influence",
+    "note": "Traceable sorting and contamination limits in habitat waste can determine which polymer feed is suitable for qualified reclamation and what still needs contained storage.",
+    "evidence": [
+      "https://www.nasa.gov/ames/space-biosciences/what-is-nasas-heat-melt-compactor/",
+      "https://ntrs.nasa.gov/api/citations/20250004020/downloads/ISM%20Portfolio%20Plan%20Baseline%20for%20Public%20Release%20R1c.pdf"
+    ]
+  },
+  {
+    "from": "H02",
+    "to": "I15",
+    "type": "tradeoff",
+    "note": "Sharing storage or treatment can save equipment and water, while shared paths can also spread off-spec water. Compare independently protected potable reserves and total recovery under an isolation test.",
+    "evidence": [
+      "https://www.nasa.gov/missions/station/nasa-achieves-water-recovery-milestone-on-international-space-station/",
+      "https://www.nasa.gov/reference/jsc-life-support-subsystems/"
+    ]
+  },
+  {
+    "from": "A15",
+    "to": "H22",
+    "type": "influence",
+    "note": "An unresolved environmental signal can change the monitored boundary, trigger more remote observation or leave a candidate site off limits. Define how confidence in signal origin changes the decision.",
+    "evidence": [
+      "https://sma.nasa.gov/sma-disciplines/planetary-protection/",
+      "https://cosparhq.cnes.fr/cospar-policy-on-planetary-protection/"
+    ]
+  },
+  {
+    "from": "H22",
+    "to": "I24",
+    "type": "tradeoff",
+    "note": "A protected boundary may restrict access to the nearest usable material or construction site. Compare longer transport and stricter containment with switching sites or sourcing materials elsewhere.",
+    "evidence": [
+      "https://treaties.un.org/doc/Publication/UNTS/Volume%20610/volume-610-I-8843-English.pdf#page=5",
+      "https://ntrs.nasa.gov/citations/20205007535"
+    ]
+  },
+  {
+    "from": "A14",
+    "to": "H21",
+    "type": "influence",
+    "note": "Field-verified access maps, approach hazards and refuge locations can invalidate evacuation times derived from orbital surveys. Use the measured access constraints in safe rescue trials.",
+    "evidence": [
+      "https://www.nasa.gov/stmd-flight-opportunities/transitions-of-flight-tested-technologies/hazard-detection-lidar-system-goes-to-the-moon/",
+      "https://www.nasa.gov/reference/12-0-ground-assembly-design-and-emergency-egress-operations-vol-2/"
+    ]
+  },
+  {
+    "from": "H15",
+    "to": "I25",
+    "type": "tradeoff",
+    "note": "During a factory outage, a small community could need the same workers for equipment recovery and dependent care. Stress-test the repair roster and verify the minimum care roster remains available when staff are diverted to repairs.",
+    "evidence": [
+      "https://mandates.un.org/mandate/A/RES/61/106",
+      "https://www.nasa.gov/isam/"
+    ]
+  },
+  {
+    "from": "H20",
+    "to": "I25",
+    "type": "influence",
+    "note": "A replacement factory's operating model should make it possible to report unsafe conditions and exercise local stop authority without cutting off a household's essential services. Test these provisions during a simulated shop outage.",
+    "evidence": [
+      "https://www.jaxa.jp/library/space_law/chapter_4/4-2-2-16/index_e.html",
+      "https://www.nasa.gov/isam/",
+      "https://www.nist.gov/community-resilience/planning-guide"
+    ]
+  },
+  {
+    "from": "A12",
+    "to": "H20",
+    "type": "influence",
+    "note": "Local software migration and rollback can preserve auditable records required for an appeal across hardware changes. Test access controls and record integrity with the people authorized to review contested decisions.",
+    "evidence": [
+      "https://pds.nasa.gov/datastandards/documents/",
+      "https://www.jaxa.jp/library/space_law/chapter_4/4-2-2-16/index_e.html"
+    ]
+  },
+  {
+    "from": "P02",
+    "to": "A11",
+    "type": "influence",
+    "note": "Asset custody and receiver access after sponsor loss can determine whether a communications handoff is possible. Exercise handover with the actual permissions, documentation and staffing of a successor organization.",
+    "evidence": [
+      "https://oig.nasa.gov/wp-content/uploads/2024/09/ig-24-020.pdf",
+      "https://www.nasa.gov/communicating-with-missions/delay-disruption-tolerant-networking/"
+    ]
+  },
+  {
+    "from": "P07",
+    "to": "I25",
+    "type": "influence",
+    "note": "A successor shop needs usable instructions, drawings, reference measurements and practical skills after its original institution is gone. Verify the knowledge package by restoring a real fabrication process.",
+    "evidence": [
+      "https://pds.nasa.gov/datastandards/documents/",
+      "https://ntrs.nasa.gov/api/citations/20250004020/downloads/ISM%20Portfolio%20Plan%20Baseline%20for%20Public%20Release%20R1c.pdf"
+    ]
+  },
+  {
+    "from": "A04",
+    "to": "P01",
+    "type": "influence",
+    "note": "Correlated reliability evidence can move expected cost and schedule contingency if one fault can disable several systems or force multiple replacements. Reprice with the shared-cause assumptions visible.",
+    "evidence": [
+      "https://standards.nasa.gov/node/263",
+      "https://www.nasa.gov/wp-content/uploads/2020/11/ceh_appj.pdf"
+    ]
+  },
+  {
+    "from": "P03",
+    "to": "A16",
+    "type": "influence",
+    "note": "Supplier and qualification maps can expose a shared tool, component or replacement dependency across two nominally independent settlements. Test whether alternate supply paths are independent below the top tier.",
+    "evidence": [
+      "https://science.nasa.gov/wp-content/uploads/2023/04/nasa_systems_engineering_handbook_0.pdf",
+      "https://www.nist.gov/community-resilience/planning-guide"
+    ]
+  },
+  {
+    "from": "A16",
+    "to": "P04",
+    "type": "influence",
+    "note": "Modeled joint losses can change reserve and risk-sharing requirements because the same failure may create claims at two sites. Carry uncertainty in shared dependencies into the funding analysis.",
+    "evidence": [
+      "https://www.nist.gov/community-resilience/planning-guide",
+      "https://www.bis.org/publications/recovery-financial-market-infrastructures-final-report"
+    ]
+  },
+  {
+    "from": "A09",
+    "to": "A10",
+    "type": "tradeoff",
+    "note": "More encounter data can improve science yield while competing for scarce downlink capacity. Test the information value of summaries, selected raw observations and a guaranteed minimum product at the received link budget.",
+    "evidence": [
+      "https://arxiv.org/abs/2001.09987",
+      "https://superintelligence.jpl.nasa.gov/public/projects/aegis/"
+    ]
+  },
+  {
+    "from": "P09",
+    "to": "H11",
+    "type": "influence",
+    "note": "Compartment recovery tests can reveal coupled food, water and air losses that a steady operation run hides. Include the resulting reserve draws and recovery sequences in integrated habitat trials.",
+    "evidence": [
+      "https://ntrs.nasa.gov/citations/20240002981",
+      "https://ntrs.nasa.gov/api/citations/20040142392/downloads/20040142392.pdf#page=14"
+    ]
+  }
+]

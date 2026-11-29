@@ -1,0 +1,60 @@
+#atlas [data-volume="flight"] { --workstream: #89cafa; }
+#atlas [data-volume="industry"] { --workstream: #ecc67c; }
+#atlas [data-volume="continuity"] { --workstream: #94dfc5; }
+#atlas [data-volume="intelligence"] { --workstream: #c7b2fb; }
+#atlas [data-volume="program"] { --workstream: #f2a7ba; }
+.wishbone { margin-top: 2rem; scroll-margin-top: 1rem; }
+.wishbone-intro { display: grid; gap: .45rem; margin-bottom: 1.1rem; }
+.wishbone-intro h3, #atlas-catalog > h3 { font-size: clamp(1.4rem, 3vw, 2rem); }
+.wishbone-intro p, .wishbone-undated > p { max-width: 50rem; color: var(--muted); font-size: .9rem; }
+.wishbone-legend { display: flex; flex-wrap: wrap; gap: .35rem 1.15rem; margin: .4rem 0 0; padding: 0; list-style: none; }
+.wishbone-legend li { display: flex; align-items: center; gap: .4rem; color: var(--ink); font-size: .8rem; }
+.wishbone-legend li::before { content: ""; width: .56rem; height: .56rem; border-radius: 50%; background: var(--workstream); flex: none; }
+
+.wishbone-era { margin-top: .8rem; padding: .85rem clamp(.7rem, 2vw, 1.25rem) 1rem; background: color-mix(in srgb, var(--panel) 80%, var(--bg)); border: 1px solid var(--atlas-stroke); border-radius: .72rem; }
+.wishbone-era h4 { display: flex; flex-wrap: wrap; align-items: baseline; gap: .2rem .65rem; margin: 0 0 .4rem; color: var(--gold); font: 650 1.15rem/1.35 ui-monospace, monospace; }
+.wishbone-era h4 span { color: var(--muted); font: .76rem/1.35 system-ui, sans-serif; }
+.wishbone-chart { position: relative; }
+.wishbone-boughs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-content: center; gap: .4rem 1rem; margin: 0; padding: 0; list-style: none; }
+.wishbone-enhanced .wishbone-chart .wishbone-boughs { min-height: 7rem; grid-template-columns: minmax(0,1fr) clamp(4rem, 12vw, 9rem) minmax(0,1fr); padding-block: .7rem; }
+.wishbone-enhanced .wishbone-chart .wishbone-branch { grid-column: 1; }
+.wishbone-enhanced .wishbone-chart .wishbone-right { grid-column: 3; }
+.wishbone-rail, .wishbone-connector, .wishbone-pin { display: none; position: absolute; pointer-events: none; }
+.wishbone-enhanced .wishbone-rail, .wishbone-drawn .wishbone-chart .wishbone-connector, .wishbone-drawn .wishbone-chart .wishbone-pin { display: block; }
+.wishbone-rail { z-index: 2; inset-block: .7rem; inset-inline-start: calc(50% - 1px); width: 2px; background: #7087a6; }
+.wishbone-rail i { position: absolute; left: -3px; width: 8px; height: 2px; background: #9bb0c8; }
+.wishbone-rail i:nth-child(2) { top: 50%; }
+.wishbone-rail i:nth-child(3) { bottom: 0; }
+.wishbone-rail i span { position: absolute; top: 50%; left: .69rem; transform: translateY(-50%); padding-inline: .12rem; border-radius: .15rem; background: var(--panel); color: var(--muted); font: 650 .66rem/1.3 ui-monospace, monospace; }
+.wishbone-connector { z-index: 1; height: 1px; transform-origin: 0 50%; background: var(--workstream); opacity: .72; }
+.wishbone-pin { z-index: 2; width: .38rem; height: .38rem; border-radius: 50%; background: #d6e7f5; transform: translate(-50%, -50%); }
+.wishbone-link { position: relative; z-index: 3; display: flex; align-items: baseline; justify-content: space-between; gap: .18rem .65rem; flex-wrap: wrap; height: 100%; min-height: 2.5rem; padding: .48rem .62rem; border: 1px solid var(--atlas-stroke); border-radius: .36rem; border-inline-start: 2px solid var(--workstream); background: var(--bg); color: var(--ink); text-decoration: none; scroll-margin-block: .8rem; }
+.wishbone-enhanced .wishbone-chart .wishbone-branch:not(.wishbone-right) .wishbone-link { border-inline-start: 1px solid var(--atlas-stroke); border-inline-end: 2px solid var(--workstream); }
+.wishbone-link:hover, .wishbone-link:target { background: color-mix(in srgb, var(--workstream) 13%, var(--panel)); }
+.wishbone-name { flex: 1 1 11rem; min-width: 0; font-size: .89rem; font-weight: 650; line-height: 1.32; overflow-wrap: anywhere; }
+.wishbone-meta { display: inline-flex; flex-wrap: wrap; gap: .15rem .42rem; align-items: baseline; color: var(--muted); font: .73rem/1.4 ui-monospace, monospace; }
+.wishbone-code { color: var(--workstream); font-weight: 650; }
+.wishbone-start, .wishbone-enhanced:not([data-level="4"]) .wishbone-window { display: none; }
+.wishbone-enhanced:not([data-level="4"]) .wishbone-start { display: inline; }
+.wishbone-undated { margin-top: 1.3rem; border-style: dashed; }
+.wishbone-undated p { margin-bottom: .65rem; }
+#atlas-catalog { margin-top: 1.7rem; }
+.wishbone-return { grid-column: 1 / -1; justify-self: start; padding-block: .42rem; margin-top: .2rem; font-size: .83rem; }
+.atlas-record .record-code, .atlas-record .record-date b { color: var(--workstream); }
+.atlas-record .time-rug i { background: var(--workstream); }
+
+@media (max-width: 660px) {
+  .wishbone-boughs { grid-template-columns: minmax(0, 1fr); }
+  .wishbone-enhanced .wishbone-chart .wishbone-boughs { grid-template-columns: 2.45rem minmax(0, 1fr); column-gap: .65rem; }
+  .wishbone-enhanced .wishbone-chart .wishbone-branch { grid-column: 2; }
+  .wishbone-rail { inset-inline-start: 1.85rem; }
+  .wishbone-rail i span { left: auto; right: .4rem; }
+  .wishbone-enhanced .wishbone-chart .wishbone-branch:not(.wishbone-right) .wishbone-link {
+    border-inline-start: 2px solid var(--workstream);
+    border-inline-end: 1px solid var(--atlas-stroke);
+  }
+}
+@media print {
+  .wishbone-link { break-inside: avoid; }
+  #atlas [data-volume] { --workstream: var(--ink); }
+}
